@@ -1,0 +1,33 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 16
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 21189623808
+  },
+  "m_Name": "",
+  "AutomaticallyUnparentOnAwake": 1,
+  "dontDestroyOnLoad": 0,
+  "profileAvatarConfig": {
+    "m_FileID": 3,
+    "m_PathID": 2126
+  },
+  "foodRushData": {
+    "currentState": 0,
+    "readyJoinTime": 0,
+    "failedTime": 0,
+    "hasLevelPassed": 0,
+    "hasLevelFailed": 0,
+    "currentLevelPassed": 0,
+    "playerGraphicDatas": [],
+    "remainingPlayerGraphicQtys": [],
+    "remainingRateTable": {
+      "remainingPlayers": []
+    },
+    "remindShowJoinTime": 0
+  },
+  "inHome": 0
+}

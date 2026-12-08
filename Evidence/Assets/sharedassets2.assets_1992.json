@@ -1,0 +1,278 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 9093251072
+  },
+  "m_Name": "MechanicIntroductionConfig",
+  "mechanicIntroConfigs": {
+    "keys": [
+      8,
+      14,
+      21,
+      32,
+      44,
+      56,
+      71,
+      86,
+      103,
+      127,
+      152,
+      175,
+      205,
+      241,
+      295,
+      360,
+      451,
+      551,
+      651,
+      751,
+      902,
+      1051,
+      1202,
+      1402,
+      1702,
+      2002
+    ],
+    "values": [
+      {
+        "mechanicType": 1,
+        "name": "Hidden Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 816
+        },
+        "description": "Reveal hidden boxes when they reach front row"
+      },
+      {
+        "mechanicType": 2,
+        "name": "Connect Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 824
+        },
+        "description": "Linked boxes move up together when picked"
+      },
+      {
+        "mechanicType": 3,
+        "name": "Hidden Pixel",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 835
+        },
+        "description": "Hidden pixels reveal color when path is cleared"
+      },
+      {
+        "mechanicType": 4,
+        "name": "Key & Lock",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 904
+        },
+        "description": "Collect keys to unlock all locks ahead"
+      },
+      {
+        "mechanicType": 5,
+        "name": "Cookie Blocker",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1041
+        },
+        "description": "Clear pixels to break the cookie blocker"
+      },
+      {
+        "mechanicType": 6,
+        "name": "Wood Block",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1050
+        },
+        "description": "Find hammers to break all wood blocks"
+      },
+      {
+        "mechanicType": 7,
+        "name": "Big Pixel",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 925
+        },
+        "description": "Big pixels need more ants to fully clear"
+      },
+      {
+        "mechanicType": 8,
+        "name": "Pipe",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1078
+        },
+        "description": "Pipes hold boxes waiting to move upward"
+      },
+      {
+        "mechanicType": 9,
+        "name": "Cave",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1010
+        },
+        "description": "Caves hold hidden pixels waiting to be freed"
+      },
+      {
+        "mechanicType": 10,
+        "name": "Frozen Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 977
+        },
+        "description": "Push up other boxes to slowly melt the ice"
+      },
+      {
+        "mechanicType": 11,
+        "name": "Switch Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 919
+        },
+        "description": "Other picks make switch boxes open and close"
+      },
+      {
+        "mechanicType": 12,
+        "name": "Swap Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1058
+        },
+        "description": "Other picks make swap boxes switch places"
+      },
+      {
+        "mechanicType": 13,
+        "name": "Blocked Queue",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1009
+        },
+        "description": "Find pliers to cut chains and unlock blocked slots"
+      },
+      {
+        "mechanicType": 14,
+        "name": "Curse Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1070
+        },
+        "description": "Send cursed boxes to queue before they block sides"
+      },
+      {
+        "mechanicType": 15,
+        "name": "Special Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 928
+        },
+        "description": "Special boxes merge two matching boxes into one"
+      },
+      {
+        "mechanicType": 16,
+        "name": "Soldier&Spider",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1066
+        },
+        "description": "Use soldier ants to defeat spiders"
+      },
+      {
+        "mechanicType": 17,
+        "name": "Auto Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1006
+        },
+        "description": "Automatically enters the queue when at the front"
+      },
+      {
+        "mechanicType": 18,
+        "name": "Lake",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 955
+        },
+        "description": "Ants can't cross water and must go around the lake"
+      },
+      {
+        "mechanicType": 19,
+        "name": "Ice pixel",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 1027
+        },
+        "description": "Use Fire Ants to break Ice Pixels"
+      },
+      {
+        "mechanicType": 20,
+        "name": "Wrapped Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 960
+        },
+        "description": "Collect the knife to slice the wrapped box"
+      },
+      {
+        "mechanicType": 21,
+        "name": "Vine",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 967
+        },
+        "description": "Push the Box into the queue to free the Vines"
+      },
+      {
+        "mechanicType": 22,
+        "name": "Apple Pull",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 905
+        },
+        "description": "Same-color ants bite apples to clear the path."
+      },
+      {
+        "mechanicType": 23,
+        "name": "Super Cave",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 868
+        },
+        "description": "Super caves hold hidden pixels waiting to be freed"
+      },
+      {
+        "mechanicType": 24,
+        "name": "Pixel Crate",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 832
+        },
+        "description": "Match ant colors to destroy the crate!"
+      },
+      {
+        "mechanicType": 25,
+        "name": "Beetle Box",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 898
+        },
+        "description": "Collect all colors shown on the box to reveal hidden pixels!"
+      },
+      {
+        "mechanicType": 26,
+        "name": "Box Cell",
+        "icon": {
+          "m_FileID": 0,
+          "m_PathID": 828
+        },
+        "description": "Clear the path to free the trapped ant boxes!"
+      }
+    ]
+  }
+}

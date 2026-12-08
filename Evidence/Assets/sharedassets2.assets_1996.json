@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 54072967168
+  },
+  "m_Name": "AutoBoxFollowerConfig",
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 1024
+  },
+  "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 0.800000011920929
+  },
+  "raycastTarget": 0,
+  "imageType": 0,
+  "material": {
+    "m_FileID": 0,
+    "m_PathID": 125
+  },
+  "initOffset": {
+    "x": 0.0,
+    "y": 0.10000000149011612,
+    "z": -0.05999999865889549
+  },
+  "sizeDelta": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "initRotation": {
+    "x": 90.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "localScale": {
+    "x": 0.011500000022351742,
+    "y": 0.011500000022351742,
+    "z": 0.011500000022351742
+  },
+  "useAnimation": 0,
+  "followerAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

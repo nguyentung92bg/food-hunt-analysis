@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 56153341952
+  },
+  "m_Name": "GlobalSerializationConfig",
+  "HideSerializationCautionaryMessage": 1,
+  "HidePrefabCautionaryMessage": 0,
+  "HideOdinSerializeAttributeWarningMessages": 0,
+  "HideNonSerializedShowInInspectorWarningMessages": 0,
+  "buildSerializationFormat": 0,
+  "editorSerializationFormat": 2,
+  "loggingPolicy": 0,
+  "errorHandlingPolicy": 0
+}

@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 53066334208
+  },
+  "m_Name": "AddSlotTutorialAsset",
+  "conditionOperator": 0,
+  "skipIfCompleted": 1,
+  "completionKey": "add_slot",
+  "conditions": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2466
+    }
+  ],
+  "steps": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2464
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 21206401024
+  },
+  "m_Name": "MiniBundlePack",
+  "key": 12,
+  "keyFake": 0,
+  "justBuyOneTime": 0,
+  "rewards": {
+    "keys": [
+      2,
+      4,
+      5,
+      6,
+      9,
+      7,
+      10
+    ],
+    "values": [
+      4000,
+      30,
+      2,
+      2,
+      2,
+      2,
+      10
+    ]
+  }
+}

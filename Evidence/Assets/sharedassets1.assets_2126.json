@@ -1,0 +1,450 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 51338280960
+  },
+  "m_Name": "ProfileAvatarConfig",
+  "profileAvatarInfos": [
+    {
+      "id": 0,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1422
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 1,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1445
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 10,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 2,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1309
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 50,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 3,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 938
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 100,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 4,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1062
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 150,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 5,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 926
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 200,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 6,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1093
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 300,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 7,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1080
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 400,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 8,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 988
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 500,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 9,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1220
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 600,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 10,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1054
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 700,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 11,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1301
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 800,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 12,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 991
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 900,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 13,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1044
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1000,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 14,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 905
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1100,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 15,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1448
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1200,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 16,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1281
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1300,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 17,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1092
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1400,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 18,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1048
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1500,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 19,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1096
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1600,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 20,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1269
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1700,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 21,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1266
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1800,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 22,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1335
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1900,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 23,
+      "profileVisualType": 0,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 5,
+        "m_PathID": 260
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Halloween Collection 2026"
+    },
+    {
+      "id": 24,
+      "profileVisualType": 0,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 5,
+        "m_PathID": 263
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Special Reward"
+    },
+    {
+      "id": 25,
+      "profileVisualType": 0,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 5,
+        "m_PathID": 283
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Thanks Giving 2026"
+    },
+    {
+      "id": 26,
+      "profileVisualType": 0,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 5,
+        "m_PathID": 324
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Christmas Collection 2026"
+    }
+  ],
+  "defaultAvatarSprite": {
+    "m_FileID": 5,
+    "m_PathID": 278
+  }
+}

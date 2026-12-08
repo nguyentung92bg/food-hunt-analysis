@@ -1,0 +1,142 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 31960596480
+  },
+  "m_Name": "SGABExperimentConfig",
+  "configVersion": "level_experiment_8_2026",
+  "reuseEndedGroupUsers": 1,
+  "groups": [
+    {
+      "id": "level_experiment",
+      "enabled": 0,
+      "trafficPercent": 10,
+      "experiments": [
+        {
+          "id": "early_levels",
+          "enabled": 1,
+          "priority": 0,
+          "preserveAssignment": 1,
+          "audience": {
+            "onlyNewInstall": 1,
+            "minLevel": -1,
+            "maxLevel": -1,
+            "minInstallAgeDays": -1,
+            "maxInstallAgeDays": -1,
+            "requiredSegments": "",
+            "blockedSegments": "",
+            "allowedAppVersions": "",
+            "blockedAppVersions": "",
+            "propertyRules": []
+          },
+          "variants": [
+            {
+              "id": 7,
+              "enabled": 1,
+              "weight": 34,
+              "payload": {
+                "values": [
+                  {
+                    "key": "level.remote.url",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": ""
+                  },
+                  {
+                    "key": "level.remote.experiment_levels",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": ""
+                  },
+                  {
+                    "key": "level.local.folder",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "LevelExperiment/EarlyLevels/7"
+                  }
+                ]
+              }
+            },
+            {
+              "id": 8,
+              "enabled": 1,
+              "weight": 33,
+              "payload": {
+                "values": [
+                  {
+                    "key": "level.remote.url",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment1"
+                  },
+                  {
+                    "key": "level.remote.experiment_levels",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "15,18,22,24,26,29,31,33,35,37,42,43,45"
+                  },
+                  {
+                    "key": "level.local.folder",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "LevelExperiment/EarlyLevels/8"
+                  }
+                ]
+              }
+            },
+            {
+              "id": 9,
+              "enabled": 1,
+              "weight": 33,
+              "payload": {
+                "values": [
+                  {
+                    "key": "level.remote.url",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment2"
+                  },
+                  {
+                    "key": "level.remote.experiment_levels",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "15,18,22,24,26,29,31,33,35,37,39,42,43,45"
+                  },
+                  {
+                    "key": "level.local.folder",
+                    "valueType": 3,
+                    "boolValue": 0,
+                    "intValue": 0,
+                    "floatValue": 0.0,
+                    "stringValue": "LevelExperiment/EarlyLevels/9"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

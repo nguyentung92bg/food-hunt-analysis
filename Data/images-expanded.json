@@ -1,0 +1,6380 @@
+[
+  {
+    "name": "",
+    "file": "Images/Assets/globalgamemanagers.assets_3350.png",
+    "asset": "globalgamemanagers.assets",
+    "path_id": 3350
+  },
+  {
+    "name": "UISprite",
+    "file": "Images/Assets/sharedassets0.assets_225.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 225
+  },
+  {
+    "name": "Background",
+    "file": "Images/Assets/sharedassets0.assets_226.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 226
+  },
+  {
+    "name": "InputFieldBackground",
+    "file": "Images/Assets/sharedassets0.assets_227.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 227
+  },
+  {
+    "name": "UIMask",
+    "file": "Images/Assets/sharedassets0.assets_228.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 228
+  },
+  {
+    "name": "popup_set_05",
+    "file": "Images/Assets/sharedassets0.assets_229.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 229
+  },
+  {
+    "name": "IconWarning",
+    "file": "Images/Assets/sharedassets0.assets_230.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 230
+  },
+  {
+    "name": "IconSnapToBottom",
+    "file": "Images/Assets/sharedassets0.assets_231.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 231
+  },
+  {
+    "name": "SlicedBackground",
+    "file": "Images/Assets/sharedassets0.assets_232.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 232
+  },
+  {
+    "name": "icon_card_christmas_02",
+    "file": "Images/Assets/sharedassets0.assets_233.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 233
+  },
+  {
+    "name": "icon_card_christmas_01",
+    "file": "Images/Assets/sharedassets0.assets_234.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 234
+  },
+  {
+    "name": "bt_album_02",
+    "file": "Images/Assets/sharedassets0.assets_235.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 235
+  },
+  {
+    "name": "bt_red_6",
+    "file": "Images/Assets/sharedassets0.assets_236.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 236
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets0.assets_237.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 237
+  },
+  {
+    "name": "icon_cardpack_01_basic_01",
+    "file": "Images/Assets/sharedassets0.assets_238.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 238
+  },
+  {
+    "name": "icon_speed_up_unlimited_big_07",
+    "file": "Images/Assets/sharedassets0.assets_239.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 239
+  },
+  {
+    "name": "frame_avatar_01",
+    "file": "Images/Assets/sharedassets0.assets_240.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 240
+  },
+  {
+    "name": "popup_bg_01",
+    "file": "Images/Assets/sharedassets0.assets_241.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 241
+  },
+  {
+    "name": "bg_slot_album_03",
+    "file": "Images/Assets/sharedassets0.assets_242.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 242
+  },
+  {
+    "name": "bt_blue_2",
+    "file": "Images/Assets/sharedassets0.assets_243.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 243
+  },
+  {
+    "name": "icon_card_christmas_05",
+    "file": "Images/Assets/sharedassets0.assets_244.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 244
+  },
+  {
+    "name": "bt_close_4",
+    "file": "Images/Assets/sharedassets0.assets_245.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 245
+  },
+  {
+    "name": "icon_booster_add_slot_big",
+    "file": "Images/Assets/sharedassets0.assets_246.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 246
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets0.assets_247.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 247
+  },
+  {
+    "name": "popup_set_02",
+    "file": "Images/Assets/sharedassets0.assets_248.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 248
+  },
+  {
+    "name": "bt_close",
+    "file": "Images/Assets/sharedassets0.assets_249.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 249
+  },
+  {
+    "name": "icon_buy_Pre_lv00_big",
+    "file": "Images/Assets/sharedassets0.assets_250.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 250
+  },
+  {
+    "name": "loading_bar_1",
+    "file": "Images/Assets/sharedassets0.assets_251.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 251
+  },
+  {
+    "name": "icon_cardpack_04_special_01",
+    "file": "Images/Assets/sharedassets0.assets_252.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 252
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets0.assets_253.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 253
+  },
+  {
+    "name": "icon_booster_UFO_big",
+    "file": "Images/Assets/sharedassets0.assets_254.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 254
+  },
+  {
+    "name": "icon_card_christmas_03",
+    "file": "Images/Assets/sharedassets0.assets_255.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 255
+  },
+  {
+    "name": "loading_bar_2",
+    "file": "Images/Assets/sharedassets0.assets_256.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 256
+  },
+  {
+    "name": "icon_speed_up_unlimited",
+    "file": "Images/Assets/sharedassets0.assets_257.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 257
+  },
+  {
+    "name": "image_pack_02_mini_Bundle_01",
+    "file": "Images/Assets/sharedassets0.assets_258.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 258
+  },
+  {
+    "name": "icon_booster_Cherry_Pick_big",
+    "file": "Images/Assets/sharedassets0.assets_259.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 259
+  },
+  {
+    "name": "bg_avatar_38_home_collection",
+    "file": "Images/Assets/sharedassets0.assets_260.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 260
+  },
+  {
+    "name": "image_pack_04_Mega_Bundle",
+    "file": "Images/Assets/sharedassets0.assets_261.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 261
+  },
+  {
+    "name": "IconInfo",
+    "file": "Images/Assets/sharedassets0.assets_262.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 262
+  },
+  {
+    "name": "bg_avatar_37",
+    "file": "Images/Assets/sharedassets0.assets_263.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 263
+  },
+  {
+    "name": "popup_set_04",
+    "file": "Images/Assets/sharedassets0.assets_264.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 264
+  },
+  {
+    "name": "core_loading",
+    "file": "Images/Assets/sharedassets0.assets_265.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 265
+  },
+  {
+    "name": "chat_02",
+    "file": "Images/Assets/sharedassets0.assets_266.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 266
+  },
+  {
+    "name": "icon_coin_pack_06",
+    "file": "Images/Assets/sharedassets0.assets_267.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 267
+  },
+  {
+    "name": "icon_coin_pack_01",
+    "file": "Images/Assets/sharedassets0.assets_268.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 268
+  },
+  {
+    "name": "IconError",
+    "file": "Images/Assets/sharedassets0.assets_269.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 269
+  },
+  {
+    "name": "frame_avatar_12",
+    "file": "Images/Assets/sharedassets0.assets_270.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 270
+  },
+  {
+    "name": "0_loading_2",
+    "file": "Images/Assets/sharedassets0.assets_271.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 271
+  },
+  {
+    "name": "popup_bg_03",
+    "file": "Images/Assets/sharedassets0.assets_272.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 272
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets0.assets_273.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 273
+  },
+  {
+    "name": "IconClear",
+    "file": "Images/Assets/sharedassets0.assets_274.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 274
+  },
+  {
+    "name": "bar_OFF",
+    "file": "Images/Assets/sharedassets0.assets_275.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 275
+  },
+  {
+    "name": "IconResizeAllDirections",
+    "file": "Images/Assets/sharedassets0.assets_276.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 276
+  },
+  {
+    "name": "icon_coin_pack_04",
+    "file": "Images/Assets/sharedassets0.assets_277.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 277
+  },
+  {
+    "name": "bg_avatar_00",
+    "file": "Images/Assets/sharedassets0.assets_278.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 278
+  },
+  {
+    "name": "bg_slot_album_04",
+    "file": "Images/Assets/sharedassets0.assets_279.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 279
+  },
+  {
+    "name": "bg_slot_album_01",
+    "file": "Images/Assets/sharedassets0.assets_280.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 280
+  },
+  {
+    "name": "bar_ON",
+    "file": "Images/Assets/sharedassets0.assets_281.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 281
+  },
+  {
+    "name": "popup_bg_06",
+    "file": "Images/Assets/sharedassets0.assets_282.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 282
+  },
+  {
+    "name": "bg_avatar_39_thanksgiving_feast",
+    "file": "Images/Assets/sharedassets0.assets_283.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 283
+  },
+  {
+    "name": "bt_album_06",
+    "file": "Images/Assets/sharedassets0.assets_284.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 284
+  },
+  {
+    "name": "popup_bg_02",
+    "file": "Images/Assets/sharedassets0.assets_285.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 285
+  },
+  {
+    "name": "icon_booster_minigun_big",
+    "file": "Images/Assets/sharedassets0.assets_286.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 286
+  },
+  {
+    "name": "icon_card_halloween_01",
+    "file": "Images/Assets/sharedassets0.assets_287.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 287
+  },
+  {
+    "name": "image_pack_03_Value_Bundle",
+    "file": "Images/Assets/sharedassets0.assets_288.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 288
+  },
+  {
+    "name": "SlicedBackground2",
+    "file": "Images/Assets/sharedassets0.assets_289.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 289
+  },
+  {
+    "name": "bt_green_3",
+    "file": "Images/Assets/sharedassets0.assets_290.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 290
+  },
+  {
+    "name": "bg_slot_album_05",
+    "file": "Images/Assets/sharedassets0.assets_291.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 291
+  },
+  {
+    "name": "popup_slot_text",
+    "file": "Images/Assets/sharedassets0.assets_292.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 292
+  },
+  {
+    "name": "popup_set_01",
+    "file": "Images/Assets/sharedassets0.assets_293.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 293
+  },
+  {
+    "name": "icon_life",
+    "file": "Images/Assets/sharedassets0.assets_294.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 294
+  },
+  {
+    "name": "bg_slot_album_06",
+    "file": "Images/Assets/sharedassets0.assets_295.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 295
+  },
+  {
+    "name": "icon_speed_up_unlimited_big_30",
+    "file": "Images/Assets/sharedassets0.assets_296.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 296
+  },
+  {
+    "name": "IconErrorHighRes",
+    "file": "Images/Assets/sharedassets0.assets_297.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 297
+  },
+  {
+    "name": "IconResizeVertialOnly",
+    "file": "Images/Assets/sharedassets0.assets_298.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 298
+  },
+  {
+    "name": "2x2_Texture",
+    "file": "Images/Assets/sharedassets0.assets_299.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 299
+  },
+  {
+    "name": "IconHide",
+    "file": "Images/Assets/sharedassets0.assets_300.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 300
+  },
+  {
+    "name": "SlicedBackground3",
+    "file": "Images/Assets/sharedassets0.assets_301.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 301
+  },
+  {
+    "name": "bt_album_01",
+    "file": "Images/Assets/sharedassets0.assets_302.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 302
+  },
+  {
+    "name": "IconSnapToBottomBg",
+    "file": "Images/Assets/sharedassets0.assets_303.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 303
+  },
+  {
+    "name": "icon_life_infinity_big",
+    "file": "Images/Assets/sharedassets0.assets_304.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 304
+  },
+  {
+    "name": "icon_coin_pack_03",
+    "file": "Images/Assets/sharedassets0.assets_305.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 305
+  },
+  {
+    "name": "bt_green_01",
+    "file": "Images/Assets/sharedassets0.assets_306.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 306
+  },
+  {
+    "name": "Rounded_Rect_10px",
+    "file": "Images/Assets/sharedassets0.assets_307.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 307
+  },
+  {
+    "name": "bt_album_05",
+    "file": "Images/Assets/sharedassets0.assets_308.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 308
+  },
+  {
+    "name": "icon_cardpack_02_rare_01",
+    "file": "Images/Assets/sharedassets0.assets_309.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 309
+  },
+  {
+    "name": "bg_slot_album_02",
+    "file": "Images/Assets/sharedassets0.assets_310.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 310
+  },
+  {
+    "name": "bt_album_03",
+    "file": "Images/Assets/sharedassets0.assets_311.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 311
+  },
+  {
+    "name": "IconCollapse",
+    "file": "Images/Assets/sharedassets0.assets_312.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 312
+  },
+  {
+    "name": "bt_album_04",
+    "file": "Images/Assets/sharedassets0.assets_313.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 313
+  },
+  {
+    "name": "icon_card_christmas_04",
+    "file": "Images/Assets/sharedassets0.assets_314.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 314
+  },
+  {
+    "name": "bt_bar_white",
+    "file": "Images/Assets/sharedassets0.assets_315.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 315
+  },
+  {
+    "name": "icon_cardpack_03_epic_01",
+    "file": "Images/Assets/sharedassets0.assets_316.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 316
+  },
+  {
+    "name": "SearchIcon",
+    "file": "Images/Assets/sharedassets0.assets_317.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 317
+  },
+  {
+    "name": "icon_x2_speed 1",
+    "file": "Images/Assets/sharedassets0.assets_318.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 318
+  },
+  {
+    "name": "popup_set_06",
+    "file": "Images/Assets/sharedassets0.assets_319.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 319
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets0.assets_320.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 320
+  },
+  {
+    "name": "popup_bg_slot",
+    "file": "Images/Assets/sharedassets0.assets_321.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 321
+  },
+  {
+    "name": "icon_coin_pack_05",
+    "file": "Images/Assets/sharedassets0.assets_322.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 322
+  },
+  {
+    "name": "icon_coin_pack_02",
+    "file": "Images/Assets/sharedassets0.assets_323.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 323
+  },
+  {
+    "name": "bg_avatar_40_xmas",
+    "file": "Images/Assets/sharedassets0.assets_324.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 324
+  },
+  {
+    "name": "popup_set_03",
+    "file": "Images/Assets/sharedassets0.assets_325.png",
+    "asset": "sharedassets0.assets",
+    "path_id": 325
+  },
+  {
+    "name": "Knob",
+    "file": "Images/Assets/sharedassets1.assets_852.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 852
+  },
+  {
+    "name": "tag_complete",
+    "file": "Images/Assets/sharedassets1.assets_853.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 853
+  },
+  {
+    "name": "popup_bg_01",
+    "file": "Images/Assets/sharedassets1.assets_854.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 854
+  },
+  {
+    "name": "slot_icon_text_green_OFF",
+    "file": "Images/Assets/sharedassets1.assets_855.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 855
+  },
+  {
+    "name": "icon_booster_add_slot",
+    "file": "Images/Assets/sharedassets1.assets_856.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 856
+  },
+  {
+    "name": "image_hole",
+    "file": "Images/Assets/sharedassets1.assets_857.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 857
+  },
+  {
+    "name": "Ground_Shadow",
+    "file": "Images/Assets/sharedassets1.assets_858.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 858
+  },
+  {
+    "name": "popup_bg",
+    "file": "Images/Assets/sharedassets1.assets_859.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 859
+  },
+  {
+    "name": "progress_bar_slot_text_key_02",
+    "file": "Images/Assets/sharedassets1.assets_860.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 860
+  },
+  {
+    "name": "icon_mini_cup",
+    "file": "Images/Assets/sharedassets1.assets_861.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 861
+  },
+  {
+    "name": "icon_time",
+    "file": "Images/Assets/sharedassets1.assets_862.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 862
+  },
+  {
+    "name": "chat_01",
+    "file": "Images/Assets/sharedassets1.assets_863.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 863
+  },
+  {
+    "name": "01_Xmas_Gift_TOY_HORSE",
+    "file": "Images/Assets/sharedassets1.assets_864.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 864
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_865.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 865
+  },
+  {
+    "name": "popup_slot_pack_christmas_04",
+    "file": "Images/Assets/sharedassets1.assets_866.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 866
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_867.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 867
+  },
+  {
+    "name": "tag_Claimed",
+    "file": "Images/Assets/sharedassets1.assets_868.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 868
+  },
+  {
+    "name": "icon_ON_setting",
+    "file": "Images/Assets/sharedassets1.assets_869.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 869
+  },
+  {
+    "name": "top_bar_title",
+    "file": "Images/Assets/sharedassets1.assets_870.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 870
+  },
+  {
+    "name": "deco_snow_popup_set_03",
+    "file": "Images/Assets/sharedassets1.assets_871.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 871
+  },
+  {
+    "name": "icon_bottom_shop",
+    "file": "Images/Assets/sharedassets1.assets_872.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 872
+  },
+  {
+    "name": "icon_bottom_home",
+    "file": "Images/Assets/sharedassets1.assets_873.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 873
+  },
+  {
+    "name": "frame_avatar_06",
+    "file": "Images/Assets/sharedassets1.assets_874.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 874
+  },
+  {
+    "name": "popup_bg",
+    "file": "Images/Assets/sharedassets1.assets_875.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 875
+  },
+  {
+    "name": "icon_chest_Pre_Lv05-10",
+    "file": "Images/Assets/sharedassets1.assets_876.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 876
+  },
+  {
+    "name": "07_Xmas_Eve_CAROLERS",
+    "file": "Images/Assets/sharedassets1.assets_877.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 877
+  },
+  {
+    "name": "bt_gray_02",
+    "file": "Images/Assets/sharedassets1.assets_878.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 878
+  },
+  {
+    "name": "icon_time",
+    "file": "Images/Assets/sharedassets1.assets_879.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 879
+  },
+  {
+    "name": "icon_currency_life",
+    "file": "Images/Assets/sharedassets1.assets_880.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 880
+  },
+  {
+    "name": "04_Decoration_LIGHT_BOX",
+    "file": "Images/Assets/sharedassets1.assets_881.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 881
+  },
+  {
+    "name": "popup_bg_slot_text_03",
+    "file": "Images/Assets/sharedassets1.assets_882.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 882
+  },
+  {
+    "name": "text_slot",
+    "file": "Images/Assets/sharedassets1.assets_883.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 883
+  },
+  {
+    "name": "04_Winter_ICE_HOUSE",
+    "file": "Images/Assets/sharedassets1.assets_884.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 884
+  },
+  {
+    "name": "progress_bat_album_02",
+    "file": "Images/Assets/sharedassets1.assets_885.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 885
+  },
+  {
+    "name": "icon_check",
+    "file": "Images/Assets/sharedassets1.assets_886.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 886
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_887.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 887
+  },
+  {
+    "name": "09_Xmas_Gift_GIFT_PILE",
+    "file": "Images/Assets/sharedassets1.assets_888.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 888
+  },
+  {
+    "name": "image_03",
+    "file": "Images/Assets/sharedassets1.assets_889.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 889
+  },
+  {
+    "name": "popup_01",
+    "file": "Images/Assets/sharedassets1.assets_890.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 890
+  },
+  {
+    "name": "04_Sweet_LOLLIPOP",
+    "file": "Images/Assets/sharedassets1.assets_891.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 891
+  },
+  {
+    "name": "icon_ads",
+    "file": "Images/Assets/sharedassets1.assets_892.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 892
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_893.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 893
+  },
+  {
+    "name": "notice_00",
+    "file": "Images/Assets/sharedassets1.assets_894.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 894
+  },
+  {
+    "name": "icon_coin_pack_05",
+    "file": "Images/Assets/sharedassets1.assets_895.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 895
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_896.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 896
+  },
+  {
+    "name": "icon_arrow_next",
+    "file": "Images/Assets/sharedassets1.assets_897.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 897
+  },
+  {
+    "name": "image_pack_02",
+    "file": "Images/Assets/sharedassets1.assets_898.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 898
+  },
+  {
+    "name": "icon_bottom_collection",
+    "file": "Images/Assets/sharedassets1.assets_899.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 899
+  },
+  {
+    "name": "icon_pixel_key",
+    "file": "Images/Assets/sharedassets1.assets_900.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 900
+  },
+  {
+    "name": "text",
+    "file": "Images/Assets/sharedassets1.assets_901.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 901
+  },
+  {
+    "name": "slot_spin_white_mask_01",
+    "file": "Images/Assets/sharedassets1.assets_902.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 902
+  },
+  {
+    "name": "bg_slot_reward",
+    "file": "Images/Assets/sharedassets1.assets_903.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 903
+  },
+  {
+    "name": "06_Xmas_Gift_MUSIC_BOX",
+    "file": "Images/Assets/sharedassets1.assets_904.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 904
+  },
+  {
+    "name": "bg_avatar_26",
+    "file": "Images/Assets/sharedassets1.assets_905.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 905
+  },
+  {
+    "name": "text",
+    "file": "Images/Assets/sharedassets1.assets_906.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 906
+  },
+  {
+    "name": "bt_green_02",
+    "file": "Images/Assets/sharedassets1.assets_907.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 907
+  },
+  {
+    "name": "image_deco_01",
+    "file": "Images/Assets/sharedassets1.assets_908.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 908
+  },
+  {
+    "name": "slot_spin_white_mask_02",
+    "file": "Images/Assets/sharedassets1.assets_909.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 909
+  },
+  {
+    "name": "popup_stick",
+    "file": "Images/Assets/sharedassets1.assets_910.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 910
+  },
+  {
+    "name": "progress_bar_bonus_coin_01",
+    "file": "Images/Assets/sharedassets1.assets_911.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 911
+  },
+  {
+    "name": "bt_edit_profile_selected_02",
+    "file": "Images/Assets/sharedassets1.assets_912.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 912
+  },
+  {
+    "name": "slot_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_913.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 913
+  },
+  {
+    "name": "text",
+    "file": "Images/Assets/sharedassets1.assets_914.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 914
+  },
+  {
+    "name": "popup_slot_text",
+    "file": "Images/Assets/sharedassets1.assets_915.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 915
+  },
+  {
+    "name": "slot_text_cup_score_top10_reward",
+    "file": "Images/Assets/sharedassets1.assets_916.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 916
+  },
+  {
+    "name": "icon_highest_cups",
+    "file": "Images/Assets/sharedassets1.assets_917.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 917
+  },
+  {
+    "name": "icon_image_text",
+    "file": "Images/Assets/sharedassets1.assets_918.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 918
+  },
+  {
+    "name": "icon_x3_speed",
+    "file": "Images/Assets/sharedassets1.assets_919.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 919
+  },
+  {
+    "name": "image_02",
+    "file": "Images/Assets/sharedassets1.assets_920.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 920
+  },
+  {
+    "name": "deco_snow_popup_set_04",
+    "file": "Images/Assets/sharedassets1.assets_921.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 921
+  },
+  {
+    "name": "icon_cardpack_02_rare_01",
+    "file": "Images/Assets/sharedassets1.assets_922.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 922
+  },
+  {
+    "name": "slot_item_premium",
+    "file": "Images/Assets/sharedassets1.assets_923.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 923
+  },
+  {
+    "name": "icon_check",
+    "file": "Images/Assets/sharedassets1.assets_924.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 924
+  },
+  {
+    "name": "slot_spin_effect_01",
+    "file": "Images/Assets/sharedassets1.assets_925.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 925
+  },
+  {
+    "name": "bg_avatar_17",
+    "file": "Images/Assets/sharedassets1.assets_926.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 926
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_927.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 927
+  },
+  {
+    "name": "bt_gray_01",
+    "file": "Images/Assets/sharedassets1.assets_928.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 928
+  },
+  {
+    "name": "bt_yellow_6",
+    "file": "Images/Assets/sharedassets1.assets_929.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 929
+  },
+  {
+    "name": "icon_image_deco_02",
+    "file": "Images/Assets/sharedassets1.assets_930.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 930
+  },
+  {
+    "name": "arrow_03",
+    "file": "Images/Assets/sharedassets1.assets_931.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 931
+  },
+  {
+    "name": "text",
+    "file": "Images/Assets/sharedassets1.assets_932.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 932
+  },
+  {
+    "name": "bt_next",
+    "file": "Images/Assets/sharedassets1.assets_933.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 933
+  },
+  {
+    "name": "image_pack_03",
+    "file": "Images/Assets/sharedassets1.assets_934.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 934
+  },
+  {
+    "name": "slot_text_currency_03",
+    "file": "Images/Assets/sharedassets1.assets_935.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 935
+  },
+  {
+    "name": "top_bar_slot_02_a",
+    "file": "Images/Assets/sharedassets1.assets_936.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 936
+  },
+  {
+    "name": "popup_bg_slot_3rd",
+    "file": "Images/Assets/sharedassets1.assets_937.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 937
+  },
+  {
+    "name": "bg_avatar_15",
+    "file": "Images/Assets/sharedassets1.assets_938.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 938
+  },
+  {
+    "name": "bar_OFF",
+    "file": "Images/Assets/sharedassets1.assets_939.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 939
+  },
+  {
+    "name": "icon_lock_02",
+    "file": "Images/Assets/sharedassets1.assets_940.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 940
+  },
+  {
+    "name": "icon_Food_Rush_Wins",
+    "file": "Images/Assets/sharedassets1.assets_941.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 941
+  },
+  {
+    "name": "popup_bg_slot_02",
+    "file": "Images/Assets/sharedassets1.assets_942.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 942
+  },
+  {
+    "name": "bg_slot_icon_home_speed_up_pack",
+    "file": "Images/Assets/sharedassets1.assets_943.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 943
+  },
+  {
+    "name": "02_Sweet_GINGERBREAD",
+    "file": "Images/Assets/sharedassets1.assets_944.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 944
+  },
+  {
+    "name": "image_pin",
+    "file": "Images/Assets/sharedassets1.assets_945.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 945
+  },
+  {
+    "name": "icon_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets1.assets_946.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 946
+  },
+  {
+    "name": "02_Winter_SNOWMAN",
+    "file": "Images/Assets/sharedassets1.assets_947.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 947
+  },
+  {
+    "name": "slot_icon_text_christmas_collection",
+    "file": "Images/Assets/sharedassets1.assets_948.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 948
+  },
+  {
+    "name": "icon_player",
+    "file": "Images/Assets/sharedassets1.assets_949.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 949
+  },
+  {
+    "name": "bg",
+    "file": "Images/Assets/sharedassets1.assets_950.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 950
+  },
+  {
+    "name": "bt_gray_1_OFF",
+    "file": "Images/Assets/sharedassets1.assets_951.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 951
+  },
+  {
+    "name": "popup_02",
+    "file": "Images/Assets/sharedassets1.assets_952.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 952
+  },
+  {
+    "name": "image_02",
+    "file": "Images/Assets/sharedassets1.assets_953.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 953
+  },
+  {
+    "name": "icon_ticket_spin_big",
+    "file": "Images/Assets/sharedassets1.assets_954.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 954
+  },
+  {
+    "name": "bg",
+    "file": "Images/Assets/sharedassets1.assets_955.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 955
+  },
+  {
+    "name": "05_Xmas_Gift_TOY_TRAIN",
+    "file": "Images/Assets/sharedassets1.assets_956.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 956
+  },
+  {
+    "name": "bt_leaderboard_top_bar_OFF_01",
+    "file": "Images/Assets/sharedassets1.assets_957.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 957
+  },
+  {
+    "name": "image_pack_05_special_Offer",
+    "file": "Images/Assets/sharedassets1.assets_958.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 958
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_959.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 959
+  },
+  {
+    "name": "bg_deco_top_left",
+    "file": "Images/Assets/sharedassets1.assets_960.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 960
+  },
+  {
+    "name": "effect_glow_01",
+    "file": "Images/Assets/sharedassets1.assets_961.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 961
+  },
+  {
+    "name": "bt_close 1",
+    "file": "Images/Assets/sharedassets1.assets_962.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 962
+  },
+  {
+    "name": "coin",
+    "file": "Images/Assets/sharedassets1.assets_963.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 963
+  },
+  {
+    "name": "image_top_1st",
+    "file": "Images/Assets/sharedassets1.assets_964.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 964
+  },
+  {
+    "name": "popup_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_965.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 965
+  },
+  {
+    "name": "icon_nofitications",
+    "file": "Images/Assets/sharedassets1.assets_966.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 966
+  },
+  {
+    "name": "icon_star_collection_OFF",
+    "file": "Images/Assets/sharedassets1.assets_967.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 967
+  },
+  {
+    "name": "bt_setting",
+    "file": "Images/Assets/sharedassets1.assets_968.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 968
+  },
+  {
+    "name": "03_Winter_MITTENS",
+    "file": "Images/Assets/sharedassets1.assets_969.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 969
+  },
+  {
+    "name": "progress_bar_slot_text_key_01",
+    "file": "Images/Assets/sharedassets1.assets_970.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 970
+  },
+  {
+    "name": "image_02",
+    "file": "Images/Assets/sharedassets1.assets_971.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 971
+  },
+  {
+    "name": "icon_mini_cup",
+    "file": "Images/Assets/sharedassets1.assets_972.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 972
+  },
+  {
+    "name": "slot_text_check",
+    "file": "Images/Assets/sharedassets1.assets_973.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 973
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_974.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 974
+  },
+  {
+    "name": "title_Your_Cards",
+    "file": "Images/Assets/sharedassets1.assets_975.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 975
+  },
+  {
+    "name": "slot_icon_text_purple",
+    "file": "Images/Assets/sharedassets1.assets_976.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 976
+  },
+  {
+    "name": "slot_text_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_977.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 977
+  },
+  {
+    "name": "icon_safe",
+    "file": "Images/Assets/sharedassets1.assets_978.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 978
+  },
+  {
+    "name": "bt_yellow_01",
+    "file": "Images/Assets/sharedassets1.assets_979.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 979
+  },
+  {
+    "name": "effect_circle_bonus",
+    "file": "Images/Assets/sharedassets1.assets_980.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 980
+  },
+  {
+    "name": "08_Sweet_LOLLIPOP_MIX",
+    "file": "Images/Assets/sharedassets1.assets_981.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 981
+  },
+  {
+    "name": "image",
+    "file": "Images/Assets/sharedassets1.assets_982.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 982
+  },
+  {
+    "name": "progress_bar_bonus_coin_02",
+    "file": "Images/Assets/sharedassets1.assets_983.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 983
+  },
+  {
+    "name": "title_shop",
+    "file": "Images/Assets/sharedassets1.assets_984.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 984
+  },
+  {
+    "name": "popup_slot_title_02",
+    "file": "Images/Assets/sharedassets1.assets_985.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 985
+  },
+  {
+    "name": "image_christmas_board",
+    "file": "Images/Assets/sharedassets1.assets_986.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 986
+  },
+  {
+    "name": "popup_bg_slot",
+    "file": "Images/Assets/sharedassets1.assets_987.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 987
+  },
+  {
+    "name": "bg_avatar_20",
+    "file": "Images/Assets/sharedassets1.assets_988.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 988
+  },
+  {
+    "name": "01_Sweet_CANDY_CANE",
+    "file": "Images/Assets/sharedassets1.assets_989.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 989
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_990.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 990
+  },
+  {
+    "name": "bg_avatar_24",
+    "file": "Images/Assets/sharedassets1.assets_991.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 991
+  },
+  {
+    "name": "image_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_992.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 992
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_993.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 993
+  },
+  {
+    "name": "image_Foreground_02",
+    "file": "Images/Assets/sharedassets1.assets_994.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 994
+  },
+  {
+    "name": "bt_close_6",
+    "file": "Images/Assets/sharedassets1.assets_995.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 995
+  },
+  {
+    "name": "08_Xmas_Gift_GIFT_CART",
+    "file": "Images/Assets/sharedassets1.assets_996.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 996
+  },
+  {
+    "name": "icon_cardpack_02_rare",
+    "file": "Images/Assets/sharedassets1.assets_997.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 997
+  },
+  {
+    "name": "card_collection_up_01",
+    "file": "Images/Assets/sharedassets1.assets_998.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 998
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_999.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 999
+  },
+  {
+    "name": "progress_bar_Grandprize_01",
+    "file": "Images/Assets/sharedassets1.assets_1000.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1000
+  },
+  {
+    "name": "icon_booster_minigun",
+    "file": "Images/Assets/sharedassets1.assets_1001.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1001
+  },
+  {
+    "name": "frame_avatar_13_thanksgiving_feast",
+    "file": "Images/Assets/sharedassets1.assets_1002.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1002
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1003.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1003
+  },
+  {
+    "name": "slot_pack_01_Speed_Pack",
+    "file": "Images/Assets/sharedassets1.assets_1004.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1004
+  },
+  {
+    "name": "popup_set_01",
+    "file": "Images/Assets/sharedassets1.assets_1005.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1005
+  },
+  {
+    "name": "image_chest_2nd 1",
+    "file": "Images/Assets/sharedassets1.assets_1006.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1006
+  },
+  {
+    "name": "06_Santa_REINDEER",
+    "file": "Images/Assets/sharedassets1.assets_1007.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1007
+  },
+  {
+    "name": "09_Xmas_Eve_MERRY_XMAS",
+    "file": "Images/Assets/sharedassets1.assets_1008.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1008
+  },
+  {
+    "name": "top_bar_title",
+    "file": "Images/Assets/sharedassets1.assets_1009.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1009
+  },
+  {
+    "name": "icon_booster_add_slot_big",
+    "file": "Images/Assets/sharedassets1.assets_1010.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1010
+  },
+  {
+    "name": "popup_bg",
+    "file": "Images/Assets/sharedassets1.assets_1011.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1011
+  },
+  {
+    "name": "07_Santa_COZY_WINDOW",
+    "file": "Images/Assets/sharedassets1.assets_1012.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1012
+  },
+  {
+    "name": "07_Decoration_STOCKING",
+    "file": "Images/Assets/sharedassets1.assets_1013.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1013
+  },
+  {
+    "name": "popup_bg_slot_2nd",
+    "file": "Images/Assets/sharedassets1.assets_1014.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1014
+  },
+  {
+    "name": "03_Decoration_JINGLE_BELL",
+    "file": "Images/Assets/sharedassets1.assets_1015.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1015
+  },
+  {
+    "name": "slot_text_cup_score_3rd_reward",
+    "file": "Images/Assets/sharedassets1.assets_1016.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1016
+  },
+  {
+    "name": "bg_slot_reward",
+    "file": "Images/Assets/sharedassets1.assets_1017.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1017
+  },
+  {
+    "name": "06_Xmas_Eve_SANTA_MAIL",
+    "file": "Images/Assets/sharedassets1.assets_1018.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1018
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_1019.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1019
+  },
+  {
+    "name": "popup_set",
+    "file": "Images/Assets/sharedassets1.assets_1020.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1020
+  },
+  {
+    "name": "arrow",
+    "file": "Images/Assets/sharedassets1.assets_1021.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1021
+  },
+  {
+    "name": "image_medal_3rd",
+    "file": "Images/Assets/sharedassets1.assets_1022.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1022
+  },
+  {
+    "name": "icon_coin_pack_02_big",
+    "file": "Images/Assets/sharedassets1.assets_1023.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1023
+  },
+  {
+    "name": "ticket_premium",
+    "file": "Images/Assets/sharedassets1.assets_1024.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1024
+  },
+  {
+    "name": "icon_currency_coin",
+    "file": "Images/Assets/sharedassets1.assets_1025.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1025
+  },
+  {
+    "name": "frame_avatar_02",
+    "file": "Images/Assets/sharedassets1.assets_1026.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1026
+  },
+  {
+    "name": "bt_03_green",
+    "file": "Images/Assets/sharedassets1.assets_1027.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1027
+  },
+  {
+    "name": "slot_text_01",
+    "file": "Images/Assets/sharedassets1.assets_1028.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1028
+  },
+  {
+    "name": "image_pack_03",
+    "file": "Images/Assets/sharedassets1.assets_1029.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1029
+  },
+  {
+    "name": "slot_text_cup_score_other",
+    "file": "Images/Assets/sharedassets1.assets_1030.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1030
+  },
+  {
+    "name": "03_Xmas_Eve_SANTA_TREATS",
+    "file": "Images/Assets/sharedassets1.assets_1031.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1031
+  },
+  {
+    "name": "popup_slot_pack_christmas_01",
+    "file": "Images/Assets/sharedassets1.assets_1032.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1032
+  },
+  {
+    "name": "bt_purple_PLAY",
+    "file": "Images/Assets/sharedassets1.assets_1033.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1033
+  },
+  {
+    "name": "popup_slot_bg",
+    "file": "Images/Assets/sharedassets1.assets_1034.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1034
+  },
+  {
+    "name": "icon_image_text",
+    "file": "Images/Assets/sharedassets1.assets_1035.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1035
+  },
+  {
+    "name": "effect_spin",
+    "file": "Images/Assets/sharedassets1.assets_1036.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1036
+  },
+  {
+    "name": "slot_text_Extreme",
+    "file": "Images/Assets/sharedassets1.assets_1037.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1037
+  },
+  {
+    "name": "bt_leaderboard_top_bar_ON_01",
+    "file": "Images/Assets/sharedassets1.assets_1038.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1038
+  },
+  {
+    "name": "08_Xmas_Eve_TREE_DECOR",
+    "file": "Images/Assets/sharedassets1.assets_1039.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1039
+  },
+  {
+    "name": "bg_slot_icon_spin",
+    "file": "Images/Assets/sharedassets1.assets_1040.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1040
+  },
+  {
+    "name": "bottom_bar_bg",
+    "file": "Images/Assets/sharedassets1.assets_1041.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1041
+  },
+  {
+    "name": "bg_slot_icon_home_blue_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1042.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1042
+  },
+  {
+    "name": "image_pack_04",
+    "file": "Images/Assets/sharedassets1.assets_1043.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1043
+  },
+  {
+    "name": "bg_avatar_25",
+    "file": "Images/Assets/sharedassets1.assets_1044.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1044
+  },
+  {
+    "name": "08_Santa_WINTER_RIDE",
+    "file": "Images/Assets/sharedassets1.assets_1045.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1045
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1046.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1046
+  },
+  {
+    "name": "06_Sweet_LOG_CAKE",
+    "file": "Images/Assets/sharedassets1.assets_1047.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1047
+  },
+  {
+    "name": "bg_avatar_30",
+    "file": "Images/Assets/sharedassets1.assets_1048.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1048
+  },
+  {
+    "name": "deco_snow_popup_set_02",
+    "file": "Images/Assets/sharedassets1.assets_1049.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1049
+  },
+  {
+    "name": "bt_green_7",
+    "file": "Images/Assets/sharedassets1.assets_1050.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1050
+  },
+  {
+    "name": "image_treasure",
+    "file": "Images/Assets/sharedassets1.assets_1051.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1051
+  },
+  {
+    "name": "bg_slot_text_levels",
+    "file": "Images/Assets/sharedassets1.assets_1052.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1052
+  },
+  {
+    "name": "chat_box_02",
+    "file": "Images/Assets/sharedassets1.assets_1053.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1053
+  },
+  {
+    "name": "bg_avatar_22",
+    "file": "Images/Assets/sharedassets1.assets_1054.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1054
+  },
+  {
+    "name": "icon_OFF_setting",
+    "file": "Images/Assets/sharedassets1.assets_1055.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1055
+  },
+  {
+    "name": "icon_cardpack_01_basic_01",
+    "file": "Images/Assets/sharedassets1.assets_1056.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1056
+  },
+  {
+    "name": "icon_coin_pack_06_big",
+    "file": "Images/Assets/sharedassets1.assets_1057.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1057
+  },
+  {
+    "name": "slot_text_pack_02",
+    "file": "Images/Assets/sharedassets1.assets_1058.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1058
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1059.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1059
+  },
+  {
+    "name": "slot_icon_text_halloween_pack",
+    "file": "Images/Assets/sharedassets1.assets_1060.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1060
+  },
+  {
+    "name": "06_Winter_COZY_BENCH",
+    "file": "Images/Assets/sharedassets1.assets_1061.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1061
+  },
+  {
+    "name": "bg_avatar_16",
+    "file": "Images/Assets/sharedassets1.assets_1062.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1062
+  },
+  {
+    "name": "effect_out_line_main",
+    "file": "Images/Assets/sharedassets1.assets_1063.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1063
+  },
+  {
+    "name": "text_Claimed",
+    "file": "Images/Assets/sharedassets1.assets_1064.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1064
+  },
+  {
+    "name": "icon_cardpack_01_basic",
+    "file": "Images/Assets/sharedassets1.assets_1065.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1065
+  },
+  {
+    "name": "1_demo",
+    "file": "Images/Assets/sharedassets1.assets_1066.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1066
+  },
+  {
+    "name": "chat_01",
+    "file": "Images/Assets/sharedassets1.assets_1067.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1067
+  },
+  {
+    "name": "icon_star_collection_down_02",
+    "file": "Images/Assets/sharedassets1.assets_1068.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1068
+  },
+  {
+    "name": "icon_star_collection_ON",
+    "file": "Images/Assets/sharedassets1.assets_1069.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1069
+  },
+  {
+    "name": "slot_text_cup_score_1st",
+    "file": "Images/Assets/sharedassets1.assets_1070.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1070
+  },
+  {
+    "name": "bg_slot_icon_home_thanksgiving_feast",
+    "file": "Images/Assets/sharedassets1.assets_1071.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1071
+  },
+  {
+    "name": "bg_parttern_premium_v2",
+    "file": "Images/Assets/sharedassets1.assets_1072.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1072
+  },
+  {
+    "name": "bt_edit_profile_selected_01",
+    "file": "Images/Assets/sharedassets1.assets_1073.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1073
+  },
+  {
+    "name": "slot_font_tag_name",
+    "file": "Images/Assets/sharedassets1.assets_1074.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1074
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_1075.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1075
+  },
+  {
+    "name": "top_bar_slot_01",
+    "file": "Images/Assets/sharedassets1.assets_1076.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1076
+  },
+  {
+    "name": "icon_booster_Cherry_Pick_big",
+    "file": "Images/Assets/sharedassets1.assets_1077.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1077
+  },
+  {
+    "name": "01_Xmas_Eve_COCOA_MUG",
+    "file": "Images/Assets/sharedassets1.assets_1078.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1078
+  },
+  {
+    "name": "Sale_off_90",
+    "file": "Images/Assets/sharedassets1.assets_1079.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1079
+  },
+  {
+    "name": "bg_avatar_19",
+    "file": "Images/Assets/sharedassets1.assets_1080.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1080
+  },
+  {
+    "name": "bg_wood_pack",
+    "file": "Images/Assets/sharedassets1.assets_1081.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1081
+  },
+  {
+    "name": "icon_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets1.assets_1082.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1082
+  },
+  {
+    "name": "slot_spin_bonus_01",
+    "file": "Images/Assets/sharedassets1.assets_1083.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1083
+  },
+  {
+    "name": "frame_avatar_09_home_collection",
+    "file": "Images/Assets/sharedassets1.assets_1084.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1084
+  },
+  {
+    "name": "ribbon_bonus_More_Rewards",
+    "file": "Images/Assets/sharedassets1.assets_1085.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1085
+  },
+  {
+    "name": "image_bank_02",
+    "file": "Images/Assets/sharedassets1.assets_1086.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1086
+  },
+  {
+    "name": "icon_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets1.assets_1087.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1087
+  },
+  {
+    "name": "03_Sweet_CUPCAKE",
+    "file": "Images/Assets/sharedassets1.assets_1088.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1088
+  },
+  {
+    "name": "popup_bg_slot_02",
+    "file": "Images/Assets/sharedassets1.assets_1089.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1089
+  },
+  {
+    "name": "frame_avatar_07",
+    "file": "Images/Assets/sharedassets1.assets_1090.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1090
+  },
+  {
+    "name": "effect_light_spin_01",
+    "file": "Images/Assets/sharedassets1.assets_1091.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1091
+  },
+  {
+    "name": "bg_avatar_29",
+    "file": "Images/Assets/sharedassets1.assets_1092.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1092
+  },
+  {
+    "name": "bg_avatar_18",
+    "file": "Images/Assets/sharedassets1.assets_1093.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1093
+  },
+  {
+    "name": "image_christmas_pin_card",
+    "file": "Images/Assets/sharedassets1.assets_1094.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1094
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1095.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1095
+  },
+  {
+    "name": "bg_avatar_31",
+    "file": "Images/Assets/sharedassets1.assets_1096.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1096
+  },
+  {
+    "name": "chat_box_02",
+    "file": "Images/Assets/sharedassets1.assets_1097.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1097
+  },
+  {
+    "name": "bg_slot_album_01",
+    "file": "Images/Assets/sharedassets1.assets_1098.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1098
+  },
+  {
+    "name": "icon_chest_Pre_Lv15-20",
+    "file": "Images/Assets/sharedassets1.assets_1099.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1099
+  },
+  {
+    "name": "icon_add",
+    "file": "Images/Assets/sharedassets1.assets_1100.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1100
+  },
+  {
+    "name": "bt_leaderboard_top_bar_OFF_right_01",
+    "file": "Images/Assets/sharedassets1.assets_1101.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1101
+  },
+  {
+    "name": "bg_premium_01_v2",
+    "file": "Images/Assets/sharedassets1.assets_1102.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1102
+  },
+  {
+    "name": "popup_02",
+    "file": "Images/Assets/sharedassets1.assets_1103.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1103
+  },
+  {
+    "name": "popup_slot_pack_christmas_02",
+    "file": "Images/Assets/sharedassets1.assets_1104.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1104
+  },
+  {
+    "name": "chat_01",
+    "file": "Images/Assets/sharedassets1.assets_1105.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1105
+  },
+  {
+    "name": "Sale_off_20",
+    "file": "Images/Assets/sharedassets1.assets_1106.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1106
+  },
+  {
+    "name": "slot_spin_set_02",
+    "file": "Images/Assets/sharedassets1.assets_1107.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1107
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1108.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1108
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1109.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1109
+  },
+  {
+    "name": "card_collection_down_01",
+    "file": "Images/Assets/sharedassets1.assets_1110.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1110
+  },
+  {
+    "name": "slot_text_Hard",
+    "file": "Images/Assets/sharedassets1.assets_1111.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1111
+  },
+  {
+    "name": "card_collection_up_01",
+    "file": "Images/Assets/sharedassets1.assets_1112.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1112
+  },
+  {
+    "name": "level_unlock_01",
+    "file": "Images/Assets/sharedassets1.assets_1113.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1113
+  },
+  {
+    "name": "title_Leaderboard",
+    "file": "Images/Assets/sharedassets1.assets_1114.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1114
+  },
+  {
+    "name": "bt_edit_profile_normal_02",
+    "file": "Images/Assets/sharedassets1.assets_1115.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1115
+  },
+  {
+    "name": "slot_spin_effect_01",
+    "file": "Images/Assets/sharedassets1.assets_1116.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1116
+  },
+  {
+    "name": "Sale_off_55",
+    "file": "Images/Assets/sharedassets1.assets_1117.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1117
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1118.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1118
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1119.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1119
+  },
+  {
+    "name": "progress_bat_album_01",
+    "file": "Images/Assets/sharedassets1.assets_1120.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1120
+  },
+  {
+    "name": "bg_slot_icon_home_blue",
+    "file": "Images/Assets/sharedassets1.assets_1121.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1121
+  },
+  {
+    "name": "05_Decoration_ORNAMENT",
+    "file": "Images/Assets/sharedassets1.assets_1122.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1122
+  },
+  {
+    "name": "04_Xmas_Gift_NUTCRACKER",
+    "file": "Images/Assets/sharedassets1.assets_1123.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1123
+  },
+  {
+    "name": "icon_check_green",
+    "file": "Images/Assets/sharedassets1.assets_1124.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1124
+  },
+  {
+    "name": "progress_bar",
+    "file": "Images/Assets/sharedassets1.assets_1125.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1125
+  },
+  {
+    "name": "icon_image_text",
+    "file": "Images/Assets/sharedassets1.assets_1126.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1126
+  },
+  {
+    "name": "05_Xmas_Eve_GINGER_BAKE",
+    "file": "Images/Assets/sharedassets1.assets_1127.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1127
+  },
+  {
+    "name": "deco_snow_chat_box_01",
+    "file": "Images/Assets/sharedassets1.assets_1128.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1128
+  },
+  {
+    "name": "bg_slot_tag",
+    "file": "Images/Assets/sharedassets1.assets_1129.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1129
+  },
+  {
+    "name": "ticket_premium",
+    "file": "Images/Assets/sharedassets1.assets_1130.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1130
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1131.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1131
+  },
+  {
+    "name": "effect",
+    "file": "Images/Assets/sharedassets1.assets_1132.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1132
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1133.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1133
+  },
+  {
+    "name": "bg_slot_icon_home_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1134.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1134
+  },
+  {
+    "name": "icon_music",
+    "file": "Images/Assets/sharedassets1.assets_1135.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1135
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_1136.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1136
+  },
+  {
+    "name": "popup_slot_title_06",
+    "file": "Images/Assets/sharedassets1.assets_1137.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1137
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1138.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1138
+  },
+  {
+    "name": "arrow_01",
+    "file": "Images/Assets/sharedassets1.assets_1139.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1139
+  },
+  {
+    "name": "image_chest_1sr",
+    "file": "Images/Assets/sharedassets1.assets_1140.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1140
+  },
+  {
+    "name": "popup_pack_02",
+    "file": "Images/Assets/sharedassets1.assets_1141.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1141
+  },
+  {
+    "name": "title_Christmas_Collection",
+    "file": "Images/Assets/sharedassets1.assets_1142.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1142
+  },
+  {
+    "name": "icon_first_try_win",
+    "file": "Images/Assets/sharedassets1.assets_1143.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1143
+  },
+  {
+    "name": "03_Xmas_Gift_PAPERCRAFT",
+    "file": "Images/Assets/sharedassets1.assets_1144.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1144
+  },
+  {
+    "name": "icon_cardpack_03_epic_01",
+    "file": "Images/Assets/sharedassets1.assets_1145.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1145
+  },
+  {
+    "name": "slot_icon_text_speed_up_pack",
+    "file": "Images/Assets/sharedassets1.assets_1146.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1146
+  },
+  {
+    "name": "bg_slot_icon_home_halloween_pack",
+    "file": "Images/Assets/sharedassets1.assets_1147.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1147
+  },
+  {
+    "name": "titleCongrats",
+    "file": "Images/Assets/sharedassets1.assets_1148.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1148
+  },
+  {
+    "name": "image_02",
+    "file": "Images/Assets/sharedassets1.assets_1149.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1149
+  },
+  {
+    "name": "bt_album_01",
+    "file": "Images/Assets/sharedassets1.assets_1150.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1150
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1151.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1151
+  },
+  {
+    "name": "image_medal_2nd",
+    "file": "Images/Assets/sharedassets1.assets_1152.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1152
+  },
+  {
+    "name": "progress_bar_Grandprize_02",
+    "file": "Images/Assets/sharedassets1.assets_1153.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1153
+  },
+  {
+    "name": "image_04",
+    "file": "Images/Assets/sharedassets1.assets_1154.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1154
+  },
+  {
+    "name": "07_Sweet_GINGER_HOUSE",
+    "file": "Images/Assets/sharedassets1.assets_1155.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1155
+  },
+  {
+    "name": "icon_card_halloween_03",
+    "file": "Images/Assets/sharedassets1.assets_1156.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1156
+  },
+  {
+    "name": "card_collection_up_02",
+    "file": "Images/Assets/sharedassets1.assets_1157.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1157
+  },
+  {
+    "name": "bt_edit",
+    "file": "Images/Assets/sharedassets1.assets_1158.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1158
+  },
+  {
+    "name": "slot_text_name_reward",
+    "file": "Images/Assets/sharedassets1.assets_1159.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1159
+  },
+  {
+    "name": "icon_time",
+    "file": "Images/Assets/sharedassets1.assets_1160.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1160
+  },
+  {
+    "name": "bg_slot_reward",
+    "file": "Images/Assets/sharedassets1.assets_1161.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1161
+  },
+  {
+    "name": "Cirle_level_ON",
+    "file": "Images/Assets/sharedassets1.assets_1162.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1162
+  },
+  {
+    "name": "progress_bar_02",
+    "file": "Images/Assets/sharedassets1.assets_1163.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1163
+  },
+  {
+    "name": "09_Winter_WINTER_RIDE",
+    "file": "Images/Assets/sharedassets1.assets_1164.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1164
+  },
+  {
+    "name": "bg_slot_icon_home_cyan",
+    "file": "Images/Assets/sharedassets1.assets_1165.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1165
+  },
+  {
+    "name": "slot_text_pack_03",
+    "file": "Images/Assets/sharedassets1.assets_1166.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1166
+  },
+  {
+    "name": "popup_slot_title _pink",
+    "file": "Images/Assets/sharedassets1.assets_1167.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1167
+  },
+  {
+    "name": "image_apple",
+    "file": "Images/Assets/sharedassets1.assets_1168.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1168
+  },
+  {
+    "name": "08_Decoration_XMAS_TREE",
+    "file": "Images/Assets/sharedassets1.assets_1169.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1169
+  },
+  {
+    "name": "top_bar_slot_02_b",
+    "file": "Images/Assets/sharedassets1.assets_1170.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1170
+  },
+  {
+    "name": "image_starter_pack",
+    "file": "Images/Assets/sharedassets1.assets_1171.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1171
+  },
+  {
+    "name": "icon_buy_Pre_lv00",
+    "file": "Images/Assets/sharedassets1.assets_1172.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1172
+  },
+  {
+    "name": "bg_01",
+    "file": "Images/Assets/sharedassets1.assets_1173.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1173
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_1174.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1174
+  },
+  {
+    "name": "icon_time",
+    "file": "Images/Assets/sharedassets1.assets_1175.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1175
+  },
+  {
+    "name": "effect_circle_set",
+    "file": "Images/Assets/sharedassets1.assets_1176.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1176
+  },
+  {
+    "name": "bt_gray_4",
+    "file": "Images/Assets/sharedassets1.assets_1177.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1177
+  },
+  {
+    "name": "icon_booster_confirm",
+    "file": "Images/Assets/sharedassets1.assets_1178.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1178
+  },
+  {
+    "name": "04_Santa_XMAS_POLE",
+    "file": "Images/Assets/sharedassets1.assets_1179.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1179
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_1180.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1180
+  },
+  {
+    "name": "progress_circle_01",
+    "file": "Images/Assets/sharedassets1.assets_1181.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1181
+  },
+  {
+    "name": "slot_icon_text_halloween_pack",
+    "file": "Images/Assets/sharedassets1.assets_1182.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1182
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1183.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1183
+  },
+  {
+    "name": "icon_total_cups",
+    "file": "Images/Assets/sharedassets1.assets_1184.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1184
+  },
+  {
+    "name": "icon_ads",
+    "file": "Images/Assets/sharedassets1.assets_1185.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1185
+  },
+  {
+    "name": "title_Halloween_spin",
+    "file": "Images/Assets/sharedassets1.assets_1186.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1186
+  },
+  {
+    "name": "bg_slot_reward",
+    "file": "Images/Assets/sharedassets1.assets_1187.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1187
+  },
+  {
+    "name": "top_shop_02",
+    "file": "Images/Assets/sharedassets1.assets_1188.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1188
+  },
+  {
+    "name": "currency_ticket_spin",
+    "file": "Images/Assets/sharedassets1.assets_1189.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1189
+  },
+  {
+    "name": "bt_01_green 1",
+    "file": "Images/Assets/sharedassets1.assets_1190.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1190
+  },
+  {
+    "name": "chat_01",
+    "file": "Images/Assets/sharedassets1.assets_1191.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1191
+  },
+  {
+    "name": "slot_item_free",
+    "file": "Images/Assets/sharedassets1.assets_1192.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1192
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_1193.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1193
+  },
+  {
+    "name": "icon_star_collection_down_01",
+    "file": "Images/Assets/sharedassets1.assets_1194.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1194
+  },
+  {
+    "name": "bottom_bar_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1195.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1195
+  },
+  {
+    "name": "image_bg",
+    "file": "Images/Assets/sharedassets1.assets_1196.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1196
+  },
+  {
+    "name": "frame_avatar_03",
+    "file": "Images/Assets/sharedassets1.assets_1197.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1197
+  },
+  {
+    "name": "icon_chest_Free_lv05-25",
+    "file": "Images/Assets/sharedassets1.assets_1198.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1198
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_1199.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1199
+  },
+  {
+    "name": "icon_lock",
+    "file": "Images/Assets/sharedassets1.assets_1200.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1200
+  },
+  {
+    "name": "slot_text_number_ON",
+    "file": "Images/Assets/sharedassets1.assets_1201.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1201
+  },
+  {
+    "name": "image_character_cake",
+    "file": "Images/Assets/sharedassets1.assets_1202.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1202
+  },
+  {
+    "name": "bg_slot_player_other",
+    "file": "Images/Assets/sharedassets1.assets_1203.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1203
+  },
+  {
+    "name": "icon_break_heart",
+    "file": "Images/Assets/sharedassets1.assets_1204.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1204
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1205.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1205
+  },
+  {
+    "name": "circle",
+    "file": "Images/Assets/sharedassets1.assets_1206.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1206
+  },
+  {
+    "name": "progress_bar_01",
+    "file": "Images/Assets/sharedassets1.assets_1207.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1207
+  },
+  {
+    "name": "level_unlock_02",
+    "file": "Images/Assets/sharedassets1.assets_1208.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1208
+  },
+  {
+    "name": "icon_lock_02",
+    "file": "Images/Assets/sharedassets1.assets_1209.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1209
+  },
+  {
+    "name": "bg_slot_icon_home_christmas_collection",
+    "file": "Images/Assets/sharedassets1.assets_1210.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1210
+  },
+  {
+    "name": "image_character_03",
+    "file": "Images/Assets/sharedassets1.assets_1211.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1211
+  },
+  {
+    "name": "chat_box_01",
+    "file": "Images/Assets/sharedassets1.assets_1212.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1212
+  },
+  {
+    "name": "image_snow",
+    "file": "Images/Assets/sharedassets1.assets_1213.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1213
+  },
+  {
+    "name": "Ant_ShadowBlack",
+    "file": "Images/Assets/sharedassets1.assets_1214.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1214
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1215.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1215
+  },
+  {
+    "name": "icon_coin_pack_06",
+    "file": "Images/Assets/sharedassets1.assets_1216.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1216
+  },
+  {
+    "name": "text",
+    "file": "Images/Assets/sharedassets1.assets_1217.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1217
+  },
+  {
+    "name": "bt_add",
+    "file": "Images/Assets/sharedassets1.assets_1218.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1218
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1219.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1219
+  },
+  {
+    "name": "bg_avatar_21",
+    "file": "Images/Assets/sharedassets1.assets_1220.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1220
+  },
+  {
+    "name": "icon_chest_Pre_Lv25",
+    "file": "Images/Assets/sharedassets1.assets_1221.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1221
+  },
+  {
+    "name": "popup_bg_slot_top10",
+    "file": "Images/Assets/sharedassets1.assets_1222.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1222
+  },
+  {
+    "name": "slot_text_number_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1223.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1223
+  },
+  {
+    "name": "bg_parttern",
+    "file": "Images/Assets/sharedassets1.assets_1224.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1224
+  },
+  {
+    "name": "bt_green_6",
+    "file": "Images/Assets/sharedassets1.assets_1225.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1225
+  },
+  {
+    "name": "icon_booster_UFO",
+    "file": "Images/Assets/sharedassets1.assets_1226.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1226
+  },
+  {
+    "name": "bg_christmas",
+    "file": "Images/Assets/sharedassets1.assets_1227.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1227
+  },
+  {
+    "name": "icon_cardpack_04_special",
+    "file": "Images/Assets/sharedassets1.assets_1228.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1228
+  },
+  {
+    "name": "slot_text_rank_top10",
+    "file": "Images/Assets/sharedassets1.assets_1229.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1229
+  },
+  {
+    "name": "image_character_snowman",
+    "file": "Images/Assets/sharedassets1.assets_1230.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1230
+  },
+  {
+    "name": "08_Winter_SNOW_DUDE",
+    "file": "Images/Assets/sharedassets1.assets_1231.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1231
+  },
+  {
+    "name": "icon_cardpack_03_epic",
+    "file": "Images/Assets/sharedassets1.assets_1232.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1232
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1233.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1233
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1234.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1234
+  },
+  {
+    "name": "icon_image_03_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1235.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1235
+  },
+  {
+    "name": "line_chat_box",
+    "file": "Images/Assets/sharedassets1.assets_1236.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1236
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1237.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1237
+  },
+  {
+    "name": "image_03",
+    "file": "Images/Assets/sharedassets1.assets_1238.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1238
+  },
+  {
+    "name": "bt_yellow_04",
+    "file": "Images/Assets/sharedassets1.assets_1239.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1239
+  },
+  {
+    "name": "icon_star_mini",
+    "file": "Images/Assets/sharedassets1.assets_1240.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1240
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1241.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1241
+  },
+  {
+    "name": "slot_image",
+    "file": "Images/Assets/sharedassets1.assets_1242.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1242
+  },
+  {
+    "name": "slot_spin_set_01",
+    "file": "Images/Assets/sharedassets1.assets_1243.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1243
+  },
+  {
+    "name": "image_icon_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1244.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1244
+  },
+  {
+    "name": "bt_up",
+    "file": "Images/Assets/sharedassets1.assets_1245.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1245
+  },
+  {
+    "name": "text",
+    "file": "Images/Assets/sharedassets1.assets_1246.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1246
+  },
+  {
+    "name": "bt_white",
+    "file": "Images/Assets/sharedassets1.assets_1247.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1247
+  },
+  {
+    "name": "icon_life_max8",
+    "file": "Images/Assets/sharedassets1.assets_1248.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1248
+  },
+  {
+    "name": "icon_bottom_lock",
+    "file": "Images/Assets/sharedassets1.assets_1249.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1249
+  },
+  {
+    "name": "slot_icon_text_green",
+    "file": "Images/Assets/sharedassets1.assets_1250.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1250
+  },
+  {
+    "name": "slot_text_reward",
+    "file": "Images/Assets/sharedassets1.assets_1251.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1251
+  },
+  {
+    "name": "flash",
+    "file": "Images/Assets/sharedassets1.assets_1252.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1252
+  },
+  {
+    "name": "bt_red_2",
+    "file": "Images/Assets/sharedassets1.assets_1253.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1253
+  },
+  {
+    "name": "icon_card_ant",
+    "file": "Images/Assets/sharedassets1.assets_1254.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1254
+  },
+  {
+    "name": "04_Xmas_Eve_FIREPLACE",
+    "file": "Images/Assets/sharedassets1.assets_1255.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1255
+  },
+  {
+    "name": "05_Winter_MAILBOX",
+    "file": "Images/Assets/sharedassets1.assets_1256.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1256
+  },
+  {
+    "name": "bg_slot_player_main",
+    "file": "Images/Assets/sharedassets1.assets_1257.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1257
+  },
+  {
+    "name": "popup_christmas_introdution",
+    "file": "Images/Assets/sharedassets1.assets_1258.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1258
+  },
+  {
+    "name": "bt_gray_1_ON",
+    "file": "Images/Assets/sharedassets1.assets_1259.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1259
+  },
+  {
+    "name": "slot_text_notice",
+    "file": "Images/Assets/sharedassets1.assets_1260.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1260
+  },
+  {
+    "name": "icon_haptics",
+    "file": "Images/Assets/sharedassets1.assets_1261.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1261
+  },
+  {
+    "name": "image_picnic_planket",
+    "file": "Images/Assets/sharedassets1.assets_1262.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1262
+  },
+  {
+    "name": "slot_spin_white_mask_01",
+    "file": "Images/Assets/sharedassets1.assets_1263.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1263
+  },
+  {
+    "name": "popup_pack_Food_Pass",
+    "file": "Images/Assets/sharedassets1.assets_1264.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1264
+  },
+  {
+    "name": "Sale_off_20",
+    "file": "Images/Assets/sharedassets1.assets_1265.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1265
+  },
+  {
+    "name": "bg_avatar_33",
+    "file": "Images/Assets/sharedassets1.assets_1266.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1266
+  },
+  {
+    "name": "icon_giftbox_01",
+    "file": "Images/Assets/sharedassets1.assets_1267.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1267
+  },
+  {
+    "name": "chat_box_03",
+    "file": "Images/Assets/sharedassets1.assets_1268.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1268
+  },
+  {
+    "name": "bg_avatar_32",
+    "file": "Images/Assets/sharedassets1.assets_1269.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1269
+  },
+  {
+    "name": "text_fail",
+    "file": "Images/Assets/sharedassets1.assets_1270.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1270
+  },
+  {
+    "name": "bt_leaderboard_top_bar_OFF_left_01",
+    "file": "Images/Assets/sharedassets1.assets_1271.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1271
+  },
+  {
+    "name": "arrow_02",
+    "file": "Images/Assets/sharedassets1.assets_1272.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1272
+  },
+  {
+    "name": "icon_chest_christmas",
+    "file": "Images/Assets/sharedassets1.assets_1273.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1273
+  },
+  {
+    "name": "09_Santa_TOY_WORKSHOP",
+    "file": "Images/Assets/sharedassets1.assets_1274.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1274
+  },
+  {
+    "name": "icon_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets1.assets_1275.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1275
+  },
+  {
+    "name": "frame_avatar_08_home_collection",
+    "file": "Images/Assets/sharedassets1.assets_1276.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1276
+  },
+  {
+    "name": "notice",
+    "file": "Images/Assets/sharedassets1.assets_1277.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1277
+  },
+  {
+    "name": "title_Halloween_Treats",
+    "file": "Images/Assets/sharedassets1.assets_1278.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1278
+  },
+  {
+    "name": "New_tag",
+    "file": "Images/Assets/sharedassets1.assets_1279.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1279
+  },
+  {
+    "name": "slot_text_time (1)",
+    "file": "Images/Assets/sharedassets1.assets_1280.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1280
+  },
+  {
+    "name": "bg_avatar_28",
+    "file": "Images/Assets/sharedassets1.assets_1281.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1281
+  },
+  {
+    "name": "icon_booster_minigun_02",
+    "file": "Images/Assets/sharedassets1.assets_1282.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1282
+  },
+  {
+    "name": "progress_bat_album_01",
+    "file": "Images/Assets/sharedassets1.assets_1283.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1283
+  },
+  {
+    "name": "bt_green",
+    "file": "Images/Assets/sharedassets1.assets_1284.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1284
+  },
+  {
+    "name": "icon_sound",
+    "file": "Images/Assets/sharedassets1.assets_1285.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1285
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1286.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1286
+  },
+  {
+    "name": "icon_achievement",
+    "file": "Images/Assets/sharedassets1.assets_1287.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1287
+  },
+  {
+    "name": "bt_edit_profile_normal_01",
+    "file": "Images/Assets/sharedassets1.assets_1288.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1288
+  },
+  {
+    "name": "frame_avatar_04",
+    "file": "Images/Assets/sharedassets1.assets_1289.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1289
+  },
+  {
+    "name": "deco_snow_chat_box_02",
+    "file": "Images/Assets/sharedassets1.assets_1290.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1290
+  },
+  {
+    "name": "popup_bg_slot_reward",
+    "file": "Images/Assets/sharedassets1.assets_1291.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1291
+  },
+  {
+    "name": "01_Treats_LOLLIPOP",
+    "file": "Images/Assets/sharedassets1.assets_1292.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1292
+  },
+  {
+    "name": "image_03",
+    "file": "Images/Assets/sharedassets1.assets_1293.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1293
+  },
+  {
+    "name": "icon_coin_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_1294.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1294
+  },
+  {
+    "name": "mask_slot_list_rank",
+    "file": "Images/Assets/sharedassets1.assets_1295.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1295
+  },
+  {
+    "name": "slot_text_01",
+    "file": "Images/Assets/sharedassets1.assets_1296.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1296
+  },
+  {
+    "name": "popup_slot_text",
+    "file": "Images/Assets/sharedassets1.assets_1297.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1297
+  },
+  {
+    "name": "image_pack_01_NoADs",
+    "file": "Images/Assets/sharedassets1.assets_1298.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1298
+  },
+  {
+    "name": "chat_01",
+    "file": "Images/Assets/sharedassets1.assets_1299.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1299
+  },
+  {
+    "name": "icon_cardpack_04_special_01",
+    "file": "Images/Assets/sharedassets1.assets_1300.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1300
+  },
+  {
+    "name": "bg_avatar_23",
+    "file": "Images/Assets/sharedassets1.assets_1301.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1301
+  },
+  {
+    "name": "bt_gray_5",
+    "file": "Images/Assets/sharedassets1.assets_1302.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1302
+  },
+  {
+    "name": "bt_green_shop",
+    "file": "Images/Assets/sharedassets1.assets_1303.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1303
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1304.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1304
+  },
+  {
+    "name": "bg_slot_icon_home_blue",
+    "file": "Images/Assets/sharedassets1.assets_1305.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1305
+  },
+  {
+    "name": "icon_bottom_leaderboard",
+    "file": "Images/Assets/sharedassets1.assets_1306.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1306
+  },
+  {
+    "name": "top_shop",
+    "file": "Images/Assets/sharedassets1.assets_1307.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1307
+  },
+  {
+    "name": "show_notice",
+    "file": "Images/Assets/sharedassets1.assets_1308.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1308
+  },
+  {
+    "name": "bg_avatar_14",
+    "file": "Images/Assets/sharedassets1.assets_1309.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1309
+  },
+  {
+    "name": "icon_booster_minigun",
+    "file": "Images/Assets/sharedassets1.assets_1310.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1310
+  },
+  {
+    "name": "bt_leaderboard_top_bar_ON_right_01",
+    "file": "Images/Assets/sharedassets1.assets_1311.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1311
+  },
+  {
+    "name": "icon_booster_UFO",
+    "file": "Images/Assets/sharedassets1.assets_1312.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1312
+  },
+  {
+    "name": "bar_ON",
+    "file": "Images/Assets/sharedassets1.assets_1313.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1313
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1314.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1314
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_1315.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1315
+  },
+  {
+    "name": "bt_close",
+    "file": "Images/Assets/sharedassets1.assets_1316.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1316
+  },
+  {
+    "name": "Title",
+    "file": "Images/Assets/sharedassets1.assets_1317.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1317
+  },
+  {
+    "name": "deco_snow_popup_set_01",
+    "file": "Images/Assets/sharedassets1.assets_1318.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1318
+  },
+  {
+    "name": "chat_02",
+    "file": "Images/Assets/sharedassets1.assets_1319.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1319
+  },
+  {
+    "name": "icon_chest_Pre_Lv30",
+    "file": "Images/Assets/sharedassets1.assets_1320.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1320
+  },
+  {
+    "name": "bt_edit_profile_selected_03",
+    "file": "Images/Assets/sharedassets1.assets_1321.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1321
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1322.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1322
+  },
+  {
+    "name": "02_Xmas_Gift_TEDDY_BEAR",
+    "file": "Images/Assets/sharedassets1.assets_1323.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1323
+  },
+  {
+    "name": "arrow_02",
+    "file": "Images/Assets/sharedassets1.assets_1324.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1324
+  },
+  {
+    "name": "frame_avatar_05",
+    "file": "Images/Assets/sharedassets1.assets_1325.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1325
+  },
+  {
+    "name": "White",
+    "file": "Images/Assets/sharedassets1.assets_1326.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1326
+  },
+  {
+    "name": "bg_slot_text_profile",
+    "file": "Images/Assets/sharedassets1.assets_1327.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1327
+  },
+  {
+    "name": "05_Sweet_DONUT",
+    "file": "Images/Assets/sharedassets1.assets_1328.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1328
+  },
+  {
+    "name": "icon_booster_UFO",
+    "file": "Images/Assets/sharedassets1.assets_1329.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1329
+  },
+  {
+    "name": "glow (1)",
+    "file": "Images/Assets/sharedassets1.assets_1330.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1330
+  },
+  {
+    "name": "bt_info",
+    "file": "Images/Assets/sharedassets1.assets_1331.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1331
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1332.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1332
+  },
+  {
+    "name": "popup_bar_01",
+    "file": "Images/Assets/sharedassets1.assets_1333.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1333
+  },
+  {
+    "name": "bg_04",
+    "file": "Images/Assets/sharedassets1.assets_1334.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1334
+  },
+  {
+    "name": "bg_avatar_34",
+    "file": "Images/Assets/sharedassets1.assets_1335.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1335
+  },
+  {
+    "name": "icon_watch_video_02",
+    "file": "Images/Assets/sharedassets1.assets_1336.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1336
+  },
+  {
+    "name": "currency_life",
+    "file": "Images/Assets/sharedassets1.assets_1337.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1337
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets1.assets_1338.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1338
+  },
+  {
+    "name": "bt_green",
+    "file": "Images/Assets/sharedassets1.assets_1339.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1339
+  },
+  {
+    "name": "bg_mask_black",
+    "file": "Images/Assets/sharedassets1.assets_1340.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1340
+  },
+  {
+    "name": "icon_image_deco_01",
+    "file": "Images/Assets/sharedassets1.assets_1341.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1341
+  },
+  {
+    "name": "icon_coin_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_1342.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1342
+  },
+  {
+    "name": "icon_card_halloween_04",
+    "file": "Images/Assets/sharedassets1.assets_1343.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1343
+  },
+  {
+    "name": "popup_03",
+    "file": "Images/Assets/sharedassets1.assets_1344.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1344
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1345.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1345
+  },
+  {
+    "name": "image_Grand_Prize",
+    "file": "Images/Assets/sharedassets1.assets_1346.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1346
+  },
+  {
+    "name": "icon_time",
+    "file": "Images/Assets/sharedassets1.assets_1347.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1347
+  },
+  {
+    "name": "arrow_01",
+    "file": "Images/Assets/sharedassets1.assets_1348.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1348
+  },
+  {
+    "name": "02_Xmas_Eve_CANDLE",
+    "file": "Images/Assets/sharedassets1.assets_1349.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1349
+  },
+  {
+    "name": "image_04",
+    "file": "Images/Assets/sharedassets1.assets_1350.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1350
+  },
+  {
+    "name": "level_unlock_03",
+    "file": "Images/Assets/sharedassets1.assets_1351.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1351
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets1.assets_1352.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1352
+  },
+  {
+    "name": "01_Decoration_WREATH",
+    "file": "Images/Assets/sharedassets1.assets_1353.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1353
+  },
+  {
+    "name": "icon_time",
+    "file": "Images/Assets/sharedassets1.assets_1354.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1354
+  },
+  {
+    "name": "slot_text_cup_score_main",
+    "file": "Images/Assets/sharedassets1.assets_1355.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1355
+  },
+  {
+    "name": "bg_01_parttern",
+    "file": "Images/Assets/sharedassets1.assets_1356.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1356
+  },
+  {
+    "name": "popup_01",
+    "file": "Images/Assets/sharedassets1.assets_1357.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1357
+  },
+  {
+    "name": "slot_text_02",
+    "file": "Images/Assets/sharedassets1.assets_1358.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1358
+  },
+  {
+    "name": "icon_word_rank",
+    "file": "Images/Assets/sharedassets1.assets_1359.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1359
+  },
+  {
+    "name": "slot_text_big",
+    "file": "Images/Assets/sharedassets1.assets_1360.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1360
+  },
+  {
+    "name": "slot_text_cup_score_2nd_reward",
+    "file": "Images/Assets/sharedassets1.assets_1361.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1361
+  },
+  {
+    "name": "progress_bat_album_02",
+    "file": "Images/Assets/sharedassets1.assets_1362.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1362
+  },
+  {
+    "name": "slot_text_bonus_bank",
+    "file": "Images/Assets/sharedassets1.assets_1363.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1363
+  },
+  {
+    "name": "bg_effect_complete",
+    "file": "Images/Assets/sharedassets1.assets_1364.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1364
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1365.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1365
+  },
+  {
+    "name": "bt_yellow",
+    "file": "Images/Assets/sharedassets1.assets_1366.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1366
+  },
+  {
+    "name": "island_level_00",
+    "file": "Images/Assets/sharedassets1.assets_1367.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1367
+  },
+  {
+    "name": "icon_life_infinity",
+    "file": "Images/Assets/sharedassets1.assets_1368.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1368
+  },
+  {
+    "name": "ticket_Free",
+    "file": "Images/Assets/sharedassets1.assets_1369.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1369
+  },
+  {
+    "name": "slot_icon_text_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1370.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1370
+  },
+  {
+    "name": "0_home",
+    "file": "Images/Assets/sharedassets1.assets_1371.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1371
+  },
+  {
+    "name": "popup_bonus",
+    "file": "Images/Assets/sharedassets1.assets_1372.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1372
+  },
+  {
+    "name": "06_Decoration_SNOW_GLOBE",
+    "file": "Images/Assets/sharedassets1.assets_1373.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1373
+  },
+  {
+    "name": "bg_leaderboard",
+    "file": "Images/Assets/sharedassets1.assets_1374.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1374
+  },
+  {
+    "name": "slot_text_review",
+    "file": "Images/Assets/sharedassets1.assets_1375.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1375
+  },
+  {
+    "name": "07_Xmas_Gift_SURPRISE!",
+    "file": "Images/Assets/sharedassets1.assets_1376.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1376
+  },
+  {
+    "name": "bt_Activate",
+    "file": "Images/Assets/sharedassets1.assets_1377.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1377
+  },
+  {
+    "name": "bt_close",
+    "file": "Images/Assets/sharedassets1.assets_1378.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1378
+  },
+  {
+    "name": "card_collection_down_02",
+    "file": "Images/Assets/sharedassets1.assets_1379.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1379
+  },
+  {
+    "name": "02_Santa_GIFT_BAG",
+    "file": "Images/Assets/sharedassets1.assets_1380.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1380
+  },
+  {
+    "name": "icon_albums_Completed",
+    "file": "Images/Assets/sharedassets1.assets_1381.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1381
+  },
+  {
+    "name": "image_Foreground_01",
+    "file": "Images/Assets/sharedassets1.assets_1382.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1382
+  },
+  {
+    "name": "icon_card_halloween_05",
+    "file": "Images/Assets/sharedassets1.assets_1383.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1383
+  },
+  {
+    "name": "slot_spin_bonus_02",
+    "file": "Images/Assets/sharedassets1.assets_1384.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1384
+  },
+  {
+    "name": "line_yellow_bg",
+    "file": "Images/Assets/sharedassets1.assets_1385.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1385
+  },
+  {
+    "name": "popup_pack_05",
+    "file": "Images/Assets/sharedassets1.assets_1386.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1386
+  },
+  {
+    "name": "progress_circle_02",
+    "file": "Images/Assets/sharedassets1.assets_1387.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1387
+  },
+  {
+    "name": "bt_green",
+    "file": "Images/Assets/sharedassets1.assets_1388.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1388
+  },
+  {
+    "name": "popup_bg_slot_1st",
+    "file": "Images/Assets/sharedassets1.assets_1389.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1389
+  },
+  {
+    "name": "bt_green_mini",
+    "file": "Images/Assets/sharedassets1.assets_1390.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1390
+  },
+  {
+    "name": "bt_down",
+    "file": "Images/Assets/sharedassets1.assets_1391.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1391
+  },
+  {
+    "name": "01_Winter_SNOWFLAKE",
+    "file": "Images/Assets/sharedassets1.assets_1392.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1392
+  },
+  {
+    "name": "title_card_pack",
+    "file": "Images/Assets/sharedassets1.assets_1393.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1393
+  },
+  {
+    "name": "image_chest_3rd 1",
+    "file": "Images/Assets/sharedassets1.assets_1394.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1394
+  },
+  {
+    "name": "02_Decoration_STAR_TOPPER",
+    "file": "Images/Assets/sharedassets1.assets_1395.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1395
+  },
+  {
+    "name": "bottom_bar_ON",
+    "file": "Images/Assets/sharedassets1.assets_1396.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1396
+  },
+  {
+    "name": "bg_slot_icon_home_halloween_pack",
+    "file": "Images/Assets/sharedassets1.assets_1397.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1397
+  },
+  {
+    "name": "bt_yellow_PLAY",
+    "file": "Images/Assets/sharedassets1.assets_1398.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1398
+  },
+  {
+    "name": "slot_icon_text_thanksgiving_feast",
+    "file": "Images/Assets/sharedassets1.assets_1399.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1399
+  },
+  {
+    "name": "Cirle_level_OFF",
+    "file": "Images/Assets/sharedassets1.assets_1400.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1400
+  },
+  {
+    "name": "image_no_Ads",
+    "file": "Images/Assets/sharedassets1.assets_1401.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1401
+  },
+  {
+    "name": "slot_text_cup_score_1st_reward",
+    "file": "Images/Assets/sharedassets1.assets_1402.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1402
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets1.assets_1403.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1403
+  },
+  {
+    "name": "09_Sweet_CANDY_JAR",
+    "file": "Images/Assets/sharedassets1.assets_1404.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1404
+  },
+  {
+    "name": "popup_01",
+    "file": "Images/Assets/sharedassets1.assets_1405.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1405
+  },
+  {
+    "name": "icon_booster_add_slot",
+    "file": "Images/Assets/sharedassets1.assets_1406.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1406
+  },
+  {
+    "name": "01_Santa_SANTA_HAT",
+    "file": "Images/Assets/sharedassets1.assets_1407.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1407
+  },
+  {
+    "name": "icon_coin_pack_02_big",
+    "file": "Images/Assets/sharedassets1.assets_1408.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1408
+  },
+  {
+    "name": "bg_slot_icon_home_purple",
+    "file": "Images/Assets/sharedassets1.assets_1409.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1409
+  },
+  {
+    "name": "ribbon_set",
+    "file": "Images/Assets/sharedassets1.assets_1410.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1410
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/sharedassets1.assets_1411.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1411
+  },
+  {
+    "name": "icon_sets_completed",
+    "file": "Images/Assets/sharedassets1.assets_1412.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1412
+  },
+  {
+    "name": "icon_max_streak_wins",
+    "file": "Images/Assets/sharedassets1.assets_1413.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1413
+  },
+  {
+    "name": "icon_coin_pack_02_big",
+    "file": "Images/Assets/sharedassets1.assets_1414.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1414
+  },
+  {
+    "name": "chat_box_01",
+    "file": "Images/Assets/sharedassets1.assets_1415.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1415
+  },
+  {
+    "name": "image_bank_01",
+    "file": "Images/Assets/sharedassets1.assets_1416.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1416
+  },
+  {
+    "name": "09_Decoration_SNOW_LANTERN",
+    "file": "Images/Assets/sharedassets1.assets_1417.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1417
+  },
+  {
+    "name": "popup_pack",
+    "file": "Images/Assets/sharedassets1.assets_1418.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1418
+  },
+  {
+    "name": "popup_slot_pack",
+    "file": "Images/Assets/sharedassets1.assets_1419.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1419
+  },
+  {
+    "name": "ribbon",
+    "file": "Images/Assets/sharedassets1.assets_1420.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1420
+  },
+  {
+    "name": "bt_leaderboard_top_bar_ON_left_01",
+    "file": "Images/Assets/sharedassets1.assets_1421.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1421
+  },
+  {
+    "name": "bg_avatar_12",
+    "file": "Images/Assets/sharedassets1.assets_1422.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1422
+  },
+  {
+    "name": "popup_pack_03",
+    "file": "Images/Assets/sharedassets1.assets_1423.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1423
+  },
+  {
+    "name": "bg_deco_top_right",
+    "file": "Images/Assets/sharedassets1.assets_1424.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1424
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets1.assets_1425.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1425
+  },
+  {
+    "name": "image",
+    "file": "Images/Assets/sharedassets1.assets_1426.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1426
+  },
+  {
+    "name": "icon_booster_add_slot",
+    "file": "Images/Assets/sharedassets1.assets_1427.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1427
+  },
+  {
+    "name": "image_leaderboard",
+    "file": "Images/Assets/sharedassets1.assets_1428.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1428
+  },
+  {
+    "name": "slot_icon_text_blue",
+    "file": "Images/Assets/sharedassets1.assets_1429.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1429
+  },
+  {
+    "name": "chat_box_01",
+    "file": "Images/Assets/sharedassets1.assets_1430.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1430
+  },
+  {
+    "name": "slot_pack_02_Mega_Speed_Pack",
+    "file": "Images/Assets/sharedassets1.assets_1431.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1431
+  },
+  {
+    "name": "icon_DarkMode",
+    "file": "Images/Assets/sharedassets1.assets_1432.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1432
+  },
+  {
+    "name": "image_icon_spin_christmas",
+    "file": "Images/Assets/sharedassets1.assets_1433.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1433
+  },
+  {
+    "name": "bt_purple_04",
+    "file": "Images/Assets/sharedassets1.assets_1434.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1434
+  },
+  {
+    "name": "image_medal_1st",
+    "file": "Images/Assets/sharedassets1.assets_1435.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1435
+  },
+  {
+    "name": "line_black_bg",
+    "file": "Images/Assets/sharedassets1.assets_1436.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1436
+  },
+  {
+    "name": "bt_edit_profile_normal_03",
+    "file": "Images/Assets/sharedassets1.assets_1437.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1437
+  },
+  {
+    "name": "07_Winter_TOWN_TREE",
+    "file": "Images/Assets/sharedassets1.assets_1438.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1438
+  },
+  {
+    "name": "image_03",
+    "file": "Images/Assets/sharedassets1.assets_1439.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1439
+  },
+  {
+    "name": "05_Santa_SANTA_HOUSE",
+    "file": "Images/Assets/sharedassets1.assets_1440.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1440
+  },
+  {
+    "name": "iconChristmas",
+    "file": "Images/Assets/sharedassets1.assets_1441.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1441
+  },
+  {
+    "name": "popup_slot_pack_christmas_03",
+    "file": "Images/Assets/sharedassets1.assets_1442.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1442
+  },
+  {
+    "name": "image_pack_02",
+    "file": "Images/Assets/sharedassets1.assets_1443.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1443
+  },
+  {
+    "name": "icon_mini_ads",
+    "file": "Images/Assets/sharedassets1.assets_1444.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1444
+  },
+  {
+    "name": "bg_avatar_13",
+    "file": "Images/Assets/sharedassets1.assets_1445.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1445
+  },
+  {
+    "name": "bt_red_PLAY",
+    "file": "Images/Assets/sharedassets1.assets_1446.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1446
+  },
+  {
+    "name": "icon_mini_gift",
+    "file": "Images/Assets/sharedassets1.assets_1447.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1447
+  },
+  {
+    "name": "bg_avatar_27",
+    "file": "Images/Assets/sharedassets1.assets_1448.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1448
+  },
+  {
+    "name": "bg_slot_reward",
+    "file": "Images/Assets/sharedassets1.assets_1449.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1449
+  },
+  {
+    "name": "image_icon_pack_christmas",
+    "file": "Images/Assets/sharedassets1.assets_1450.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1450
+  },
+  {
+    "name": "image",
+    "file": "Images/Assets/sharedassets1.assets_1451.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1451
+  },
+  {
+    "name": "icon_mini_check",
+    "file": "Images/Assets/sharedassets1.assets_1452.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1452
+  },
+  {
+    "name": "chat_02",
+    "file": "Images/Assets/sharedassets1.assets_1453.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1453
+  },
+  {
+    "name": "icon_card_halloween_02",
+    "file": "Images/Assets/sharedassets1.assets_1454.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1454
+  },
+  {
+    "name": "slot_spin_effect_02",
+    "file": "Images/Assets/sharedassets1.assets_1455.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1455
+  },
+  {
+    "name": "image_pack_01",
+    "file": "Images/Assets/sharedassets1.assets_1456.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1456
+  },
+  {
+    "name": "icon_coin_pack_04",
+    "file": "Images/Assets/sharedassets1.assets_1457.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1457
+  },
+  {
+    "name": "slot_text_cost",
+    "file": "Images/Assets/sharedassets1.assets_1458.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1458
+  },
+  {
+    "name": "icon_booster_add_slot",
+    "file": "Images/Assets/sharedassets1.assets_1459.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1459
+  },
+  {
+    "name": "popup_bar_01",
+    "file": "Images/Assets/sharedassets1.assets_1460.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1460
+  },
+  {
+    "name": "03_Santa_NORTH_POLE",
+    "file": "Images/Assets/sharedassets1.assets_1461.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1461
+  },
+  {
+    "name": "Layer 9 copy 3",
+    "file": "Images/Assets/sharedassets1.assets_1462.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1462
+  },
+  {
+    "name": "icon_chest",
+    "file": "Images/Assets/sharedassets1.assets_1463.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1463
+  },
+  {
+    "name": "bg_slot_icon_home_blue",
+    "file": "Images/Assets/sharedassets1.assets_1464.png",
+    "asset": "sharedassets1.assets",
+    "path_id": 1464
+  },
+  {
+    "name": "tilemapLake_13",
+    "file": "Images/Assets/sharedassets2.assets_788.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 788
+  },
+  {
+    "name": "tilemapLake_40",
+    "file": "Images/Assets/sharedassets2.assets_789.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 789
+  },
+  {
+    "name": "tilemapLake_25",
+    "file": "Images/Assets/sharedassets2.assets_790.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 790
+  },
+  {
+    "name": "tilemapLake_31",
+    "file": "Images/Assets/sharedassets2.assets_791.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 791
+  },
+  {
+    "name": "tilemapLake_10",
+    "file": "Images/Assets/sharedassets2.assets_792.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 792
+  },
+  {
+    "name": "tilemapLake_8",
+    "file": "Images/Assets/sharedassets2.assets_793.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 793
+  },
+  {
+    "name": "tilemapLake_44",
+    "file": "Images/Assets/sharedassets2.assets_794.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 794
+  },
+  {
+    "name": "tilemapLake_29",
+    "file": "Images/Assets/sharedassets2.assets_795.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 795
+  },
+  {
+    "name": "tilemapLake_24",
+    "file": "Images/Assets/sharedassets2.assets_796.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 796
+  },
+  {
+    "name": "tilemapLake_22",
+    "file": "Images/Assets/sharedassets2.assets_797.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 797
+  },
+  {
+    "name": "tilemapLake_41",
+    "file": "Images/Assets/sharedassets2.assets_798.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 798
+  },
+  {
+    "name": "tilemapLake_35",
+    "file": "Images/Assets/sharedassets2.assets_799.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 799
+  },
+  {
+    "name": "tilemapLake_5",
+    "file": "Images/Assets/sharedassets2.assets_800.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 800
+  },
+  {
+    "name": "tilemapLake_12",
+    "file": "Images/Assets/sharedassets2.assets_801.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 801
+  },
+  {
+    "name": "tilemapLake_42",
+    "file": "Images/Assets/sharedassets2.assets_802.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 802
+  },
+  {
+    "name": "tilemapLake_45",
+    "file": "Images/Assets/sharedassets2.assets_803.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 803
+  },
+  {
+    "name": "tilemapLake_46",
+    "file": "Images/Assets/sharedassets2.assets_804.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 804
+  },
+  {
+    "name": "tilemapLake_47",
+    "file": "Images/Assets/sharedassets2.assets_805.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 805
+  },
+  {
+    "name": "tilemapLake_19",
+    "file": "Images/Assets/sharedassets2.assets_806.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 806
+  },
+  {
+    "name": "tilemapLake_2",
+    "file": "Images/Assets/sharedassets2.assets_807.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 807
+  },
+  {
+    "name": "tilemapLake_34",
+    "file": "Images/Assets/sharedassets2.assets_808.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 808
+  },
+  {
+    "name": "tilemapLake_23",
+    "file": "Images/Assets/sharedassets2.assets_809.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 809
+  },
+  {
+    "name": "tilemapLake_26",
+    "file": "Images/Assets/sharedassets2.assets_810.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 810
+  },
+  {
+    "name": "blocker_Red",
+    "file": "Images/Assets/sharedassets2.assets_811.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 811
+  },
+  {
+    "name": "CurserInactiveLeft",
+    "file": "Images/Assets/sharedassets2.assets_812.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 812
+  },
+  {
+    "name": "bg_slot_dark_1",
+    "file": "Images/Assets/sharedassets2.assets_813.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 813
+  },
+  {
+    "name": "icon_music",
+    "file": "Images/Assets/sharedassets2.assets_814.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 814
+  },
+  {
+    "name": "CurserActiveRight",
+    "file": "Images/Assets/sharedassets2.assets_815.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 815
+  },
+  {
+    "name": "image_01_hidden_box",
+    "file": "Images/Assets/sharedassets2.assets_816.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 816
+  },
+  {
+    "name": "icon_haptics",
+    "file": "Images/Assets/sharedassets2.assets_817.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 817
+  },
+  {
+    "name": "bt_setting",
+    "file": "Images/Assets/sharedassets2.assets_818.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 818
+  },
+  {
+    "name": "popup_pack_05",
+    "file": "Images/Assets/sharedassets2.assets_819.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 819
+  },
+  {
+    "name": "bt_booster_hard",
+    "file": "Images/Assets/sharedassets2.assets_820.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 820
+  },
+  {
+    "name": "Cyan0",
+    "file": "Images/Assets/sharedassets2.assets_821.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 821
+  },
+  {
+    "name": "7",
+    "file": "Images/Assets/sharedassets2.assets_822.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 822
+  },
+  {
+    "name": "blocker_Purple",
+    "file": "Images/Assets/sharedassets2.assets_823.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 823
+  },
+  {
+    "name": "image_02_connect_box",
+    "file": "Images/Assets/sharedassets2.assets_824.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 824
+  },
+  {
+    "name": "bt_gray_3",
+    "file": "Images/Assets/sharedassets2.assets_825.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 825
+  },
+  {
+    "name": "key_Olive",
+    "file": "Images/Assets/sharedassets2.assets_826.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 826
+  },
+  {
+    "name": "Arrow_Blue",
+    "file": "Images/Assets/sharedassets2.assets_827.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 827
+  },
+  {
+    "name": "image_26_Box_Cell",
+    "file": "Images/Assets/sharedassets2.assets_828.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 828
+  },
+  {
+    "name": "Teal0",
+    "file": "Images/Assets/sharedassets2.assets_829.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 829
+  },
+  {
+    "name": "bt_green",
+    "file": "Images/Assets/sharedassets2.assets_830.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 830
+  },
+  {
+    "name": "Arrow_Ice",
+    "file": "Images/Assets/sharedassets2.assets_831.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 831
+  },
+  {
+    "name": "image_24_Crate_pixel",
+    "file": "Images/Assets/sharedassets2.assets_832.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 832
+  },
+  {
+    "name": "icon_booster_lock",
+    "file": "Images/Assets/sharedassets2.assets_833.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 833
+  },
+  {
+    "name": "key_Purple",
+    "file": "Images/Assets/sharedassets2.assets_834.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 834
+  },
+  {
+    "name": "image_03_hidden_pixel",
+    "file": "Images/Assets/sharedassets2.assets_835.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 835
+  },
+  {
+    "name": "slot_text_level",
+    "file": "Images/Assets/sharedassets2.assets_836.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 836
+  },
+  {
+    "name": "bt_booster_extreme",
+    "file": "Images/Assets/sharedassets2.assets_837.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 837
+  },
+  {
+    "name": "icon_ads",
+    "file": "Images/Assets/sharedassets2.assets_838.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 838
+  },
+  {
+    "name": "pack_4m",
+    "file": "Images/Assets/sharedassets2.assets_839.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 839
+  },
+  {
+    "name": "blocker_Grey",
+    "file": "Images/Assets/sharedassets2.assets_840.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 840
+  },
+  {
+    "name": "2",
+    "file": "Images/Assets/sharedassets2.assets_841.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 841
+  },
+  {
+    "name": "Arrow_Red",
+    "file": "Images/Assets/sharedassets2.assets_842.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 842
+  },
+  {
+    "name": "Curser Both",
+    "file": "Images/Assets/sharedassets2.assets_843.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 843
+  },
+  {
+    "name": "Pink1",
+    "file": "Images/Assets/sharedassets2.assets_844.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 844
+  },
+  {
+    "name": "5",
+    "file": "Images/Assets/sharedassets2.assets_845.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 845
+  },
+  {
+    "name": "dark 1",
+    "file": "Images/Assets/sharedassets2.assets_846.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 846
+  },
+  {
+    "name": "CurserInactiveBoth",
+    "file": "Images/Assets/sharedassets2.assets_847.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 847
+  },
+  {
+    "name": "key_yellow",
+    "file": "Images/Assets/sharedassets2.assets_848.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 848
+  },
+  {
+    "name": "Web_3x5",
+    "file": "Images/Assets/sharedassets2.assets_849.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 849
+  },
+  {
+    "name": "leaf",
+    "file": "Images/Assets/sharedassets2.assets_850.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 850
+  },
+  {
+    "name": "blocker_blue",
+    "file": "Images/Assets/sharedassets2.assets_851.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 851
+  },
+  {
+    "name": "9",
+    "file": "Images/Assets/sharedassets2.assets_852.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 852
+  },
+  {
+    "name": "Arrow_Pink",
+    "file": "Images/Assets/sharedassets2.assets_853.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 853
+  },
+  {
+    "name": "HandActive",
+    "file": "Images/Assets/sharedassets2.assets_854.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 854
+  },
+  {
+    "name": "icon_booster_minigun_big",
+    "file": "Images/Assets/sharedassets2.assets_855.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 855
+  },
+  {
+    "name": "bt_speedup_ON",
+    "file": "Images/Assets/sharedassets2.assets_856.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 856
+  },
+  {
+    "name": "Arrow_DarkBrown",
+    "file": "Images/Assets/sharedassets2.assets_857.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 857
+  },
+  {
+    "name": "slot",
+    "file": "Images/Assets/sharedassets2.assets_858.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 858
+  },
+  {
+    "name": "Arrow",
+    "file": "Images/Assets/sharedassets2.assets_859.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 859
+  },
+  {
+    "name": "icon_booster_add_slot_big",
+    "file": "Images/Assets/sharedassets2.assets_860.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 860
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets2.assets_861.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 861
+  },
+  {
+    "name": "popup_pack_06",
+    "file": "Images/Assets/sharedassets2.assets_862.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 862
+  },
+  {
+    "name": "Cursed",
+    "file": "Images/Assets/sharedassets2.assets_863.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 863
+  },
+  {
+    "name": "Shadow Blur",
+    "file": "Images/Assets/sharedassets2.assets_864.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 864
+  },
+  {
+    "name": "Arrow_Cyan",
+    "file": "Images/Assets/sharedassets2.assets_865.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 865
+  },
+  {
+    "name": "blocker_yellow",
+    "file": "Images/Assets/sharedassets2.assets_866.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 866
+  },
+  {
+    "name": "icon_watch_ads",
+    "file": "Images/Assets/sharedassets2.assets_867.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 867
+  },
+  {
+    "name": "image_23_Super_Cave",
+    "file": "Images/Assets/sharedassets2.assets_868.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 868
+  },
+  {
+    "name": "bg_effect_glow_hard",
+    "file": "Images/Assets/sharedassets2.assets_869.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 869
+  },
+  {
+    "name": "BG_Glow",
+    "file": "Images/Assets/sharedassets2.assets_870.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 870
+  },
+  {
+    "name": "White0",
+    "file": "Images/Assets/sharedassets2.assets_871.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 871
+  },
+  {
+    "name": "popup_02",
+    "file": "Images/Assets/sharedassets2.assets_872.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 872
+  },
+  {
+    "name": "Green1",
+    "file": "Images/Assets/sharedassets2.assets_873.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 873
+  },
+  {
+    "name": "bottom_bar_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets2.assets_874.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 874
+  },
+  {
+    "name": "key_Cyan",
+    "file": "Images/Assets/sharedassets2.assets_875.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 875
+  },
+  {
+    "name": "blocker_DarkBrown",
+    "file": "Images/Assets/sharedassets2.assets_876.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 876
+  },
+  {
+    "name": "Arrow_PastelPink",
+    "file": "Images/Assets/sharedassets2.assets_877.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 877
+  },
+  {
+    "name": "CurserActiveBoth",
+    "file": "Images/Assets/sharedassets2.assets_878.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 878
+  },
+  {
+    "name": "Shadow",
+    "file": "Images/Assets/sharedassets2.assets_879.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 879
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets2.assets_880.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 880
+  },
+  {
+    "name": "Arrow_RedLight",
+    "file": "Images/Assets/sharedassets2.assets_881.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 881
+  },
+  {
+    "name": "Purple1",
+    "file": "Images/Assets/sharedassets2.assets_882.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 882
+  },
+  {
+    "name": "bt_green_shop",
+    "file": "Images/Assets/sharedassets2.assets_883.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 883
+  },
+  {
+    "name": "Black1",
+    "file": "Images/Assets/sharedassets2.assets_884.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 884
+  },
+  {
+    "name": "popup_03",
+    "file": "Images/Assets/sharedassets2.assets_885.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 885
+  },
+  {
+    "name": "Arrow_Purple",
+    "file": "Images/Assets/sharedassets2.assets_886.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 886
+  },
+  {
+    "name": "CurserActiveLeft",
+    "file": "Images/Assets/sharedassets2.assets_887.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 887
+  },
+  {
+    "name": "blocker_PurpleLight",
+    "file": "Images/Assets/sharedassets2.assets_888.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 888
+  },
+  {
+    "name": "title",
+    "file": "Images/Assets/sharedassets2.assets_889.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 889
+  },
+  {
+    "name": "bt_speedup_OFF",
+    "file": "Images/Assets/sharedassets2.assets_890.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 890
+  },
+  {
+    "name": "slot_text_time",
+    "file": "Images/Assets/sharedassets2.assets_891.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 891
+  },
+  {
+    "name": "popup_03",
+    "file": "Images/Assets/sharedassets2.assets_892.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 892
+  },
+  {
+    "name": "Arrow_Tea",
+    "file": "Images/Assets/sharedassets2.assets_893.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 893
+  },
+  {
+    "name": "Black0",
+    "file": "Images/Assets/sharedassets2.assets_894.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 894
+  },
+  {
+    "name": "key_DarkPurple",
+    "file": "Images/Assets/sharedassets2.assets_895.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 895
+  },
+  {
+    "name": "icon_booster_add_slot",
+    "file": "Images/Assets/sharedassets2.assets_896.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 896
+  },
+  {
+    "name": "image_bg_01",
+    "file": "Images/Assets/sharedassets2.assets_897.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 897
+  },
+  {
+    "name": "image_25_Box_Collector",
+    "file": "Images/Assets/sharedassets2.assets_898.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 898
+  },
+  {
+    "name": "4",
+    "file": "Images/Assets/sharedassets2.assets_899.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 899
+  },
+  {
+    "name": "image_pack_06_Premium_Offer",
+    "file": "Images/Assets/sharedassets2.assets_900.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 900
+  },
+  {
+    "name": "ShadowBox",
+    "file": "Images/Assets/sharedassets2.assets_901.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 901
+  },
+  {
+    "name": "image_pack_starter_pack_03",
+    "file": "Images/Assets/sharedassets2.assets_902.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 902
+  },
+  {
+    "name": "Arrow_Brown",
+    "file": "Images/Assets/sharedassets2.assets_903.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 903
+  },
+  {
+    "name": "image_04_key_lock",
+    "file": "Images/Assets/sharedassets2.assets_904.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 904
+  },
+  {
+    "name": "image_22_Worm",
+    "file": "Images/Assets/sharedassets2.assets_905.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 905
+  },
+  {
+    "name": "blocker_Beige",
+    "file": "Images/Assets/sharedassets2.assets_906.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 906
+  },
+  {
+    "name": "key_Red",
+    "file": "Images/Assets/sharedassets2.assets_907.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 907
+  },
+  {
+    "name": "White1",
+    "file": "Images/Assets/sharedassets2.assets_908.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 908
+  },
+  {
+    "name": "key_Brown",
+    "file": "Images/Assets/sharedassets2.assets_909.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 909
+  },
+  {
+    "name": "BG_BIG",
+    "file": "Images/Assets/sharedassets2.assets_910.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 910
+  },
+  {
+    "name": "blocker_RedLight",
+    "file": "Images/Assets/sharedassets2.assets_911.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 911
+  },
+  {
+    "name": "Beige1",
+    "file": "Images/Assets/sharedassets2.assets_912.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 912
+  },
+  {
+    "name": "Arrow_Grey",
+    "file": "Images/Assets/sharedassets2.assets_913.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 913
+  },
+  {
+    "name": "bt_speedup_pack_OFF",
+    "file": "Images/Assets/sharedassets2.assets_914.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 914
+  },
+  {
+    "name": "key_PastelPink",
+    "file": "Images/Assets/sharedassets2.assets_915.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 915
+  },
+  {
+    "name": "CurserActive",
+    "file": "Images/Assets/sharedassets2.assets_916.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 916
+  },
+  {
+    "name": "BG_BIG_dark_1",
+    "file": "Images/Assets/sharedassets2.assets_917.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 917
+  },
+  {
+    "name": "Arrow_White",
+    "file": "Images/Assets/sharedassets2.assets_918.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 918
+  },
+  {
+    "name": "image_11_swtich_box",
+    "file": "Images/Assets/sharedassets2.assets_919.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 919
+  },
+  {
+    "name": "RedLight0",
+    "file": "Images/Assets/sharedassets2.assets_920.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 920
+  },
+  {
+    "name": "Level_slot_hard",
+    "file": "Images/Assets/sharedassets2.assets_921.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 921
+  },
+  {
+    "name": "Frame",
+    "file": "Images/Assets/sharedassets2.assets_922.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 922
+  },
+  {
+    "name": "image_pack_starter_pack",
+    "file": "Images/Assets/sharedassets2.assets_923.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 923
+  },
+  {
+    "name": "bottom_bar_extreme",
+    "file": "Images/Assets/sharedassets2.assets_924.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 924
+  },
+  {
+    "name": "image_07_big_block",
+    "file": "Images/Assets/sharedassets2.assets_925.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 925
+  },
+  {
+    "name": "popup_stick",
+    "file": "Images/Assets/sharedassets2.assets_926.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 926
+  },
+  {
+    "name": "Arrow_Olive",
+    "file": "Images/Assets/sharedassets2.assets_927.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 927
+  },
+  {
+    "name": "image_15_SpecialBox",
+    "file": "Images/Assets/sharedassets2.assets_928.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 928
+  },
+  {
+    "name": "Orange0",
+    "file": "Images/Assets/sharedassets2.assets_929.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 929
+  },
+  {
+    "name": "slot_pack_06",
+    "file": "Images/Assets/sharedassets2.assets_930.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 930
+  },
+  {
+    "name": "blocker_Pink",
+    "file": "Images/Assets/sharedassets2.assets_931.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 931
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets2.assets_932.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 932
+  },
+  {
+    "name": "Brown0",
+    "file": "Images/Assets/sharedassets2.assets_933.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 933
+  },
+  {
+    "name": "slot_text_booster_lock",
+    "file": "Images/Assets/sharedassets2.assets_934.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 934
+  },
+  {
+    "name": "Level_slot_extreme",
+    "file": "Images/Assets/sharedassets2.assets_935.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 935
+  },
+  {
+    "name": "blocker_DarkBlue",
+    "file": "Images/Assets/sharedassets2.assets_936.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 936
+  },
+  {
+    "name": "key_Beige",
+    "file": "Images/Assets/sharedassets2.assets_937.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 937
+  },
+  {
+    "name": "image_pack_09_Infinity_Offer",
+    "file": "Images/Assets/sharedassets2.assets_938.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 938
+  },
+  {
+    "name": "Slot",
+    "file": "Images/Assets/sharedassets2.assets_939.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 939
+  },
+  {
+    "name": "Board1",
+    "file": "Images/Assets/sharedassets2.assets_940.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 940
+  },
+  {
+    "name": "Active2",
+    "file": "Images/Assets/sharedassets2.assets_941.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 941
+  },
+  {
+    "name": "Obstacle_Shadow",
+    "file": "Images/Assets/sharedassets2.assets_942.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 942
+  },
+  {
+    "name": "Olive1",
+    "file": "Images/Assets/sharedassets2.assets_943.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 943
+  },
+  {
+    "name": "CurserInactiveRight",
+    "file": "Images/Assets/sharedassets2.assets_944.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 944
+  },
+  {
+    "name": "Teal1",
+    "file": "Images/Assets/sharedassets2.assets_945.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 945
+  },
+  {
+    "name": "blocker_DarkPurple",
+    "file": "Images/Assets/sharedassets2.assets_946.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 946
+  },
+  {
+    "name": "blocker_PinkPastel",
+    "file": "Images/Assets/sharedassets2.assets_947.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 947
+  },
+  {
+    "name": "Board2",
+    "file": "Images/Assets/sharedassets2.assets_948.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 948
+  },
+  {
+    "name": "Yellow0",
+    "file": "Images/Assets/sharedassets2.assets_949.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 949
+  },
+  {
+    "name": "icon_down",
+    "file": "Images/Assets/sharedassets2.assets_950.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 950
+  },
+  {
+    "name": "Arrow_DarkBlue",
+    "file": "Images/Assets/sharedassets2.assets_951.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 951
+  },
+  {
+    "name": "slot_text_currency",
+    "file": "Images/Assets/sharedassets2.assets_952.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 952
+  },
+  {
+    "name": "0",
+    "file": "Images/Assets/sharedassets2.assets_953.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 953
+  },
+  {
+    "name": "Web_5X3",
+    "file": "Images/Assets/sharedassets2.assets_954.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 954
+  },
+  {
+    "name": "image_18_lake",
+    "file": "Images/Assets/sharedassets2.assets_955.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 955
+  },
+  {
+    "name": "Web_1x1",
+    "file": "Images/Assets/sharedassets2.assets_956.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 956
+  },
+  {
+    "name": "Arrow_Archer",
+    "file": "Images/Assets/sharedassets2.assets_957.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 957
+  },
+  {
+    "name": "Arrow_LockBox",
+    "file": "Images/Assets/sharedassets2.assets_958.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 958
+  },
+  {
+    "name": "White2",
+    "file": "Images/Assets/sharedassets2.assets_959.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 959
+  },
+  {
+    "name": "image_20_Wrapped_Box",
+    "file": "Images/Assets/sharedassets2.assets_960.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 960
+  },
+  {
+    "name": "blocker_Olive",
+    "file": "Images/Assets/sharedassets2.assets_961.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 961
+  },
+  {
+    "name": "RedLight1",
+    "file": "Images/Assets/sharedassets2.assets_962.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 962
+  },
+  {
+    "name": "Arrow_Black",
+    "file": "Images/Assets/sharedassets2.assets_963.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 963
+  },
+  {
+    "name": "bt_setting_extreme",
+    "file": "Images/Assets/sharedassets2.assets_964.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 964
+  },
+  {
+    "name": "icon_booster_Cherry_Pick_big",
+    "file": "Images/Assets/sharedassets2.assets_965.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 965
+  },
+  {
+    "name": "image_pack_07_Ultimate_Offer",
+    "file": "Images/Assets/sharedassets2.assets_966.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 966
+  },
+  {
+    "name": "image_21_Vines",
+    "file": "Images/Assets/sharedassets2.assets_967.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 967
+  },
+  {
+    "name": "bg_effect_glow_extreme",
+    "file": "Images/Assets/sharedassets2.assets_968.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 968
+  },
+  {
+    "name": "image_bg_01",
+    "file": "Images/Assets/sharedassets2.assets_969.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 969
+  },
+  {
+    "name": "Yellow1",
+    "file": "Images/Assets/sharedassets2.assets_970.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 970
+  },
+  {
+    "name": "pack_9m",
+    "file": "Images/Assets/sharedassets2.assets_971.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 971
+  },
+  {
+    "name": "key_white",
+    "file": "Images/Assets/sharedassets2.assets_972.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 972
+  },
+  {
+    "name": "blocker_Teal",
+    "file": "Images/Assets/sharedassets2.assets_973.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 973
+  },
+  {
+    "name": "key_Orange",
+    "file": "Images/Assets/sharedassets2.assets_974.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 974
+  },
+  {
+    "name": "slot_text_add",
+    "file": "Images/Assets/sharedassets2.assets_975.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 975
+  },
+  {
+    "name": "mask_video",
+    "file": "Images/Assets/sharedassets2.assets_976.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 976
+  },
+  {
+    "name": "image_10_ice_box",
+    "file": "Images/Assets/sharedassets2.assets_977.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 977
+  },
+  {
+    "name": "Cyan1",
+    "file": "Images/Assets/sharedassets2.assets_978.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 978
+  },
+  {
+    "name": "Arrow_PurpleLight",
+    "file": "Images/Assets/sharedassets2.assets_979.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 979
+  },
+  {
+    "name": "blocker_Black",
+    "file": "Images/Assets/sharedassets2.assets_980.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 980
+  },
+  {
+    "name": "image_avatar_main",
+    "file": "Images/Assets/sharedassets2.assets_981.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 981
+  },
+  {
+    "name": "tag",
+    "file": "Images/Assets/sharedassets2.assets_982.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 982
+  },
+  {
+    "name": "blocker_White",
+    "file": "Images/Assets/sharedassets2.assets_983.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 983
+  },
+  {
+    "name": "KnifeUI",
+    "file": "Images/Assets/sharedassets2.assets_984.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 984
+  },
+  {
+    "name": "6",
+    "file": "Images/Assets/sharedassets2.assets_985.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 985
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/sharedassets2.assets_986.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 986
+  },
+  {
+    "name": "key_DarkBlue",
+    "file": "Images/Assets/sharedassets2.assets_987.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 987
+  },
+  {
+    "name": "Beige0",
+    "file": "Images/Assets/sharedassets2.assets_988.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 988
+  },
+  {
+    "name": "bt_speedup_pack_ON",
+    "file": "Images/Assets/sharedassets2.assets_989.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 989
+  },
+  {
+    "name": "blocker_green",
+    "file": "Images/Assets/sharedassets2.assets_990.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 990
+  },
+  {
+    "name": "Ant_FireShadow",
+    "file": "Images/Assets/sharedassets2.assets_991.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 991
+  },
+  {
+    "name": "image_pack_no_ads_pack",
+    "file": "Images/Assets/sharedassets2.assets_992.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 992
+  },
+  {
+    "name": "frame_mask_video",
+    "file": "Images/Assets/sharedassets2.assets_993.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 993
+  },
+  {
+    "name": "Cloud",
+    "file": "Images/Assets/sharedassets2.assets_994.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 994
+  },
+  {
+    "name": "key_black",
+    "file": "Images/Assets/sharedassets2.assets_995.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 995
+  },
+  {
+    "name": "key_Pink",
+    "file": "Images/Assets/sharedassets2.assets_996.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 996
+  },
+  {
+    "name": "slot_text_number",
+    "file": "Images/Assets/sharedassets2.assets_997.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 997
+  },
+  {
+    "name": "blocker_Cyan",
+    "file": "Images/Assets/sharedassets2.assets_998.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 998
+  },
+  {
+    "name": "key_RedLight",
+    "file": "Images/Assets/sharedassets2.assets_999.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 999
+  },
+  {
+    "name": "3",
+    "file": "Images/Assets/sharedassets2.assets_1000.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1000
+  },
+  {
+    "name": "image_pack_08_Master_Offer",
+    "file": "Images/Assets/sharedassets2.assets_1001.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1001
+  },
+  {
+    "name": "Cokie",
+    "file": "Images/Assets/sharedassets2.assets_1002.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1002
+  },
+  {
+    "name": "bt_setting_hard",
+    "file": "Images/Assets/sharedassets2.assets_1003.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1003
+  },
+  {
+    "name": "Board_2_dark",
+    "file": "Images/Assets/sharedassets2.assets_1004.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1004
+  },
+  {
+    "name": "Brown1",
+    "file": "Images/Assets/sharedassets2.assets_1005.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1005
+  },
+  {
+    "name": "image_17_auto_box",
+    "file": "Images/Assets/sharedassets2.assets_1006.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1006
+  },
+  {
+    "name": "Red1",
+    "file": "Images/Assets/sharedassets2.assets_1007.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1007
+  },
+  {
+    "name": "bt_booster_lock",
+    "file": "Images/Assets/sharedassets2.assets_1008.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1008
+  },
+  {
+    "name": "image_13_Block_Queue",
+    "file": "Images/Assets/sharedassets2.assets_1009.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1009
+  },
+  {
+    "name": "image_09_cave",
+    "file": "Images/Assets/sharedassets2.assets_1010.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1010
+  },
+  {
+    "name": "Shadow 1",
+    "file": "Images/Assets/sharedassets2.assets_1011.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1011
+  },
+  {
+    "name": "Full",
+    "file": "Images/Assets/sharedassets2.assets_1012.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1012
+  },
+  {
+    "name": "Arrow_Yellow",
+    "file": "Images/Assets/sharedassets2.assets_1013.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1013
+  },
+  {
+    "name": "1",
+    "file": "Images/Assets/sharedassets2.assets_1014.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1014
+  },
+  {
+    "name": "Pink0",
+    "file": "Images/Assets/sharedassets2.assets_1015.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1015
+  },
+  {
+    "name": "popup_slot_bg 1",
+    "file": "Images/Assets/sharedassets2.assets_1016.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1016
+  },
+  {
+    "name": "Arrow_Fire",
+    "file": "Images/Assets/sharedassets2.assets_1017.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1017
+  },
+  {
+    "name": "bt_red",
+    "file": "Images/Assets/sharedassets2.assets_1018.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1018
+  },
+  {
+    "name": "blocker_Orange",
+    "file": "Images/Assets/sharedassets2.assets_1019.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1019
+  },
+  {
+    "name": "Arrow_Green",
+    "file": "Images/Assets/sharedassets2.assets_1020.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1020
+  },
+  {
+    "name": "Blue1",
+    "file": "Images/Assets/sharedassets2.assets_1021.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1021
+  },
+  {
+    "name": "CurserInactive",
+    "file": "Images/Assets/sharedassets2.assets_1022.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1022
+  },
+  {
+    "name": "popup_pack_06",
+    "file": "Images/Assets/sharedassets2.assets_1023.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1023
+  },
+  {
+    "name": "Arrow_autobox",
+    "file": "Images/Assets/sharedassets2.assets_1024.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1024
+  },
+  {
+    "name": "bottom_bar",
+    "file": "Images/Assets/sharedassets2.assets_1025.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1025
+  },
+  {
+    "name": "image_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets2.assets_1026.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1026
+  },
+  {
+    "name": "image_19_ice_pixel",
+    "file": "Images/Assets/sharedassets2.assets_1027.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1027
+  },
+  {
+    "name": "frame_mask_video",
+    "file": "Images/Assets/sharedassets2.assets_1028.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1028
+  },
+  {
+    "name": "Orange1",
+    "file": "Images/Assets/sharedassets2.assets_1029.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1029
+  },
+  {
+    "name": "Arrow_Beige",
+    "file": "Images/Assets/sharedassets2.assets_1030.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1030
+  },
+  {
+    "name": "Blue0",
+    "file": "Images/Assets/sharedassets2.assets_1031.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1031
+  },
+  {
+    "name": "key_Blue",
+    "file": "Images/Assets/sharedassets2.assets_1032.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1032
+  },
+  {
+    "name": "pack_55m",
+    "file": "Images/Assets/sharedassets2.assets_1033.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1033
+  },
+  {
+    "name": "pack_25m",
+    "file": "Images/Assets/sharedassets2.assets_1034.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1034
+  },
+  {
+    "name": "bottom_bar_hard",
+    "file": "Images/Assets/sharedassets2.assets_1035.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1035
+  },
+  {
+    "name": "flash",
+    "file": "Images/Assets/sharedassets2.assets_1036.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1036
+  },
+  {
+    "name": "key_DarkBrown",
+    "file": "Images/Assets/sharedassets2.assets_1037.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1037
+  },
+  {
+    "name": "bt_yellow_5",
+    "file": "Images/Assets/sharedassets2.assets_1038.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1038
+  },
+  {
+    "name": "icon_sound",
+    "file": "Images/Assets/sharedassets2.assets_1039.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1039
+  },
+  {
+    "name": "image_pack_starter_pack_02",
+    "file": "Images/Assets/sharedassets2.assets_1040.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1040
+  },
+  {
+    "name": "image_05_cookie_blocker",
+    "file": "Images/Assets/sharedassets2.assets_1041.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1041
+  },
+  {
+    "name": "bt_purple_3",
+    "file": "Images/Assets/sharedassets2.assets_1042.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1042
+  },
+  {
+    "name": "IceVisual",
+    "file": "Images/Assets/sharedassets2.assets_1043.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1043
+  },
+  {
+    "name": "popup_pack_04",
+    "file": "Images/Assets/sharedassets2.assets_1044.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1044
+  },
+  {
+    "name": "Sale_off_90",
+    "file": "Images/Assets/sharedassets2.assets_1045.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1045
+  },
+  {
+    "name": "Red0",
+    "file": "Images/Assets/sharedassets2.assets_1046.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1046
+  },
+  {
+    "name": "PastelPink0",
+    "file": "Images/Assets/sharedassets2.assets_1047.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1047
+  },
+  {
+    "name": "icon_booster_Cherry_Pick",
+    "file": "Images/Assets/sharedassets2.assets_1048.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1048
+  },
+  {
+    "name": "image_01",
+    "file": "Images/Assets/sharedassets2.assets_1049.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1049
+  },
+  {
+    "name": "image_06_Stone_hammer",
+    "file": "Images/Assets/sharedassets2.assets_1050.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1050
+  },
+  {
+    "name": "ShadowCrush",
+    "file": "Images/Assets/sharedassets2.assets_1051.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1051
+  },
+  {
+    "name": "Purple0",
+    "file": "Images/Assets/sharedassets2.assets_1052.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1052
+  },
+  {
+    "name": "Board_dark",
+    "file": "Images/Assets/sharedassets2.assets_1053.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1053
+  },
+  {
+    "name": "Sale_off_55",
+    "file": "Images/Assets/sharedassets2.assets_1054.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1054
+  },
+  {
+    "name": "Olive0",
+    "file": "Images/Assets/sharedassets2.assets_1055.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1055
+  },
+  {
+    "name": "key_Teal",
+    "file": "Images/Assets/sharedassets2.assets_1056.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1056
+  },
+  {
+    "name": "key_PurpleLight",
+    "file": "Images/Assets/sharedassets2.assets_1057.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1057
+  },
+  {
+    "name": "image_12_swap_box",
+    "file": "Images/Assets/sharedassets2.assets_1058.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1058
+  },
+  {
+    "name": "Grey1",
+    "file": "Images/Assets/sharedassets2.assets_1059.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1059
+  },
+  {
+    "name": "effect_light_circle",
+    "file": "Images/Assets/sharedassets2.assets_1060.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1060
+  },
+  {
+    "name": "Arrow_DarkPurple",
+    "file": "Images/Assets/sharedassets2.assets_1061.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1061
+  },
+  {
+    "name": "Grey0",
+    "file": "Images/Assets/sharedassets2.assets_1062.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1062
+  },
+  {
+    "name": "11",
+    "file": "Images/Assets/sharedassets2.assets_1063.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1063
+  },
+  {
+    "name": "Arrow_Orange",
+    "file": "Images/Assets/sharedassets2.assets_1064.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1064
+  },
+  {
+    "name": "Arrow_Hidden",
+    "file": "Images/Assets/sharedassets2.assets_1065.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1065
+  },
+  {
+    "name": "image_16_Soldier_spider",
+    "file": "Images/Assets/sharedassets2.assets_1066.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1066
+  },
+  {
+    "name": "key_Green",
+    "file": "Images/Assets/sharedassets2.assets_1067.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1067
+  },
+  {
+    "name": "bg_effect_complete (1)",
+    "file": "Images/Assets/sharedassets2.assets_1068.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1068
+  },
+  {
+    "name": "8",
+    "file": "Images/Assets/sharedassets2.assets_1069.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1069
+  },
+  {
+    "name": "image_14_Curse_Tray",
+    "file": "Images/Assets/sharedassets2.assets_1070.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1070
+  },
+  {
+    "name": "Level_slot",
+    "file": "Images/Assets/sharedassets2.assets_1071.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1071
+  },
+  {
+    "name": "blocker_Brown",
+    "file": "Images/Assets/sharedassets2.assets_1072.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1072
+  },
+  {
+    "name": "popup_slot_bg",
+    "file": "Images/Assets/sharedassets2.assets_1073.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1073
+  },
+  {
+    "name": "PastelPink1",
+    "file": "Images/Assets/sharedassets2.assets_1074.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1074
+  },
+  {
+    "name": "Green0",
+    "file": "Images/Assets/sharedassets2.assets_1075.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1075
+  },
+  {
+    "name": "Archer Shadow",
+    "file": "Images/Assets/sharedassets2.assets_1076.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1076
+  },
+  {
+    "name": "key_Grey",
+    "file": "Images/Assets/sharedassets2.assets_1077.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1077
+  },
+  {
+    "name": "image_08_Spawn_pipe",
+    "file": "Images/Assets/sharedassets2.assets_1078.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1078
+  },
+  {
+    "name": "icon_booster_UFO",
+    "file": "Images/Assets/sharedassets2.assets_1079.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1079
+  },
+  {
+    "name": "image_text",
+    "file": "Images/Assets/sharedassets2.assets_1080.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1080
+  },
+  {
+    "name": "Shadow2 1",
+    "file": "Images/Assets/sharedassets2.assets_1081.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1081
+  },
+  {
+    "name": "tilemapLake_36",
+    "file": "Images/Assets/sharedassets2.assets_1082.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1082
+  },
+  {
+    "name": "tilemapLake_28",
+    "file": "Images/Assets/sharedassets2.assets_1083.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1083
+  },
+  {
+    "name": "tilemapLake_9",
+    "file": "Images/Assets/sharedassets2.assets_1084.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1084
+  },
+  {
+    "name": "tilemapLake_18",
+    "file": "Images/Assets/sharedassets2.assets_1085.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1085
+  },
+  {
+    "name": "tilemapLake_38",
+    "file": "Images/Assets/sharedassets2.assets_1086.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1086
+  },
+  {
+    "name": "tilemapLake_16",
+    "file": "Images/Assets/sharedassets2.assets_1087.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1087
+  },
+  {
+    "name": "tilemapLake_6",
+    "file": "Images/Assets/sharedassets2.assets_1088.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1088
+  },
+  {
+    "name": "tilemapLake_27",
+    "file": "Images/Assets/sharedassets2.assets_1089.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1089
+  },
+  {
+    "name": "tilemapLake_21",
+    "file": "Images/Assets/sharedassets2.assets_1090.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1090
+  },
+  {
+    "name": "tilemapLake_39",
+    "file": "Images/Assets/sharedassets2.assets_1091.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1091
+  },
+  {
+    "name": "tilemapLake_0",
+    "file": "Images/Assets/sharedassets2.assets_1092.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1092
+  },
+  {
+    "name": "tilemapLake_33",
+    "file": "Images/Assets/sharedassets2.assets_1093.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1093
+  },
+  {
+    "name": "tilemapLake_43",
+    "file": "Images/Assets/sharedassets2.assets_1094.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1094
+  },
+  {
+    "name": "tilemapLake_17",
+    "file": "Images/Assets/sharedassets2.assets_1095.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1095
+  },
+  {
+    "name": "tilemapLake_14",
+    "file": "Images/Assets/sharedassets2.assets_1096.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1096
+  },
+  {
+    "name": "tilemapLake_32",
+    "file": "Images/Assets/sharedassets2.assets_1097.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1097
+  },
+  {
+    "name": "tilemapLake_4",
+    "file": "Images/Assets/sharedassets2.assets_1098.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1098
+  },
+  {
+    "name": "tilemapLake_3",
+    "file": "Images/Assets/sharedassets2.assets_1099.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1099
+  },
+  {
+    "name": "tilemapLake_15",
+    "file": "Images/Assets/sharedassets2.assets_1100.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1100
+  },
+  {
+    "name": "tilemapLake_37",
+    "file": "Images/Assets/sharedassets2.assets_1101.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1101
+  },
+  {
+    "name": "tilemapLake_1",
+    "file": "Images/Assets/sharedassets2.assets_1102.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1102
+  },
+  {
+    "name": "tilemapLake_7",
+    "file": "Images/Assets/sharedassets2.assets_1103.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1103
+  },
+  {
+    "name": "tilemapLake_30",
+    "file": "Images/Assets/sharedassets2.assets_1104.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1104
+  },
+  {
+    "name": "tilemapLake_11",
+    "file": "Images/Assets/sharedassets2.assets_1105.png",
+    "asset": "sharedassets2.assets",
+    "path_id": 1105
+  },
+  {
+    "name": "1",
+    "file": "Images/Assets/resources.assets_2288.png",
+    "asset": "resources.assets",
+    "path_id": 2288
+  },
+  {
+    "name": "16",
+    "file": "Images/Assets/resources.assets_2289.png",
+    "asset": "resources.assets",
+    "path_id": 2289
+  },
+  {
+    "name": "8",
+    "file": "Images/Assets/resources.assets_2290.png",
+    "asset": "resources.assets",
+    "path_id": 2290
+  },
+  {
+    "name": "square",
+    "file": "Images/Assets/resources.assets_2291.png",
+    "asset": "resources.assets",
+    "path_id": 2291
+  },
+  {
+    "name": "4",
+    "file": "Images/Assets/resources.assets_2292.png",
+    "asset": "resources.assets",
+    "path_id": 2292
+  },
+  {
+    "name": "12",
+    "file": "Images/Assets/resources.assets_2293.png",
+    "asset": "resources.assets",
+    "path_id": 2293
+  },
+  {
+    "name": "10",
+    "file": "Images/Assets/resources.assets_2294.png",
+    "asset": "resources.assets",
+    "path_id": 2294
+  },
+  {
+    "name": "0",
+    "file": "Images/Assets/resources.assets_2295.png",
+    "asset": "resources.assets",
+    "path_id": 2295
+  },
+  {
+    "name": "popup",
+    "file": "Images/Assets/resources.assets_2296.png",
+    "asset": "resources.assets",
+    "path_id": 2296
+  },
+  {
+    "name": "icon_currency_coin",
+    "file": "Images/Assets/resources.assets_2297.png",
+    "asset": "resources.assets",
+    "path_id": 2297
+  },
+  {
+    "name": "17",
+    "file": "Images/Assets/resources.assets_2298.png",
+    "asset": "resources.assets",
+    "path_id": 2298
+  },
+  {
+    "name": "6",
+    "file": "Images/Assets/resources.assets_2299.png",
+    "asset": "resources.assets",
+    "path_id": 2299
+  },
+  {
+    "name": "21",
+    "file": "Images/Assets/resources.assets_2300.png",
+    "asset": "resources.assets",
+    "path_id": 2300
+  },
+  {
+    "name": "bt_booster",
+    "file": "Images/Assets/resources.assets_2301.png",
+    "asset": "resources.assets",
+    "path_id": 2301
+  },
+  {
+    "name": "20",
+    "file": "Images/Assets/resources.assets_2302.png",
+    "asset": "resources.assets",
+    "path_id": 2302
+  },
+  {
+    "name": "slot_text_currency_03",
+    "file": "Images/Assets/resources.assets_2303.png",
+    "asset": "resources.assets",
+    "path_id": 2303
+  },
+  {
+    "name": "19",
+    "file": "Images/Assets/resources.assets_2304.png",
+    "asset": "resources.assets",
+    "path_id": 2304
+  },
+  {
+    "name": "blur_light",
+    "file": "Images/Assets/resources.assets_2305.png",
+    "asset": "resources.assets",
+    "path_id": 2305
+  },
+  {
+    "name": "14",
+    "file": "Images/Assets/resources.assets_2306.png",
+    "asset": "resources.assets",
+    "path_id": 2306
+  },
+  {
+    "name": "13",
+    "file": "Images/Assets/resources.assets_2307.png",
+    "asset": "resources.assets",
+    "path_id": 2307
+  },
+  {
+    "name": "7",
+    "file": "Images/Assets/resources.assets_2308.png",
+    "asset": "resources.assets",
+    "path_id": 2308
+  },
+  {
+    "name": "15",
+    "file": "Images/Assets/resources.assets_2309.png",
+    "asset": "resources.assets",
+    "path_id": 2309
+  },
+  {
+    "name": "3",
+    "file": "Images/Assets/resources.assets_2310.png",
+    "asset": "resources.assets",
+    "path_id": 2310
+  },
+  {
+    "name": "11",
+    "file": "Images/Assets/resources.assets_2311.png",
+    "asset": "resources.assets",
+    "path_id": 2311
+  },
+  {
+    "name": "9",
+    "file": "Images/Assets/resources.assets_2312.png",
+    "asset": "resources.assets",
+    "path_id": 2312
+  },
+  {
+    "name": "18",
+    "file": "Images/Assets/resources.assets_2313.png",
+    "asset": "resources.assets",
+    "path_id": 2313
+  },
+  {
+    "name": "popup_slot_text",
+    "file": "Images/Assets/resources.assets_2314.png",
+    "asset": "resources.assets",
+    "path_id": 2314
+  },
+  {
+    "name": "popup_slot_title",
+    "file": "Images/Assets/resources.assets_2315.png",
+    "asset": "resources.assets",
+    "path_id": 2315
+  },
+  {
+    "name": "5",
+    "file": "Images/Assets/resources.assets_2316.png",
+    "asset": "resources.assets",
+    "path_id": 2316
+  },
+  {
+    "name": "2",
+    "file": "Images/Assets/resources.assets_2317.png",
+    "asset": "resources.assets",
+    "path_id": 2317
+  }
+]

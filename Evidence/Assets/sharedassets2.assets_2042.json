@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 3791650816
+  },
+  "m_Name": "GameplayThemeDarkModeSO",
+  "background": {
+    "m_FileID": 0,
+    "m_PathID": 917
+  },
+  "tray1": {
+    "m_FileID": 0,
+    "m_PathID": 1053
+  },
+  "tray2": {
+    "m_FileID": 0,
+    "m_PathID": 1004
+  },
+  "waitingSlot": {
+    "m_FileID": 0,
+    "m_PathID": 813
+  }
+}

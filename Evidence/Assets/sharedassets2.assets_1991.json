@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 13421772800
+  },
+  "m_Name": "GameplaySO",
+  "levelUnlockSpeedBuff": 3,
+  "speedBuff": 2.5,
+  "coinsWinNormalLevel": 40,
+  "coinsWinHardLevel": 40,
+  "coinsWinExtremeLevel": 40,
+  "valueEachCoinFly": 5,
+  "firstReviveCoinPrice": 900,
+  "reviveCoinPrice": 1900,
+  "showX2CoinLevel": 10,
+  "levelFreePlay": 10
+}

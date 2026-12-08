@@ -1,0 +1,62 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1035
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 30366760960
+  },
+  "m_Name": "",
+  "popupAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 5717
+  },
+  "coverPanelAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 6373
+  },
+  "configs": [
+    {
+      "m_FileID": 2,
+      "m_PathID": 1986
+    },
+    {
+      "m_FileID": 2,
+      "m_PathID": 1984
+    },
+    {
+      "m_FileID": 2,
+      "m_PathID": 1988
+    },
+    {
+      "m_FileID": 2,
+      "m_PathID": 1985
+    }
+  ],
+  "animator": {
+    "m_FileID": 0,
+    "m_PathID": 1779
+  },
+  "boosterName": {
+    "m_FileID": 0,
+    "m_PathID": 4700
+  },
+  "boosterDescription": {
+    "m_FileID": 0,
+    "m_PathID": 4622
+  },
+  "boosterImage": {
+    "m_FileID": 0,
+    "m_PathID": 6315
+  },
+  "boosterButton": {
+    "m_FileID": 0,
+    "m_PathID": 6368
+  },
+  "titleAnim": {
+    "m_FileID": 0,
+    "m_PathID": 4982
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 21642608640
+  },
+  "m_Name": "Card 50",
+  "cardId": "50",
+  "set": {
+    "m_FileID": 5,
+    "m_PathID": 459
+  },
+  "rarity": 2,
+  "isActive": 1,
+  "albumCardId": 0,
+  "cardName": "SANTA HOUSE",
+  "artwork": {
+    "m_FileID": 0,
+    "m_PathID": 1440
+  }
+}

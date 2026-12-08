@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 49543118848
+  },
+  "m_Name": "GameplayThemeSO",
+  "themesMode": {
+    "keys": [
+      0,
+      1
+    ],
+    "values": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 2043
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2042
+      }
+    ]
+  },
+  "themes": {
+    "keys": [
+      0,
+      1,
+      2
+    ],
+    "values": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 2047
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2046
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2045
+      }
+    ]
+  }
+}

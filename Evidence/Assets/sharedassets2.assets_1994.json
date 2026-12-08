@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 2432696320
+  },
+  "m_Name": "SpeedBuffPriceConfig",
+  "pack1Value": 12,
+  "pack1Price": 1000,
+  "pack2Value": 30,
+  "pack2Price": 2000,
+  "pack3Value": 80,
+  "pack3Price": 5000,
+  "pack4Value": 160,
+  "pack4Price": 10000,
+  "freePackValue": 8
+}

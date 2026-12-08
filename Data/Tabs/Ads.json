@@ -1,0 +1,510 @@
+{
+  "tab": "Ads",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/resources.assets_2530.json",
+    "Evidence/Assets/resources.assets_2535.json",
+    "Evidence/Assets/sharedassets1.assets_2129.json"
+  ],
+  "tables": [
+    {
+      "title": "Cờ SDK Ads và timer trong AdSettingsData",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "enableAppOpenAds",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/enableAppOpenAds",
+          "raw": 0
+        },
+        {
+          "values": [
+            "enableMaxAppOpenAds",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/enableMaxAppOpenAds",
+          "raw": 0
+        },
+        {
+          "values": [
+            "enableMax",
+            1
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/enableMax",
+          "raw": 1
+        },
+        {
+          "values": [
+            "enableMultipleUnitId",
+            1
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/enableMultipleUnitId",
+          "raw": 1
+        },
+        {
+          "values": [
+            "interstitialTimer",
+            10
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialTimer",
+          "raw": 10
+        },
+        {
+          "values": [
+            "useAudienceNetworkAds",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/useAudienceNetworkAds",
+          "raw": 0
+        },
+        {
+          "values": [
+            "enableAdRevenueReport",
+            1
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/enableAdRevenueReport",
+          "raw": 1
+        },
+        {
+          "values": [
+            "showMaxMediationDebugger",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/showMaxMediationDebugger",
+          "raw": 0
+        }
+      ],
+      "note": "interstitialTimer trong AdSettingsData và RemoteConfigSettingsData là hai lớp cấu hình; không coi là cùng một giá trị đang chạy."
+    },
+    {
+      "title": "Ad unit: trạng thái cấu hình theo nền tảng",
+      "columns": [
+        "Field",
+        "Trạng thái"
+      ],
+      "rows": [
+        {
+          "values": [
+            "appOpenAdsUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/appOpenAdsUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "appOpenAdsUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/appOpenAdsUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "maxAppOpenAdsUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/maxAppOpenAdsUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "maxAppOpenAdsUnitIdIos",
+            "Rỗng"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/maxAppOpenAdsUnitIdIos",
+          "raw": "",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "enableMultipleUnitId",
+            "Rỗng"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/enableMultipleUnitId",
+          "raw": 1,
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "bannerUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/bannerUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "interstitialUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "interstitialMediumUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialMediumUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "interstitialHightUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialHightUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "rewardedUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/rewardedUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "rewardedMediumUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/rewardedMediumUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "rewardedHightUnitIdAndroid",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/rewardedHightUnitIdAndroid",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "bannerUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/bannerUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "interstitialUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "interstitialMediumUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialMediumUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "interstitialHightUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialHightUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "rewardedUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/rewardedUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "rewardedMediumUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/rewardedMediumUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        },
+        {
+          "values": [
+            "rewardedHightUnitIdiOS",
+            "Có cấu hình"
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/rewardedHightUnitIdiOS",
+          "raw": "[CONFIGURED-REDACTED]",
+          "redactedDisplay": true
+        }
+      ],
+      "note": "Không cần hiển thị SDK key hoặc credential để phân tích placement. Có ID không chứng minh ad đã load/show."
+    },
+    {
+      "title": "Remote ads default",
+      "columns": [
+        "Key",
+        "Value"
+      ],
+      "rows": [
+        {
+          "values": [
+            "interstitialTimer",
+            "120"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/0",
+          "raw": {
+            "key": "interstitialTimer",
+            "value": "120"
+          }
+        },
+        {
+          "values": [
+            "durationFirstInter",
+            "120"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/1",
+          "raw": {
+            "key": "durationFirstInter",
+            "value": "120"
+          }
+        },
+        {
+          "values": [
+            "levelShowInter",
+            "20"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/2",
+          "raw": {
+            "key": "levelShowInter",
+            "value": "20"
+          }
+        },
+        {
+          "values": [
+            "ShowAdsRvRevive",
+            "0"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/4",
+          "raw": {
+            "key": "ShowAdsRvRevive",
+            "value": "0"
+          }
+        },
+        {
+          "values": [
+            "showAdsWhenFail",
+            "0"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/6",
+          "raw": {
+            "key": "showAdsWhenFail",
+            "value": "0"
+          }
+        },
+        {
+          "values": [
+            "speedFreeAdsCount",
+            "2"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/11",
+          "raw": {
+            "key": "speedFreeAdsCount",
+            "value": "2"
+          }
+        },
+        {
+          "values": [
+            "Ads_Country",
+            "IN,IND,RU,RUS,VN"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/18",
+          "raw": {
+            "key": "Ads_Country",
+            "value": "IN,IND,RU,RUS,VN"
+          }
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Đối chiếu hai giá trị interstitialTimer",
+      "columns": [
+        "Nguồn",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "AdSettingsData",
+            10
+          ],
+          "source": "Evidence/Assets/resources.assets_2530.json",
+          "jsonPath": "/interstitialTimer",
+          "raw": 10
+        },
+        {
+          "values": [
+            "RemoteConfigSettingsData",
+            "120"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/0",
+          "raw": {
+            "key": "interstitialTimer",
+            "value": "120"
+          }
+        }
+      ],
+      "note": "Không thay thế hai giá trị bằng một số duy nhất. Cần dump config/manager runtime để biết lớp nào có hiệu lực."
+    },
+    {
+      "title": "Video Bar: từng mốc và reward",
+      "columns": [
+        "id",
+        "videoBarRewardItemInfos"
+      ],
+      "rows": [
+        {
+          "values": [
+            1,
+            [
+              {
+                "rewardVisualId": "coin_pack_2",
+                "rewardType": 1,
+                "amount": 150
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2129.json",
+          "jsonPath": "/videoBarRewardInfos/0",
+          "raw": {
+            "id": 1,
+            "videoBarRewardItemInfos": [
+              {
+                "rewardVisualId": "coin_pack_2",
+                "rewardType": 1,
+                "amount": 150
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            3,
+            [
+              {
+                "rewardVisualId": "coin_pack_3",
+                "rewardType": 1,
+                "amount": 350
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2129.json",
+          "jsonPath": "/videoBarRewardInfos/1",
+          "raw": {
+            "id": 3,
+            "videoBarRewardItemInfos": [
+              {
+                "rewardVisualId": "coin_pack_3",
+                "rewardType": 1,
+                "amount": 350
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            5,
+            [
+              {
+                "rewardVisualId": "coin_pack_3",
+                "rewardType": 1,
+                "amount": 300
+              },
+              {
+                "rewardVisualId": "",
+                "rewardType": 3,
+                "amount": 60
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2129.json",
+          "jsonPath": "/videoBarRewardInfos/2",
+          "raw": {
+            "id": 5,
+            "videoBarRewardItemInfos": [
+              {
+                "rewardVisualId": "coin_pack_3",
+                "rewardType": 1,
+                "amount": 300
+              },
+              {
+                "rewardVisualId": "",
+                "rewardType": 3,
+                "amount": 60
+              }
+            ]
+          }
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

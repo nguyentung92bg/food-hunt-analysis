@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 48452599808
+  },
+  "m_Name": "AnalyticSettingsData",
+  "enableAdjust": 1,
+  "adjustAppTokenAndroid": "[REDACTED]",
+  "adjustAppTokeniOS": "[REDACTED]",
+  "enableFacebook": 0,
+  "enableGameAnalytics": 0,
+  "enableAppmetrica": 1,
+  "appmetricaApiKey": "[REDACTED]",
+  "enableByteBrew": 0,
+  "GameAnalyticsObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ByteBrewObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "AppmetricaObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "adjustEventIAPTokenAndroid": "[REDACTED]",
+  "adjustEventIAPTokeniOS": "[REDACTED]",
+  "byteBrewGameIDAndroid": "",
+  "byteBrewGameSdkKeyAndroid": "[REDACTED]",
+  "byteBrewGameIDiOS": "",
+  "byteBrewGameSdkKeyiOS": "[REDACTED]"
+}

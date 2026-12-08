@@ -1,0 +1,35 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 42295361536
+  },
+  "m_Name": "PickOneHalloween2",
+  "key": 32,
+  "keyFake": 0,
+  "justBuyOneTime": 0,
+  "rewards": {
+    "keys": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "values": [
+      2000,
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "levelShow": 0,
+  "permanentShow": 0,
+  "timeMode": 0,
+  "offerShowDuration": 0.0
+}

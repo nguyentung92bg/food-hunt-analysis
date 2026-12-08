@@ -1,0 +1,531 @@
+{
+  "tab": "Leaderboard",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/sharedassets1.assets_2120.json",
+    "Evidence/Assets/resources.assets_2535.json"
+  ],
+  "tables": [
+    {
+      "title": "Toàn bộ tham số vận hành bảng hạng",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "Số level hoàn thành để mở",
+            29
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/unlockCompletedLevel",
+          "raw": 29
+        },
+        {
+          "values": [
+            "Giới hạn danh sách",
+            1000
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/listLimit",
+          "raw": 1000
+        },
+        {
+          "values": [
+            "Refresh snapshot (giây)",
+            900
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/snapshotRefreshSeconds",
+          "raw": 900
+        },
+        {
+          "values": [
+            "Refresh tối thiểu (giây)",
+            5
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/minimumRefreshSeconds",
+          "raw": 5
+        },
+        {
+          "values": [
+            "playerNameMaxCharacters",
+            12
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/playerNameMaxCharacters",
+          "raw": 12
+        },
+        {
+          "values": [
+            "Nghỉ giữa mùa (giờ)",
+            4
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/seasonBreakHours",
+          "raw": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Thưởng World Top 10",
+      "columns": [
+        "Rank",
+        "Reward"
+      ],
+      "rows": [
+        {
+          "values": [
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "",
+                "rewardValue": 5000,
+                "showValue": 1
+              },
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              },
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              },
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/0",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "",
+                "rewardValue": 5000,
+                "showValue": 1
+              },
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              },
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              },
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            2,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "",
+                "rewardValue": 3000,
+                "showValue": 1
+              },
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/1",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "",
+                "rewardValue": 3000,
+                "showValue": 1
+              },
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            3,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "",
+                "rewardValue": 2000,
+                "showValue": 1
+              },
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              },
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/2",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "",
+                "rewardValue": 2000,
+                "showValue": 1
+              },
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              },
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            4,
+            [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/3",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            5,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/4",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              },
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            6,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/5",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            7,
+            [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/6",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            8,
+            [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/7",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            9,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/8",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          }
+        },
+        {
+          "values": [
+            10,
+            [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/worldRewards/9",
+          "raw": {
+            "rewards": [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1
+              }
+            ]
+          }
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Country reward array",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "countryRewards",
+            []
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2120.json",
+          "jsonPath": "/countryRewards",
+          "raw": []
+        }
+      ],
+      "note": "Mảng rỗng là dữ liệu thực trong JSON, không thêm thưởng Country dựa vào thưởng World."
+    },
+    {
+      "title": "Remote default của leaderboard",
+      "columns": [
+        "Key",
+        "Value"
+      ],
+      "rows": [
+        {
+          "values": [
+            "monthlyLeaderboardEnabled",
+            "true"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/19",
+          "raw": {
+            "key": "monthlyLeaderboardEnabled",
+            "value": "true"
+          }
+        },
+        {
+          "values": [
+            "monthlyLeaderboardCurrentUrl",
+            "https://foodhunt.b-cdn.net/leaderboard/{platform}/monthly/current/global.json"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/20",
+          "raw": {
+            "key": "monthlyLeaderboardCurrentUrl",
+            "value": "https://foodhunt.b-cdn.net/leaderboard/{platform}/monthly/current/global.json"
+          }
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

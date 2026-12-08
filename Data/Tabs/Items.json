@@ -1,0 +1,1849 @@
+{
+  "tab": "Items",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/sharedassets2.assets_1992.json",
+    "Evidence/Assets/sharedassets2.assets_1981.json",
+    "Evidence/Assets/sharedassets2.assets_1982.json",
+    "Evidence/Assets/sharedassets2.assets_1983.json",
+    "Evidence/Assets/sharedassets1.assets_2112.json",
+    "Evidence/Assets/sharedassets2.assets_2021.json",
+    "Evidence/Assets/sharedassets2.assets_2024.json",
+    "Evidence/Assets/sharedassets2.assets_2027.json",
+    "Evidence/Assets/sharedassets2.assets_2028.json",
+    "Evidence/Assets/sharedassets2.assets_2035.json",
+    "Evidence/Assets/sharedassets2.assets_2037.json",
+    "Evidence/Assets/sharedassets2.assets_2036.json",
+    "Evidence/Assets/sharedassets2.assets_2040.json",
+    "Evidence/Assets/sharedassets2.assets_2041.json",
+    "Evidence/Assets/sharedassets2.assets_2038.json"
+  ],
+  "tables": [
+    {
+      "title": "MechanicIntroductionConfig: đầy đủ từng mốc",
+      "columns": [
+        "Level intro",
+        "Type",
+        "Tên",
+        "Ảnh",
+        "Mô tả"
+      ],
+      "rows": [
+        {
+          "values": [
+            8,
+            1,
+            "Hidden Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 816
+            },
+            "Reveal hidden boxes when they reach front row"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/0",
+          "raw": {
+            "mechanicType": 1,
+            "name": "Hidden Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 816
+            },
+            "description": "Reveal hidden boxes when they reach front row"
+          }
+        },
+        {
+          "values": [
+            14,
+            2,
+            "Connect Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 824
+            },
+            "Linked boxes move up together when picked"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/1",
+          "raw": {
+            "mechanicType": 2,
+            "name": "Connect Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 824
+            },
+            "description": "Linked boxes move up together when picked"
+          }
+        },
+        {
+          "values": [
+            21,
+            3,
+            "Hidden Pixel",
+            {
+              "m_FileID": 0,
+              "m_PathID": 835
+            },
+            "Hidden pixels reveal color when path is cleared"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/2",
+          "raw": {
+            "mechanicType": 3,
+            "name": "Hidden Pixel",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 835
+            },
+            "description": "Hidden pixels reveal color when path is cleared"
+          }
+        },
+        {
+          "values": [
+            32,
+            4,
+            "Key & Lock",
+            {
+              "m_FileID": 0,
+              "m_PathID": 904
+            },
+            "Collect keys to unlock all locks ahead"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/3",
+          "raw": {
+            "mechanicType": 4,
+            "name": "Key & Lock",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 904
+            },
+            "description": "Collect keys to unlock all locks ahead"
+          }
+        },
+        {
+          "values": [
+            44,
+            5,
+            "Cookie Blocker",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1041
+            },
+            "Clear pixels to break the cookie blocker"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/4",
+          "raw": {
+            "mechanicType": 5,
+            "name": "Cookie Blocker",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1041
+            },
+            "description": "Clear pixels to break the cookie blocker"
+          }
+        },
+        {
+          "values": [
+            56,
+            6,
+            "Wood Block",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1050
+            },
+            "Find hammers to break all wood blocks"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/5",
+          "raw": {
+            "mechanicType": 6,
+            "name": "Wood Block",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1050
+            },
+            "description": "Find hammers to break all wood blocks"
+          }
+        },
+        {
+          "values": [
+            71,
+            7,
+            "Big Pixel",
+            {
+              "m_FileID": 0,
+              "m_PathID": 925
+            },
+            "Big pixels need more ants to fully clear"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/6",
+          "raw": {
+            "mechanicType": 7,
+            "name": "Big Pixel",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 925
+            },
+            "description": "Big pixels need more ants to fully clear"
+          }
+        },
+        {
+          "values": [
+            86,
+            8,
+            "Pipe",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1078
+            },
+            "Pipes hold boxes waiting to move upward"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/7",
+          "raw": {
+            "mechanicType": 8,
+            "name": "Pipe",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1078
+            },
+            "description": "Pipes hold boxes waiting to move upward"
+          }
+        },
+        {
+          "values": [
+            103,
+            9,
+            "Cave",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1010
+            },
+            "Caves hold hidden pixels waiting to be freed"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/8",
+          "raw": {
+            "mechanicType": 9,
+            "name": "Cave",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1010
+            },
+            "description": "Caves hold hidden pixels waiting to be freed"
+          }
+        },
+        {
+          "values": [
+            127,
+            10,
+            "Frozen Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 977
+            },
+            "Push up other boxes to slowly melt the ice"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/9",
+          "raw": {
+            "mechanicType": 10,
+            "name": "Frozen Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 977
+            },
+            "description": "Push up other boxes to slowly melt the ice"
+          }
+        },
+        {
+          "values": [
+            152,
+            11,
+            "Switch Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 919
+            },
+            "Other picks make switch boxes open and close"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/10",
+          "raw": {
+            "mechanicType": 11,
+            "name": "Switch Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 919
+            },
+            "description": "Other picks make switch boxes open and close"
+          }
+        },
+        {
+          "values": [
+            175,
+            12,
+            "Swap Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1058
+            },
+            "Other picks make swap boxes switch places"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/11",
+          "raw": {
+            "mechanicType": 12,
+            "name": "Swap Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1058
+            },
+            "description": "Other picks make swap boxes switch places"
+          }
+        },
+        {
+          "values": [
+            205,
+            13,
+            "Blocked Queue",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1009
+            },
+            "Find pliers to cut chains and unlock blocked slots"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/12",
+          "raw": {
+            "mechanicType": 13,
+            "name": "Blocked Queue",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1009
+            },
+            "description": "Find pliers to cut chains and unlock blocked slots"
+          }
+        },
+        {
+          "values": [
+            241,
+            14,
+            "Curse Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1070
+            },
+            "Send cursed boxes to queue before they block sides"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/13",
+          "raw": {
+            "mechanicType": 14,
+            "name": "Curse Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1070
+            },
+            "description": "Send cursed boxes to queue before they block sides"
+          }
+        },
+        {
+          "values": [
+            295,
+            15,
+            "Special Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 928
+            },
+            "Special boxes merge two matching boxes into one"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/14",
+          "raw": {
+            "mechanicType": 15,
+            "name": "Special Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 928
+            },
+            "description": "Special boxes merge two matching boxes into one"
+          }
+        },
+        {
+          "values": [
+            360,
+            16,
+            "Soldier&Spider",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1066
+            },
+            "Use soldier ants to defeat spiders"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/15",
+          "raw": {
+            "mechanicType": 16,
+            "name": "Soldier&Spider",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1066
+            },
+            "description": "Use soldier ants to defeat spiders"
+          }
+        },
+        {
+          "values": [
+            451,
+            17,
+            "Auto Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1006
+            },
+            "Automatically enters the queue when at the front"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/16",
+          "raw": {
+            "mechanicType": 17,
+            "name": "Auto Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1006
+            },
+            "description": "Automatically enters the queue when at the front"
+          }
+        },
+        {
+          "values": [
+            551,
+            18,
+            "Lake",
+            {
+              "m_FileID": 0,
+              "m_PathID": 955
+            },
+            "Ants can't cross water and must go around the lake"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/17",
+          "raw": {
+            "mechanicType": 18,
+            "name": "Lake",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 955
+            },
+            "description": "Ants can't cross water and must go around the lake"
+          }
+        },
+        {
+          "values": [
+            651,
+            19,
+            "Ice pixel",
+            {
+              "m_FileID": 0,
+              "m_PathID": 1027
+            },
+            "Use Fire Ants to break Ice Pixels"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/18",
+          "raw": {
+            "mechanicType": 19,
+            "name": "Ice pixel",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 1027
+            },
+            "description": "Use Fire Ants to break Ice Pixels"
+          }
+        },
+        {
+          "values": [
+            751,
+            20,
+            "Wrapped Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 960
+            },
+            "Collect the knife to slice the wrapped box"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/19",
+          "raw": {
+            "mechanicType": 20,
+            "name": "Wrapped Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 960
+            },
+            "description": "Collect the knife to slice the wrapped box"
+          }
+        },
+        {
+          "values": [
+            902,
+            21,
+            "Vine",
+            {
+              "m_FileID": 0,
+              "m_PathID": 967
+            },
+            "Push the Box into the queue to free the Vines"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/20",
+          "raw": {
+            "mechanicType": 21,
+            "name": "Vine",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 967
+            },
+            "description": "Push the Box into the queue to free the Vines"
+          }
+        },
+        {
+          "values": [
+            1051,
+            22,
+            "Apple Pull",
+            {
+              "m_FileID": 0,
+              "m_PathID": 905
+            },
+            "Same-color ants bite apples to clear the path."
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/21",
+          "raw": {
+            "mechanicType": 22,
+            "name": "Apple Pull",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 905
+            },
+            "description": "Same-color ants bite apples to clear the path."
+          }
+        },
+        {
+          "values": [
+            1202,
+            23,
+            "Super Cave",
+            {
+              "m_FileID": 0,
+              "m_PathID": 868
+            },
+            "Super caves hold hidden pixels waiting to be freed"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/22",
+          "raw": {
+            "mechanicType": 23,
+            "name": "Super Cave",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 868
+            },
+            "description": "Super caves hold hidden pixels waiting to be freed"
+          }
+        },
+        {
+          "values": [
+            1402,
+            24,
+            "Pixel Crate",
+            {
+              "m_FileID": 0,
+              "m_PathID": 832
+            },
+            "Match ant colors to destroy the crate!"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/23",
+          "raw": {
+            "mechanicType": 24,
+            "name": "Pixel Crate",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 832
+            },
+            "description": "Match ant colors to destroy the crate!"
+          }
+        },
+        {
+          "values": [
+            1702,
+            25,
+            "Beetle Box",
+            {
+              "m_FileID": 0,
+              "m_PathID": 898
+            },
+            "Collect all colors shown on the box to reveal hidden pixels!"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/24",
+          "raw": {
+            "mechanicType": 25,
+            "name": "Beetle Box",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 898
+            },
+            "description": "Collect all colors shown on the box to reveal hidden pixels!"
+          }
+        },
+        {
+          "values": [
+            2002,
+            26,
+            "Box Cell",
+            {
+              "m_FileID": 0,
+              "m_PathID": 828
+            },
+            "Clear the path to free the trapped ant boxes!"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1992.json",
+          "jsonPath": "/mechanicIntroConfigs/values/25",
+          "raw": {
+            "mechanicType": 26,
+            "name": "Box Cell",
+            "icon": {
+              "m_FileID": 0,
+              "m_PathID": 828
+            },
+            "description": "Clear the path to free the trapped ant boxes!"
+          }
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "ArcherAntConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "moveSpeedInBoard",
+            5.081999778747559
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/moveSpeedInBoard",
+          "raw": 5.081999778747559
+        },
+        {
+          "values": [
+            "moveSpeedBackBoard",
+            5.808000087738037
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/moveSpeedBackBoard",
+          "raw": 5.808000087738037
+        },
+        {
+          "values": [
+            "simplifyPathCornerSizeLimit",
+            5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/simplifyPathCornerSizeLimit",
+          "raw": 5
+        },
+        {
+          "values": [
+            "useMoveToNestStartFacingTurn",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/useMoveToNestStartFacingTurn",
+          "raw": 0
+        },
+        {
+          "values": [
+            "moveToNestAccelerationDistance",
+            1.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/moveToNestAccelerationDistance",
+          "raw": 1.25
+        },
+        {
+          "values": [
+            "moveToNestStartSpeedMultiplier",
+            0.3499999940395355
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/moveToNestStartSpeedMultiplier",
+          "raw": 0.3499999940395355
+        },
+        {
+          "values": [
+            "antNestRotation",
+            {
+              "x": 40,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/antNestRotation",
+          "raw": {
+            "x": 40,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "antNestScale",
+            {
+              "x": 0.800000011920929,
+              "y": 0.800000011920929,
+              "z": 0.800000011920929
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/antNestScale",
+          "raw": {
+            "x": 0.800000011920929,
+            "y": 0.800000011920929,
+            "z": 0.800000011920929
+          }
+        },
+        {
+          "values": [
+            "antNestMouthDistance",
+            1.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/antNestMouthDistance",
+          "raw": 1.25
+        },
+        {
+          "values": [
+            "minShootRange",
+            5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/minShootRange",
+          "raw": 5
+        },
+        {
+          "values": [
+            "minOccupiedCellRange",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/minOccupiedCellRange",
+          "raw": 3
+        },
+        {
+          "values": [
+            "shootRange",
+            10
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/shootRange",
+          "raw": 10
+        },
+        {
+          "values": [
+            "shootReturnDelay",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1981.json",
+          "jsonPath": "/shootReturnDelay",
+          "raw": 0.5
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "FireAntConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "moveSpeedInBoard",
+            5.081999778747559
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/moveSpeedInBoard",
+          "raw": 5.081999778747559
+        },
+        {
+          "values": [
+            "moveSpeedBackBoard",
+            5.808000087738037
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/moveSpeedBackBoard",
+          "raw": 5.808000087738037
+        },
+        {
+          "values": [
+            "simplifyPathCornerSizeLimit",
+            5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/simplifyPathCornerSizeLimit",
+          "raw": 5
+        },
+        {
+          "values": [
+            "useMoveToNestStartFacingTurn",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/useMoveToNestStartFacingTurn",
+          "raw": 0
+        },
+        {
+          "values": [
+            "moveToNestAccelerationDistance",
+            0.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/moveToNestAccelerationDistance",
+          "raw": 0.25
+        },
+        {
+          "values": [
+            "moveToNestStartSpeedMultiplier",
+            0.39899998903274536
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/moveToNestStartSpeedMultiplier",
+          "raw": 0.39899998903274536
+        },
+        {
+          "values": [
+            "antNestRotation",
+            {
+              "x": 40,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/antNestRotation",
+          "raw": {
+            "x": 40,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "antNestScale",
+            {
+              "x": 0.800000011920929,
+              "y": 0.800000011920929,
+              "z": 0.800000011920929
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/antNestScale",
+          "raw": {
+            "x": 0.800000011920929,
+            "y": 0.800000011920929,
+            "z": 0.800000011920929
+          }
+        },
+        {
+          "values": [
+            "antNestMouthDistance",
+            1.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/antNestMouthDistance",
+          "raw": 1.25
+        },
+        {
+          "values": [
+            "delayBite",
+            0.20000000298023224
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/delayBite",
+          "raw": 0.20000000298023224
+        },
+        {
+          "values": [
+            "delayMoveToNest",
+            0.20000000298023224
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1982.json",
+          "jsonPath": "/delayMoveToNest",
+          "raw": 0.20000000298023224
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "WorkerAntConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "moveSpeedInBoard",
+            5.081999778747559
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/moveSpeedInBoard",
+          "raw": 5.081999778747559
+        },
+        {
+          "values": [
+            "moveSpeedBackBoard",
+            5.808000087738037
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/moveSpeedBackBoard",
+          "raw": 5.808000087738037
+        },
+        {
+          "values": [
+            "simplifyPathCornerSizeLimit",
+            5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/simplifyPathCornerSizeLimit",
+          "raw": 5
+        },
+        {
+          "values": [
+            "useMoveToNestStartFacingTurn",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/useMoveToNestStartFacingTurn",
+          "raw": 1
+        },
+        {
+          "values": [
+            "moveToNestAccelerationDistance",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/moveToNestAccelerationDistance",
+          "raw": 0.5
+        },
+        {
+          "values": [
+            "moveToNestStartSpeedMultiplier",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/moveToNestStartSpeedMultiplier",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "antNestRotation",
+            {
+              "x": 40,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/antNestRotation",
+          "raw": {
+            "x": 40,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "antNestScale",
+            {
+              "x": 0.800000011920929,
+              "y": 0.800000011920929,
+              "z": 0.800000011920929
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/antNestScale",
+          "raw": {
+            "x": 0.800000011920929,
+            "y": 0.800000011920929,
+            "z": 0.800000011920929
+          }
+        },
+        {
+          "values": [
+            "antNestMouthDistance",
+            1.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/antNestMouthDistance",
+          "raw": 1.25
+        },
+        {
+          "values": [
+            "delayBiteTarget",
+            0.15000000596046448
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/delayBiteTarget",
+          "raw": 0.15000000596046448
+        },
+        {
+          "values": [
+            "delayMoveToNest",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1983.json",
+          "jsonPath": "/delayMoveToNest",
+          "raw": 0
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "CageConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "baseSize",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/baseSize",
+          "raw": 0.5
+        },
+        {
+          "values": [
+            "containedBoxScale",
+            0.8199999928474426
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/containedBoxScale",
+          "raw": 0.8199999928474426
+        },
+        {
+          "values": [
+            "hpOffset",
+            {
+              "x": 0,
+              "y": 0.019999999552965164,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/hpOffset",
+          "raw": {
+            "x": 0,
+            "y": 0.019999999552965164,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "hitDuration",
+            0.11999999731779099
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/hitDuration",
+          "raw": 0.11999999731779099
+        },
+        {
+          "values": [
+            "hitDirection",
+            {
+              "x": 0,
+              "y": 1,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/hitDirection",
+          "raw": {
+            "x": 0,
+            "y": 1,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "hitStrength",
+            0.07999999821186066
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/hitStrength",
+          "raw": 0.07999999821186066
+        },
+        {
+          "values": [
+            "hitVibrato",
+            2
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/hitVibrato",
+          "raw": 2
+        },
+        {
+          "values": [
+            "hitElasticity",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2112.json",
+          "jsonPath": "/hitElasticity",
+          "raw": 0.5
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "BoxCellConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "baseSize",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2021.json",
+          "jsonPath": "/baseSize",
+          "raw": 0.5
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "BoxQueueConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "queueShowSize",
+            7
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2024.json",
+          "jsonPath": "/queueShowSize",
+          "raw": 7
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "CookieConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "countTxtOffset",
+            {
+              "x": 0,
+              "y": 1.5,
+              "z": -0.30000001192092896
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2027.json",
+          "jsonPath": "/countTxtOffset",
+          "raw": {
+            "x": 0,
+            "y": 1.5,
+            "z": -0.30000001192092896
+          }
+        },
+        {
+          "values": [
+            "imageDisplayOffset",
+            {
+              "x": 0,
+              "y": 1.2000000476837158,
+              "z": -0.2800000011920929
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2027.json",
+          "jsonPath": "/imageDisplayOffset",
+          "raw": {
+            "x": 0,
+            "y": 1.2000000476837158,
+            "z": -0.2800000011920929
+          }
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "CratePixelConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "countTxtOffset",
+            {
+              "x": 0,
+              "y": 0.5,
+              "z": -0.4000000059604645
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2028.json",
+          "jsonPath": "/countTxtOffset",
+          "raw": {
+            "x": 0,
+            "y": 0.5,
+            "z": -0.4000000059604645
+          }
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "PixelCurtainConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "flightDuration",
+            0.3499999940395355
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/flightDuration",
+          "raw": 0.3499999940395355
+        },
+        {
+          "values": [
+            "flightArcHeight",
+            1.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/flightArcHeight",
+          "raw": 1.5
+        },
+        {
+          "values": [
+            "retractDuration",
+            0.15000000596046448
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/retractDuration",
+          "raw": 0.15000000596046448
+        },
+        {
+          "values": [
+            "coverHeight",
+            1.149999976158142
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/coverHeight",
+          "raw": 1.149999976158142
+        },
+        {
+          "values": [
+            "receiveOffset",
+            {
+              "x": 0,
+              "y": 0.20000000298023224,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/receiveOffset",
+          "raw": {
+            "x": 0,
+            "y": 0.20000000298023224,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "textOffset",
+            {
+              "x": 0,
+              "y": 0.30000001192092896,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/textOffset",
+          "raw": {
+            "x": 0,
+            "y": 0.30000001192092896,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "flyingPixelScale",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2035.json",
+          "jsonPath": "/flyingPixelScale",
+          "raw": 1
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "SuperCaveConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "countTxtOffset",
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0.20000000298023224
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/countTxtOffset",
+          "raw": {
+            "x": 0,
+            "y": 0,
+            "z": 0.20000000298023224
+          }
+        },
+        {
+          "values": [
+            "defaultAntCaveSize",
+            {
+              "x": 0.27000001072883606,
+              "y": 0.27000001072883606,
+              "z": 0.27000001072883606
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/defaultAntCaveSize",
+          "raw": {
+            "x": 0.27000001072883606,
+            "y": 0.27000001072883606,
+            "z": 0.27000001072883606
+          }
+        },
+        {
+          "values": [
+            "colorContainerOffset",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/colorContainerOffset",
+          "raw": 0.5
+        },
+        {
+          "values": [
+            "slotSpace",
+            2.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/slotSpace",
+          "raw": 2.25
+        },
+        {
+          "values": [
+            "baseSlotSize",
+            1.149999976158142
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/baseSlotSize",
+          "raw": 1.149999976158142
+        },
+        {
+          "values": [
+            "disappearDelay",
+            0.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/disappearDelay",
+          "raw": 0.25
+        },
+        {
+          "values": [
+            "disappearTarget",
+            {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/disappearTarget",
+          "raw": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "values": [
+            "disappearDuration",
+            0.125
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2037.json",
+          "jsonPath": "/disappearDuration",
+          "raw": 0.125
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "SpiderNestConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "countTxtOffset",
+            {
+              "x": 0,
+              "y": 1.2999999523162842,
+              "z": 0.25
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2036.json",
+          "jsonPath": "/countTxtOffset",
+          "raw": {
+            "x": 0,
+            "y": 1.2999999523162842,
+            "z": 0.25
+          }
+        },
+        {
+          "values": [
+            "imageDisplayOffset",
+            {
+              "x": 0,
+              "y": 1.2000000476837158,
+              "z": -0.20000000298023224
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2036.json",
+          "jsonPath": "/imageDisplayOffset",
+          "raw": {
+            "x": 0,
+            "y": 1.2000000476837158,
+            "z": -0.20000000298023224
+          }
+        },
+        {
+          "values": [
+            "maxSizeSpider",
+            7
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2036.json",
+          "jsonPath": "/maxSizeSpider",
+          "raw": 7
+        },
+        {
+          "values": [
+            "verticalRatio",
+            0.699999988079071
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2036.json",
+          "jsonPath": "/verticalRatio",
+          "raw": 0.699999988079071
+        },
+        {
+          "values": [
+            "horizontalRatio",
+            1.2999999523162842
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2036.json",
+          "jsonPath": "/horizontalRatio",
+          "raw": 1.2999999523162842
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "WoodenConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "countTxtOffset",
+            {
+              "x": 0,
+              "y": 1.5,
+              "z": -0.30000001192092896
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2040.json",
+          "jsonPath": "/countTxtOffset",
+          "raw": {
+            "x": 0,
+            "y": 1.5,
+            "z": -0.30000001192092896
+          }
+        },
+        {
+          "values": [
+            "hitScaleOutDuration",
+            0.30000001192092896
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2040.json",
+          "jsonPath": "/hitScaleOutDuration",
+          "raw": 0.30000001192092896
+        },
+        {
+          "values": [
+            "hitScaleOutSize",
+            {
+              "x": 0.3199999928474426,
+              "y": 0.3499999940395355,
+              "z": 0.3199999928474426
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2040.json",
+          "jsonPath": "/hitScaleOutSize",
+          "raw": {
+            "x": 0.3199999928474426,
+            "y": 0.3499999940395355,
+            "z": 0.3199999928474426
+          }
+        },
+        {
+          "values": [
+            "hitScaleInDuration",
+            0.15000000596046448
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2040.json",
+          "jsonPath": "/hitScaleInDuration",
+          "raw": 0.15000000596046448
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "WormConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "heightOffset",
+            0.699999988079071
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/heightOffset",
+          "raw": 0.699999988079071
+        },
+        {
+          "values": [
+            "bodyRadius",
+            0.15000000596046448
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/bodyRadius",
+          "raw": 0.15000000596046448
+        },
+        {
+          "values": [
+            "bodyVerticalScale",
+            0.75
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/bodyVerticalScale",
+          "raw": 0.75
+        },
+        {
+          "values": [
+            "ringSegments",
+            16
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/ringSegments",
+          "raw": 16
+        },
+        {
+          "values": [
+            "sampleSpacing",
+            0.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/sampleSpacing",
+          "raw": 0.25
+        },
+        {
+          "values": [
+            "uvTiling",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/uvTiling",
+          "raw": 1
+        },
+        {
+          "values": [
+            "headBodyOffset",
+            0.09000000357627869
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/headBodyOffset",
+          "raw": 0.09000000357627869
+        },
+        {
+          "values": [
+            "tailBodyOffset",
+            0.20000000298023224
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/tailBodyOffset",
+          "raw": 0.20000000298023224
+        },
+        {
+          "values": [
+            "retractDuration",
+            0.15000000596046448
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/retractDuration",
+          "raw": 0.15000000596046448
+        },
+        {
+          "values": [
+            "headHitPopStrength",
+            0.30000001192092896
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/headHitPopStrength",
+          "raw": 0.30000001192092896
+        },
+        {
+          "values": [
+            "headHitPopDuration",
+            0.20000000298023224
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/headHitPopDuration",
+          "raw": 0.20000000298023224
+        },
+        {
+          "values": [
+            "headHitPopVibrato",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/headHitPopVibrato",
+          "raw": 1
+        },
+        {
+          "values": [
+            "headHitPopElasticity",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/headHitPopElasticity",
+          "raw": 0.5
+        },
+        {
+          "values": [
+            "headForwardSign",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/headForwardSign",
+          "raw": 1
+        },
+        {
+          "values": [
+            "tailForwardSign",
+            -1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2041.json",
+          "jsonPath": "/tailForwardSign",
+          "raw": -1
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    },
+    {
+      "title": "VineConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "rootSize",
+            0.25
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/rootSize",
+          "raw": 0.25
+        },
+        {
+          "values": [
+            "corridorHalfWidth",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/corridorHalfWidth",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "helperPointSpacing",
+            2
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/helperPointSpacing",
+          "raw": 2
+        },
+        {
+          "values": [
+            "helperPointSideOffset",
+            0.20000000298023224
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/helperPointSideOffset",
+          "raw": 0.20000000298023224
+        },
+        {
+          "values": [
+            "width",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/width",
+          "raw": 1
+        },
+        {
+          "values": [
+            "uvTiling",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/uvTiling",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "spawnLeaves",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/spawnLeaves",
+          "raw": 0
+        },
+        {
+          "values": [
+            "startOffset",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/startOffset",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "endOffset",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/endOffset",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "leafSpacing",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/leafSpacing",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "leafCountLimitLength",
+            2
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/leafCountLimitLength",
+          "raw": 2
+        },
+        {
+          "values": [
+            "sideOffset",
+            0.15000000596046448
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/sideOffset",
+          "raw": 0.15000000596046448
+        },
+        {
+          "values": [
+            "leafBoundsHalfWidth",
+            0.6000000238418579
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/leafBoundsHalfWidth",
+          "raw": 0.6000000238418579
+        },
+        {
+          "values": [
+            "scaleRange",
+            {
+              "x": 0,
+              "y": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_2038.json",
+          "jsonPath": "/scaleRange",
+          "raw": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      ],
+      "note": "Thông số local; các đường cong animation vẫn giữ trong JSON gốc."
+    }
+  ]
+}

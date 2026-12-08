@@ -1,0 +1,267 @@
+{
+  "tab": "Economy",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/sharedassets0.assets_433.json",
+    "Evidence/Assets/sharedassets0.assets_434.json",
+    "Evidence/Assets/sharedassets2.assets_1994.json",
+    "Evidence/Assets/sharedassets1.assets_2134.json"
+  ],
+  "tables": [
+    {
+      "title": "LifeConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "Mạng tối đa",
+            5
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_433.json",
+          "jsonPath": "/maxLife",
+          "raw": 5
+        },
+        {
+          "values": [
+            "Mạng tối đa với Pass",
+            8
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_433.json",
+          "jsonPath": "/maxLifeBattlePass",
+          "raw": 8
+        },
+        {
+          "values": [
+            "Giá refill (coin)",
+            900
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_433.json",
+          "jsonPath": "/priceRefillLife",
+          "raw": 900
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Nguồn coin và mốc Win Streak",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "Cooldown coin miễn phí (giờ)",
+            8
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_434.json",
+          "jsonPath": "/freeCoinCd",
+          "raw": 8
+        },
+        {
+          "values": [
+            "Coin miễn phí",
+            100
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_434.json",
+          "jsonPath": "/freeCoinValue",
+          "raw": 100
+        },
+        {
+          "values": [
+            "Level mở Win Streak",
+            55
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_434.json",
+          "jsonPath": "/winStreakUnlockLevel",
+          "raw": 55
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Speed buff: giá và value từng gói",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "pack1Value",
+            12
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack1Value",
+          "raw": 12
+        },
+        {
+          "values": [
+            "pack1Price",
+            1000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack1Price",
+          "raw": 1000
+        },
+        {
+          "values": [
+            "pack2Value",
+            30
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack2Value",
+          "raw": 30
+        },
+        {
+          "values": [
+            "pack2Price",
+            2000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack2Price",
+          "raw": 2000
+        },
+        {
+          "values": [
+            "pack3Value",
+            80
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack3Value",
+          "raw": 80
+        },
+        {
+          "values": [
+            "pack3Price",
+            5000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack3Price",
+          "raw": 5000
+        },
+        {
+          "values": [
+            "pack4Value",
+            160
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack4Value",
+          "raw": 160
+        },
+        {
+          "values": [
+            "pack4Price",
+            10000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack4Price",
+          "raw": 10000
+        },
+        {
+          "values": [
+            "freePackValue",
+            8
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/freePackValue",
+          "raw": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Token nhận theo rarity",
+      "columns": [
+        "rarity",
+        "Token khi trùng"
+      ],
+      "rows": [
+        {
+          "values": [
+            1,
+            10
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2134.json",
+          "jsonPath": "/rarities/0",
+          "raw": {
+            "rarity": 1,
+            "duplicateConversionValue": 10,
+            "frameArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 998
+            },
+            "backCardArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 1110
+            }
+          }
+        },
+        {
+          "values": [
+            2,
+            30
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2134.json",
+          "jsonPath": "/rarities/1",
+          "raw": {
+            "rarity": 2,
+            "duplicateConversionValue": 30,
+            "frameArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 998
+            },
+            "backCardArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 1110
+            }
+          }
+        },
+        {
+          "values": [
+            3,
+            80
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2134.json",
+          "jsonPath": "/rarities/2",
+          "raw": {
+            "rarity": 3,
+            "duplicateConversionValue": 80,
+            "frameArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 998
+            },
+            "backCardArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 1110
+            }
+          }
+        },
+        {
+          "values": [
+            4,
+            200
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2134.json",
+          "jsonPath": "/rarities/3",
+          "raw": {
+            "rarity": 4,
+            "duplicateConversionValue": 200,
+            "frameArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 1157
+            },
+            "backCardArtwork": {
+              "m_FileID": 0,
+              "m_PathID": 1379
+            }
+          }
+        }
+      ],
+      "note": "Không cộng ID avatar/frame vào tổng tài nguyên."
+    }
+  ]
+}

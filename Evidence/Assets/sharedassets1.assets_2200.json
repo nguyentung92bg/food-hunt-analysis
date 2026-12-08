@@ -1,0 +1,185 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 48268050432
+  },
+  "m_Name": "RewardCardPopupConfig",
+  "packDefinitionSkins": [],
+  "packScale": 0.800000011920929,
+  "packRestPosition": {
+    "x": 0.0,
+    "y": -950.0
+  },
+  "packDropDuration": 0.6000000238418579,
+  "packToCardDelay": 0.07999999821186066,
+  "packCardSpawnOffset": {
+    "x": 0.0,
+    "y": 320.0
+  },
+  "cardFlightDuration": 0.3799999952316284,
+  "cardFlightMinDuration": 0.20000000298023224,
+  "cardFlightStagger": 0.1899999976158142,
+  "cardFlightStartScale": 0.949999988079071,
+  "packExitDelay": 1.2599999904632568,
+  "packExitDuration": 0.4000000059604645,
+  "cardRevealStagger": 0.14000000059604645,
+  "newCardRevealSpeed": 1.0,
+  "titleStartScale": 0.0,
+  "titleEndScale": 1.0,
+  "titleScaleDuration": 0.20000000298023224,
+  "titleScaleCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 4.701580047607422,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.5800999999046326,
+        "value": 1.100000023841858,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "titleToCardDelay": 0.05000000074505806,
+  "cardStartScale": 1.0,
+  "cardEndScale": 1.0,
+  "cardScaleDuration": 0.25,
+  "cardScaleCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 4.701580047607422,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.5800999999046326,
+        "value": 1.100000023841858,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "cardOpenDelay": 0.0,
+  "newCardRevealDelay": 0.15000000596046448,
+  "titleFadeDuration": 0.20000000298023224,
+  "tokenStorageHiddenPosition": {
+    "x": 300.0,
+    "y": 0.0
+  },
+  "tokenStorageShownPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "tokenStorageShowDuration": 0.25,
+  "tokenStorageShowCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 4.701580047607422,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.5800999999046326,
+        "value": 1.100000023841858,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "newCardResolveDelay": 0.30000001192092896,
+  "singleCardDisappearEffectScale": 1.5,
+  "multipleCardDisappearEffectScale": 1.0,
+  "resolveCompleteDelay": 0.20000000298023224,
+  "singleNewCardResolveCompleteDelay": 0.029999999329447746,
+  "tokenCollectCompleteDelay": 0.4000000059604645,
+  "tokenStorageHideDuration": 0.25,
+  "tokenStorageHideCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

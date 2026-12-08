@@ -1,0 +1,1756 @@
+{
+  "sourceType": "APK local JSON",
+  "packCount": 31,
+  "catalogCount": 38,
+  "packs": [
+    {
+      "configName": "CoinPack1",
+      "key": 1,
+      "catalogName": "CoinPack1",
+      "skuGooglePlay": "coin_1k2",
+      "skuIOS": "foodhunt.coin_1k2",
+      "defaultPrice": "$1.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2489.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 1000,
+          "unit": "coin",
+          "description": "Coin: 1.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "CoinPack2",
+      "key": 2,
+      "catalogName": "CoinPack2",
+      "skuGooglePlay": "coin_2k",
+      "skuIOS": "foodhunt.coin_2k",
+      "defaultPrice": "$7.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2490.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 5000,
+          "unit": "coin",
+          "description": "Coin: 5.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "CoinPack3",
+      "key": 3,
+      "catalogName": "CoinPack3",
+      "skuGooglePlay": "coin_7k5",
+      "skuIOS": "foodhunt.coin_7k5",
+      "defaultPrice": "$14.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2491.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 10000,
+          "unit": "coin",
+          "description": "Coin: 10.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "CoinPack4",
+      "key": 4,
+      "catalogName": "CoinPack4",
+      "skuGooglePlay": "coin_17k",
+      "skuIOS": "foodhunt.coin_17k",
+      "defaultPrice": "$19.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2492.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 15000,
+          "unit": "coin",
+          "description": "Coin: 15.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "CoinPack5",
+      "key": 5,
+      "catalogName": "CoinPack5",
+      "skuGooglePlay": "coin_25k",
+      "skuIOS": "foodhunt.coin_25k",
+      "defaultPrice": "$55.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2493.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 50000,
+          "unit": "coin",
+          "description": "Coin: 50.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "CoinPack6",
+      "key": 6,
+      "catalogName": "CoinPack6",
+      "skuGooglePlay": "coin_50k",
+      "skuIOS": "foodhunt.coin_50k",
+      "defaultPrice": "$99.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2494.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 100000,
+          "unit": "coin",
+          "description": "Coin: 100.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "NoAdsPack",
+      "key": 7,
+      "catalogName": "NoAdsPack",
+      "skuGooglePlay": "noadspack",
+      "skuIOS": "foodhunt.vgf.noadspack",
+      "defaultPrice": "$9.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2503.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 1,
+          "name": "No Ads",
+          "rawValue": 1,
+          "unit": "quyền",
+          "description": "Bật quyền No Ads",
+          "note": ""
+        },
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 30 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Add Slot: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Cherry Pick: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "UFO: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Gun Blaster: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "X2 Speed: 30 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": true,
+        "permanentShow": 0,
+        "timeMode": 2,
+        "offerShowDuration": 24,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "NoAds",
+      "key": 8,
+      "catalogName": "NoAds",
+      "skuGooglePlay": "noads",
+      "skuIOS": "foodhunt.noads",
+      "defaultPrice": "$7.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2502.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 1,
+          "name": "No Ads",
+          "rawValue": 1,
+          "unit": "quyền",
+          "description": "Bật quyền No Ads",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": true,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "StarterPack",
+      "key": 9,
+      "catalogName": "StarterPack",
+      "skuGooglePlay": "starterpack",
+      "skuIOS": "foodhunt.starterpack",
+      "defaultPrice": "$1.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2506.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 30 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "X2 Speed: 30 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 11,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 2,
+        "offerShowDuration": 24,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "MiniBundlePack",
+      "key": 12,
+      "catalogName": "MiniBundle",
+      "skuGooglePlay": "mini_offer",
+      "skuIOS": "foodhunt.mini_offer",
+      "defaultPrice": "$14.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2501.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 4000,
+          "unit": "coin",
+          "description": "Coin: 4.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 30 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Add Slot: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Cherry Pick: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Gun Blaster: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "UFO: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 10,
+          "unit": "phút",
+          "description": "X2 Speed: 10 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "ValueBundlePack",
+      "key": 14,
+      "catalogName": "ValueBundle",
+      "skuGooglePlay": "value_offer",
+      "skuIOS": "foodhunt.value_offer",
+      "defaultPrice": "$29.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2510.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 20000,
+          "unit": "coin",
+          "description": "Coin: 20.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 360,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 360 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 6,
+          "unit": "cái",
+          "description": "Add Slot: 6 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 6,
+          "unit": "cái",
+          "description": "Cherry Pick: 6 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 6,
+          "unit": "cái",
+          "description": "Gun Blaster: 6 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 6,
+          "unit": "cái",
+          "description": "UFO: 6 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "X2 Speed: 30 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "MegaBundlePack",
+      "key": 16,
+      "catalogName": "MegaBundle",
+      "skuGooglePlay": "mega_offer",
+      "skuIOS": "foodhunt.mega_offer",
+      "defaultPrice": "$59.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2500.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 40000,
+          "unit": "coin",
+          "description": "Coin: 40.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 1440,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 1.440 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 16,
+          "unit": "cái",
+          "description": "Add Slot: 16 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 16,
+          "unit": "cái",
+          "description": "Cherry Pick: 16 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 16,
+          "unit": "cái",
+          "description": "UFO: 16 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 16,
+          "unit": "cái",
+          "description": "Gun Blaster: 16 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 60,
+          "unit": "phút",
+          "description": "X2 Speed: 60 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "SpecialOffer",
+      "key": 18,
+      "catalogName": "SpecialOffer",
+      "skuGooglePlay": "special_offer",
+      "skuIOS": "foodhunt.special_offer",
+      "defaultPrice": "$4.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2498.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Add Slot: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Cherry Pick: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "UFO: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Gun Blaster: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 30 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 20,
+          "unit": "phút",
+          "description": "X2 Speed: 20 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "PremiumOffer",
+      "key": 19,
+      "catalogName": "PremiumOffer",
+      "skuGooglePlay": "premium_offer",
+      "skuIOS": "foodhunt.premium_offer",
+      "defaultPrice": "$9.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2497.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 4000,
+          "unit": "coin",
+          "description": "Coin: 4.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 4,
+          "unit": "cái",
+          "description": "Add Slot: 4 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 4,
+          "unit": "cái",
+          "description": "Cherry Pick: 4 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 4,
+          "unit": "cái",
+          "description": "UFO: 4 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 4,
+          "unit": "cái",
+          "description": "Gun Blaster: 4 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 60,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 60 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 30,
+          "unit": "phút",
+          "description": "X2 Speed: 30 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "UltimateOffer",
+      "key": 20,
+      "catalogName": "UltimateOffer",
+      "skuGooglePlay": "ultimate_offer",
+      "skuIOS": "foodhunt.ultimate_offer",
+      "defaultPrice": "$24.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2499.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 15000,
+          "unit": "coin",
+          "description": "Coin: 15.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 7,
+          "unit": "cái",
+          "description": "Add Slot: 7 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 7,
+          "unit": "cái",
+          "description": "Cherry Pick: 7 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 7,
+          "unit": "cái",
+          "description": "UFO: 7 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 7,
+          "unit": "cái",
+          "description": "Gun Blaster: 7 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 360,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 360 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 100,
+          "unit": "phút",
+          "description": "X2 Speed: 100 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "MasterOffer",
+      "key": 21,
+      "catalogName": "MasterOffer",
+      "skuGooglePlay": "master_offer",
+      "skuIOS": "foodhunt.master_offer",
+      "defaultPrice": "$49.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2496.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 35000,
+          "unit": "coin",
+          "description": "Coin: 35.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 12,
+          "unit": "cái",
+          "description": "Add Slot: 12 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 12,
+          "unit": "cái",
+          "description": "Cherry Pick: 12 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 12,
+          "unit": "cái",
+          "description": "UFO: 12 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 12,
+          "unit": "cái",
+          "description": "Gun Blaster: 12 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 1440,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 1.440 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 200,
+          "unit": "phút",
+          "description": "X2 Speed: 200 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "InfinityOffer",
+      "key": 22,
+      "catalogName": "InfinityOffer",
+      "skuGooglePlay": "infinity_offer",
+      "skuIOS": "foodhunt.infinity_offer",
+      "defaultPrice": "$99.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2495.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 90000,
+          "unit": "coin",
+          "description": "Coin: 90.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 20,
+          "unit": "cái",
+          "description": "Add Slot: 20 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 20,
+          "unit": "cái",
+          "description": "Cherry Pick: 20 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 20,
+          "unit": "cái",
+          "description": "UFO: 20 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 20,
+          "unit": "cái",
+          "description": "Gun Blaster: 20 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 1440,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 1.440 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 400,
+          "unit": "phút",
+          "description": "X2 Speed: 400 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "BattlePass",
+      "key": 23,
+      "catalogName": "BattlePass",
+      "skuGooglePlay": "food_pack",
+      "skuIOS": "com.foodhunt.passpack",
+      "defaultPrice": "$9.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2488.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 8,
+          "name": "Food Pass Premium + MaxLife",
+          "rawValue": 8,
+          "unit": "mạng tối đa",
+          "description": "Mở Food Pass Premium; MaxLife = 8; nạp mạng lên 8",
+          "note": "Native còn đánh dấu Premium stage 0 đã collected; đây không phải cộng thêm 8 mạng mỗi lần."
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "BasicCardPack",
+      "key": 24,
+      "catalogName": "BasicPack",
+      "skuGooglePlay": "com.foodhunt.cardliveops.basicpack",
+      "skuIOS": "com.foodhunt.cardliveops.basicpack",
+      "defaultPrice": "$0.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2511.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [],
+      "cardPack": {
+        "id": "BasicPack",
+        "source": "Evidence/Assets/sharedassets0.assets_438.json",
+        "drawSlots": 2
+      },
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "RareCardPack",
+      "key": 25,
+      "catalogName": "RarePack",
+      "skuGooglePlay": "com.foodhunt.cardliveops.rarepack",
+      "skuIOS": "com.foodhunt.cardliveops.rarepack",
+      "defaultPrice": "$2.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2517.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [],
+      "cardPack": {
+        "id": "RarePack",
+        "source": "Evidence/Assets/sharedassets0.assets_440.json",
+        "drawSlots": 3
+      },
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "EpicCardPack",
+      "key": 26,
+      "catalogName": "EpicPack",
+      "skuGooglePlay": "com.foodhunt.cardliveops.epicpack",
+      "skuIOS": "com.foodhunt.cardliveops.epicpack",
+      "defaultPrice": "$9.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2512.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [],
+      "cardPack": {
+        "id": "EpicPack",
+        "source": "Evidence/Assets/sharedassets0.assets_439.json",
+        "drawSlots": 4
+      },
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "SpecialCardPack",
+      "key": 27,
+      "catalogName": "SpecialPack",
+      "skuGooglePlay": "com.foodhunt.cardliveops.specialpack",
+      "skuIOS": "com.foodhunt.cardliveops.specialpack",
+      "defaultPrice": "$19.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2518.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [],
+      "cardPack": {
+        "id": "SpecialPack",
+        "source": "Evidence/Assets/sharedassets0.assets_441.json",
+        "drawSlots": 5
+      },
+      "conditions": {
+        "levelShow": null,
+        "justBuyOneTime": false,
+        "permanentShow": null,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "KitPackHalloween",
+      "key": 30,
+      "catalogName": "KitPackHalloween",
+      "skuGooglePlay": "foodhunt_kitpack_halloween",
+      "skuIOS": "foodhunt_kitpack_halloween",
+      "defaultPrice": "$11.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2513.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 8,
+          "unit": "phút",
+          "description": "X2 Speed: 8 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "PickOneHalloween1",
+      "key": 31,
+      "catalogName": "PickOneHalloween1",
+      "skuGooglePlay": "foodhunt_pickone_halloween_1",
+      "skuIOS": "foodhunt_pickone_halloween_1",
+      "defaultPrice": "$2.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2514.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 1000,
+          "unit": "coin",
+          "description": "Coin: 1.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Add Slot: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Cherry Pick: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 11,
+          "name": "CardPack",
+          "rawValue": 1,
+          "unit": "mã loại pack",
+          "description": "Basic card pack (mã 1)",
+          "note": "Value chọn loại: 1 Basic / 2 Rare / 3 Epic / 4 Special; không lấy value làm số gói."
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "PickOneHalloween2",
+      "key": 32,
+      "catalogName": "PickOneHalloween2",
+      "skuGooglePlay": "foodhunt_pickone_halloween_2",
+      "skuIOS": "foodhunt_pickone_halloween_2",
+      "defaultPrice": "$4.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2515.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Add Slot: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Cherry Pick: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Gun Blaster: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 11,
+          "name": "CardPack",
+          "rawValue": 2,
+          "unit": "mã loại pack",
+          "description": "Rare card pack (mã 2)",
+          "note": "Value chọn loại: 1 Basic / 2 Rare / 3 Epic / 4 Special; không lấy value làm số gói."
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "PickOneHalloween3",
+      "key": 33,
+      "catalogName": "PickOneHalloween3",
+      "skuGooglePlay": "foodhunt_pickone_halloween_3",
+      "skuIOS": "foodhunt_pickone_halloween_3",
+      "defaultPrice": "$7.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2516.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 3000,
+          "unit": "coin",
+          "description": "Coin: 3.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 12,
+          "unit": "phút",
+          "description": "X2 Speed: 12 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Cherry Pick: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "Gun Blaster: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 1,
+          "unit": "cái",
+          "description": "UFO: 1 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 11,
+          "name": "CardPack",
+          "rawValue": 3,
+          "unit": "mã loại pack",
+          "description": "Epic card pack (mã 3)",
+          "note": "Value chọn loại: 1 Basic / 2 Rare / 3 Epic / 4 Special; không lấy value làm số gói."
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 0,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "SpeedUpPack1",
+      "key": 34,
+      "catalogName": "SpeedUp1",
+      "skuGooglePlay": "foodhunt.vgf.speed_up_1",
+      "skuIOS": "foodhunt.vgf.speed_up_1",
+      "defaultPrice": "$7.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2504.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 12,
+          "name": "Unlimited Speed Up",
+          "rawValue": 7,
+          "unit": "ngày",
+          "description": "Unlimited Speed Up: 7 ngày",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 80,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": 1,
+        "startTime": "2026-11-18T00:00:00.0000000",
+        "endTime": "2026-11-30T00:00:00.0000000"
+      }
+    },
+    {
+      "configName": "SpeedUpPack2",
+      "key": 35,
+      "catalogName": "SpeedUp2",
+      "skuGooglePlay": "foodhunt.vgf.speed_up_2",
+      "skuIOS": "foodhunt.vgf.speed_up_2",
+      "defaultPrice": "$19.99",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2505.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 12,
+          "name": "Unlimited Speed Up",
+          "rawValue": 30,
+          "unit": "ngày",
+          "description": "Unlimited Speed Up: 30 ngày",
+          "note": ""
+        },
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Add Slot: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Cherry Pick: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "UFO: 2 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 2,
+          "unit": "cái",
+          "description": "Gun Blaster: 2 cái",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 80,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": null,
+        "offerShowDuration": null,
+        "versionPack": 1,
+        "startTime": "2026-11-18T00:00:00.0000000",
+        "endTime": "2026-11-30T00:00:00.0000000"
+      }
+    },
+    {
+      "configName": "ThanksGiving1Pack",
+      "key": 36,
+      "catalogName": "ThanksGiving1",
+      "skuGooglePlay": "foodhunt.vgf.thanks_giving_day_1",
+      "skuIOS": "foodhunt.vgf.thanks_giving_day_1",
+      "defaultPrice": "9.99$",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2507.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 13,
+          "name": "Avatar",
+          "rawValue": 25,
+          "unit": "ID",
+          "description": "Avatar ID 25",
+          "note": ""
+        },
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 1440,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 1.440 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 60,
+          "unit": "phút",
+          "description": "X2 Speed: 60 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 25,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "ThanksGiving2Pack",
+      "key": 37,
+      "catalogName": "ThanksGiving2",
+      "skuGooglePlay": "foodhunt.vgf.thanks_giving_day_2",
+      "skuIOS": "foodhunt.vgf.thanks_giving_day_2",
+      "defaultPrice": "14.99$",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2508.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "UFO: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 14,
+          "name": "Avatar Frame",
+          "rawValue": 10,
+          "unit": "ID",
+          "description": "Avatar Frame ID 10",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "Add Slot: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "Cherry Pick: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "Gun Blaster: 5 cái",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 25,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    },
+    {
+      "configName": "ThanksGivingAllPack",
+      "key": 38,
+      "catalogName": "ThanksGivingAll",
+      "skuGooglePlay": "foodhunt.vgf.thanks_giving_day_3",
+      "skuIOS": "foodhunt.vgf.thanks_giving_day_3",
+      "defaultPrice": "19.99$",
+      "storePriceVerified": false,
+      "source": "Evidence/Assets/resources.assets_2509.json",
+      "catalogSource": "Evidence/Assets/resources.assets_2534.json",
+      "rewards": [
+        {
+          "rewardKey": 7,
+          "name": "UFO",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "UFO: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 14,
+          "name": "Avatar Frame",
+          "rawValue": 10,
+          "unit": "ID",
+          "description": "Avatar Frame ID 10",
+          "note": ""
+        },
+        {
+          "rewardKey": 5,
+          "name": "Add Slot",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "Add Slot: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 6,
+          "name": "Cherry Pick",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "Cherry Pick: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 9,
+          "name": "Gun Blaster",
+          "rawValue": 5,
+          "unit": "cái",
+          "description": "Gun Blaster: 5 cái",
+          "note": ""
+        },
+        {
+          "rewardKey": 2,
+          "name": "Coin",
+          "rawValue": 2000,
+          "unit": "coin",
+          "description": "Coin: 2.000 coin",
+          "note": ""
+        },
+        {
+          "rewardKey": 13,
+          "name": "Avatar",
+          "rawValue": 25,
+          "unit": "ID",
+          "description": "Avatar ID 25",
+          "note": ""
+        },
+        {
+          "rewardKey": 4,
+          "name": "Mạng vô hạn",
+          "rawValue": 1440,
+          "unit": "phút",
+          "description": "Mạng vô hạn: 1.440 phút",
+          "note": ""
+        },
+        {
+          "rewardKey": 10,
+          "name": "X2 Speed",
+          "rawValue": 60,
+          "unit": "phút",
+          "description": "X2 Speed: 60 phút",
+          "note": ""
+        }
+      ],
+      "cardPack": null,
+      "conditions": {
+        "levelShow": 25,
+        "justBuyOneTime": false,
+        "permanentShow": 0,
+        "timeMode": 0,
+        "offerShowDuration": 0,
+        "versionPack": null,
+        "startTime": null,
+        "endTime": null
+      }
+    }
+  ],
+  "catalogWithoutRewardJSON": [
+    {
+      "key": 10,
+      "catalogName": "NoAdsPackFake",
+      "skuGooglePlay": "noads_pack_fake",
+      "defaultPrice": "$22",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    },
+    {
+      "key": 11,
+      "catalogName": "StarterPackFake",
+      "skuGooglePlay": "starter_pack_fake",
+      "defaultPrice": "$9.4",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    },
+    {
+      "key": 13,
+      "catalogName": "MiniBundleFake",
+      "skuGooglePlay": "mini_offer_fake",
+      "defaultPrice": "$18",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    },
+    {
+      "key": 15,
+      "catalogName": "ValueBundleFake",
+      "skuGooglePlay": "value_offer_fake",
+      "defaultPrice": "$45",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    },
+    {
+      "key": 17,
+      "catalogName": "MegaBundleFake",
+      "skuGooglePlay": "mega_offer_fake",
+      "defaultPrice": "$127",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    },
+    {
+      "key": 28,
+      "catalogName": "SpecialFrameAvatar",
+      "skuGooglePlay": "foodhunt_reward_frame_avatar",
+      "defaultPrice": "$0.99",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    },
+    {
+      "key": 29,
+      "catalogName": "SpecialAvatar",
+      "skuGooglePlay": "foodhunt_reward_avatar",
+      "defaultPrice": "$0.99",
+      "status": "Có catalog; chưa có pack reward JSON tương ứng. Không suy reward từ tên/SKU."
+    }
+  ],
+  "unitEvidence": [
+    "Evidence/Native/01f3b06c_WorkSpace_LifeManager__AddUnlimitedLife_1e3b06c.c",
+    "Evidence/Native/01f3a48c_WorkSpace_PendingIAPHandler__GetIapReward_1e3a48c.c",
+    "Evidence/Native/01f21d00_WorkSpace_AllResources__AddUnlimitedSpeedUp_1e21d00.c",
+    "Evidence/Native/01f2edc8_WorkSpace_RewardPopup__InitRewardIAP_1e2edc8.c"
+  ]
+}

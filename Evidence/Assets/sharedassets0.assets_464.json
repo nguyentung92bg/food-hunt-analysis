@@ -1,0 +1,336 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 47412412416
+  },
+  "m_Name": "LocalNotificationData",
+  "notifications": [
+    {
+      "key": "new_player_4h",
+      "title": ":cake: Time for a Cozy Snack!",
+      "body": ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:",
+      "priority": 1,
+      "scheduleTimeHours": 4
+    },
+    {
+      "key": "new_player_24h",
+      "title": ":cake: Time for a Cozy Snack!",
+      "body": ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:",
+      "priority": 1,
+      "scheduleTimeHours": 24
+    },
+    {
+      "key": "new_player_48h",
+      "title": ":cake: Time for a Cozy Snack!",
+      "body": ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:",
+      "priority": 1,
+      "scheduleTimeHours": 48
+    },
+    {
+      "key": "food_rush_ready_to_join",
+      "title": ":hamburger: A New Food Rush Has Begun!",
+      "body": ":ant: Help your ants clear the board, finish levels, and scoop up fun rewards!",
+      "priority": 2,
+      "scheduleTimeHours": 1
+    },
+    {
+      "key": "food_rush_ending_soon",
+      "title": ":alarm_clock: Food Rush Ends Soon!",
+      "body": ":gift: There’s still time to tidy up the remaining treats and claim your prizes!",
+      "priority": 2,
+      "scheduleTimeHours": 1
+    },
+    {
+      "key": "food_pass_not_purchased",
+      "title": ":gift: Your New Food Pass is Here",
+      "body": ":ant: Treat your colony to a fresh set of fun rewards starting today!",
+      "priority": 2,
+      "scheduleTimeHours": 1
+    },
+    {
+      "key": "food_pass_ending_soon",
+      "title": ":alarm_clock: Food Pass is Ending Soon!",
+      "body": ":alarm_clock: Almost out of time! Pop back in to finish your pass and grab your goodies.",
+      "priority": 2,
+      "scheduleTimeHours": 1
+    },
+    {
+      "key": "day_2_lapse",
+      "title": ":ant: Ready for a Quick Break?",
+      "body": ":hamburger: Snacks are on the table! Your little helpers are ready whenever you are.",
+      "priority": 3,
+      "scheduleTimeHours": 48
+    },
+    {
+      "key": "day_3_lapse",
+      "title": ":ant: Snack Time in the Colony!",
+      "body": ":ant: \"Our busy little team needs something sweet to nibble on...\" — The Queen :crown:",
+      "priority": 3,
+      "scheduleTimeHours": 72
+    },
+    {
+      "key": "day_4_lapse",
+      "title": ":ant: Your Colony Misses You!",
+      "body": ":doughnut: The snack board is waiting! Come help your ants clear off the next picture.",
+      "priority": 3,
+      "scheduleTimeHours": 96
+    },
+    {
+      "key": "day_5_lapse",
+      "title": ":hamburger: A Delicious Feast Awaits!",
+      "body": ":ant: Your hard-working colony is eager for their next project. Take a moment to relax!",
+      "priority": 3,
+      "scheduleTimeHours": 120
+    },
+    {
+      "key": "day_6_lapse",
+      "title": ":cookie: Time to Unwind!",
+      "body": ":pizza: Plenty of tasty pixel art is waiting to be cleared. Jump in for a quick session!",
+      "priority": 3,
+      "scheduleTimeHours": 144
+    },
+    {
+      "key": "day_7_lapse",
+      "title": ":ant: A Whole Week of Treats Waiting!",
+      "body": ":alarm_clock: Your colony saved a spot for you. Come back and enjoy a satisfying puzzle break!",
+      "priority": 3,
+      "scheduleTimeHours": 168
+    },
+    {
+      "key": "day_9_lapse",
+      "title": ":cake: A Sweet Escape Awaits!",
+      "body": ":hamburger: Your ants are ready for a fresh challenge. Unwind with a quick snack session!",
+      "priority": 3,
+      "scheduleTimeHours": 216
+    },
+    {
+      "key": "day_12_lapse",
+      "title": ":crown: The Queen Requests Your Help!",
+      "body": ":ant: The treats are lined up and ready. All that’s missing is your touch!",
+      "priority": 3,
+      "scheduleTimeHours": 288
+    },
+    {
+      "key": "day_15_lapse",
+      "title": ":hamburger: Hungry for a Relaxing Break?",
+      "body": ":cookie: It’s been a while! Pop back in and watch your little colony clear away the snacks.",
+      "priority": 3,
+      "scheduleTimeHours": 360
+    },
+    {
+      "key": "day_18_lapse",
+      "title": ":ant: The Colony Saved a Spot for You!",
+      "body": ":pizza: Your busy ants haven’t forgotten you. Come enjoy a satisfying puzzle moment!",
+      "priority": 3,
+      "scheduleTimeHours": 432
+    },
+    {
+      "key": "day_21_lapse",
+      "title": ":cookie: Three Weeks Since Your Last Snack?",
+      "body": ":art: The pixel art treats are piling up! Come help your colony clear the board.",
+      "priority": 3,
+      "scheduleTimeHours": 504
+    },
+    {
+      "key": "day_24_lapse",
+      "title": ":cake: Look What’s Waiting for You!",
+      "body": ":eyes: Your ants found a delicious new picture. Come check out what they discovered!",
+      "priority": 3,
+      "scheduleTimeHours": 576
+    },
+    {
+      "key": "day_27_lapse",
+      "title": ":ant: Your Little Helpers Are Ready!",
+      "body": ":hamburger: Put your feet up and watch your industrious ants clear off a new treat.",
+      "priority": 3,
+      "scheduleTimeHours": 648
+    },
+    {
+      "key": "day_30_lapse",
+      "title": ":gift: We Saved Some Gifts for You!",
+      "body": ":tada: It’s been a month! Pop back in to see what treats and rewards are waiting.",
+      "priority": 3,
+      "scheduleTimeHours": 720
+    },
+    {
+      "key": "day_36_lapse",
+      "title": ":hamburger: These Treats Won’t Eat Themselves!",
+      "body": ":ant: Your colony is warmed up and ready to go. Drop in for a satisfying session!",
+      "priority": 3,
+      "scheduleTimeHours": 864
+    },
+    {
+      "key": "day_42_lapse",
+      "title": ":ant: Your Colony Remembered You!",
+      "body": ":crown: The Queen and her workers are waiting. Come back for a quick, cozy break!",
+      "priority": 3,
+      "scheduleTimeHours": 1008
+    },
+    {
+      "key": "day_48_lapse",
+      "title": ":cookie: Something Sweet is Waiting!",
+      "body": ":cake: Gather your little helpers and jump back in—there’s so much colorful art to clear!",
+      "priority": 3,
+      "scheduleTimeHours": 1152
+    },
+    {
+      "key": "day_54_lapse",
+      "title": ":crown: Your Colony is Looking for You!",
+      "body": ":ant: The ants are ready for their next project. Take a break and join the fun!",
+      "priority": 3,
+      "scheduleTimeHours": 1296
+    },
+    {
+      "key": "day_60_lapse",
+      "title": ":cake: Two Months of Tasty Fun Saved Up!",
+      "body": ":hamburger: Your little colony has plenty to do. Come see what’s cookin' in the game!",
+      "priority": 3,
+      "scheduleTimeHours": 1440
+    },
+    {
+      "key": "day_66_lapse",
+      "title": ":ant: Ready to Direct the Colony?",
+      "body": ":zap: Your hardworking team is ready to nibble away at some fresh pixel art!",
+      "priority": 3,
+      "scheduleTimeHours": 1584
+    },
+    {
+      "key": "day_72_lapse",
+      "title": ":hamburger: A Fresh Board Awaits!",
+      "body": ":pizza: Plenty of levels to clear and art to uncover. Your ants are ready when you are!",
+      "priority": 3,
+      "scheduleTimeHours": 1728
+    },
+    {
+      "key": "day_78_lapse",
+      "title": ":cookie: The Ants are Still Saving Your Place!",
+      "body": ":ant: They're keeping the treats fresh for you. Drop in for a quick, satisfying puzzle!",
+      "priority": 3,
+      "scheduleTimeHours": 1872
+    },
+    {
+      "key": "day_84_lapse",
+      "title": ":ant: The Colony is Calling!",
+      "body": ":mega: It’s been a while since your last break. Come back and enjoy some relaxed fun!",
+      "priority": 3,
+      "scheduleTimeHours": 2016
+    },
+    {
+      "key": "day_90_lapse",
+      "title": ":gift: Look What Your Ants Found!",
+      "body": ":sparkles: Three months away! We’ve held onto plenty of goodies and fresh art for you.",
+      "priority": 3,
+      "scheduleTimeHours": 2160
+    },
+    {
+      "key": "day_96_lapse",
+      "title": ":hamburger: Ready for Another Cozy Session?",
+      "body": ":ant: Your ants are always up for a snack. Jump back in whenever you need to unwind!",
+      "priority": 3,
+      "scheduleTimeHours": 2304
+    },
+    {
+      "key": "day_102_lapse",
+      "title": ":ant: Your Colony Misses Their Caretaker!",
+      "body": ":crown: The workers are lined up and ready. Step back in for a nice, relaxing break!",
+      "priority": 3,
+      "scheduleTimeHours": 2448
+    },
+    {
+      "key": "day_108_lapse",
+      "title": ":cookie: A Satisfying Comeback Awaits!",
+      "body": ":cake: Rediscover the relaxing joy of watching your ants clear off colorful treats!",
+      "priority": 3,
+      "scheduleTimeHours": 2592
+    },
+    {
+      "key": "day_114_lapse",
+      "title": ":crown: Ready to Take a Break?",
+      "body": ":ant: Your little helpers would love to see you. Drop in and help them clear the next picture!",
+      "priority": 3,
+      "scheduleTimeHours": 2736
+    },
+    {
+      "key": "day_120_lapse",
+      "title": ":cake: Your Ants Saved You a Bite!",
+      "body": ":cookie: There’s still a huge spread of treats waiting. Step back in and get them nibbling!",
+      "priority": 3,
+      "scheduleTimeHours": 2880
+    },
+    {
+      "key": "day_126_lapse",
+      "title": ":ant: The Board isn't Cleared Yet!",
+      "body": ":zap: Your colony is waiting for their next treat. Pop in and relax with a level or two!",
+      "priority": 3,
+      "scheduleTimeHours": 3024
+    },
+    {
+      "key": "day_132_lapse",
+      "title": ":hamburger: Snack Team on Standby!",
+      "body": ":ant: The pixel feast can start whenever you’re ready. Come direct your busy workers!",
+      "priority": 3,
+      "scheduleTimeHours": 3168
+    },
+    {
+      "key": "day_138_lapse",
+      "title": ":cookie: We Found Something Delicious!",
+      "body": ":eyes: Your ants need your guidance to clear this picture. Come check out the new art!",
+      "priority": 3,
+      "scheduleTimeHours": 3312
+    },
+    {
+      "key": "day_144_lapse",
+      "title": ":ant: Your Colony Misses You!",
+      "body": ":red_heart: It’s been far too quiet without you. Return and set your busy ants back to work!",
+      "priority": 3,
+      "scheduleTimeHours": 3456
+    },
+    {
+      "key": "day_150_lapse",
+      "title": ":gift: A Sweet Surprise is Waiting!",
+      "body": ":sparkles: Drop back into the game and see how much your hard-working colony has saved for you!",
+      "priority": 3,
+      "scheduleTimeHours": 3600
+    },
+    {
+      "key": "day_156_lapse",
+      "title": ":cake: The Snack Party is Still On!",
+      "body": ":hamburger: Your ants are ready for another cozy project. Come by whenever you need a quick break!",
+      "priority": 3,
+      "scheduleTimeHours": 3744
+    },
+    {
+      "key": "day_162_lapse",
+      "title": ":crown: Your Spot in the Colony Awaits!",
+      "body": ":ant: The Queen and her workers are ready. Come help them tidy up the feast!",
+      "priority": 3,
+      "scheduleTimeHours": 3888
+    },
+    {
+      "key": "day_168_lapse",
+      "title": ":ant: Remember Your Little Helpers?",
+      "body": ":red_heart: They certainly remember you! Come back for a quick, satisfying puzzle session.",
+      "priority": 3,
+      "scheduleTimeHours": 4032
+    },
+    {
+      "key": "day_174_lapse",
+      "title": ":hamburger: Always Room for One More Snack!",
+      "body": ":cake: Kick back, relax, and rediscover the simple joy of clearing pixel art!",
+      "priority": 3,
+      "scheduleTimeHours": 4176
+    },
+    {
+      "key": "day_180_lapse",
+      "title": ":tada: It’s Been a While!",
+      "body": ":crown: Six months later, your little colony is still waiting. Come see what’s new!",
+      "priority": 3,
+      "scheduleTimeHours": 4320
+    }
+  ]
+}

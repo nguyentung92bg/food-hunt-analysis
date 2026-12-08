@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 30098325504
+  },
+  "m_Name": "UfoBooster",
+  "boosterType": 3,
+  "boosterName": "UFO",
+  "boostValue": 0.0,
+  "levelUnlock": 17,
+  "unlockDescription": "Pick a color to clear all matching pixels",
+  "price": 1900,
+  "buyAmount": 3,
+  "boosterIcon": {
+    "m_FileID": 5,
+    "m_PathID": 254
+  },
+  "buyDescription": "Get 3 more UFO booster <br>and continue",
+  "anchorMin": {
+    "x": 0.5,
+    "y": 1.0
+  },
+  "anchorMax": {
+    "x": 0.5,
+    "y": 1.0
+  },
+  "usePosition": {
+    "x": 0.0,
+    "y": -225.0
+  },
+  "useDescription": "Pick a color to clear all matching pixels"
+}

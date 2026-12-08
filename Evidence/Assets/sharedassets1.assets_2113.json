@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 4898947072
+  },
+  "m_Name": "CardCollectionTutorial",
+  "id": "CardCollectionLiveOps",
+  "backgroundOpacity": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.9803921580314636
+  },
+  "focusSize": {
+    "x": 300.0,
+    "y": 300.0
+  },
+  "focusOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "focusShape": {
+    "m_FileID": 4,
+    "m_PathID": 2301
+  },
+  "handAnim": 2,
+  "handOffset": {
+    "x": -250.0,
+    "y": 0.0
+  },
+  "handScale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  }
+}

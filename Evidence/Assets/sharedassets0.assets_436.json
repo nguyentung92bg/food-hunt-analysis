@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 55884906496
+  },
+  "m_Name": "SGABExperimentDefaultConfig",
+  "values": [
+    {
+      "key": "level.local.folder",
+      "valueType": 3,
+      "boolValue": 0,
+      "intValue": 0,
+      "floatValue": 0.0,
+      "stringValue": ""
+    },
+    {
+      "key": "level.remote.experiment_levels",
+      "valueType": 3,
+      "boolValue": 0,
+      "intValue": 0,
+      "floatValue": 0.0,
+      "stringValue": ""
+    },
+    {
+      "key": "level.remote.url",
+      "valueType": 3,
+      "boolValue": 0,
+      "intValue": 0,
+      "floatValue": 0.0,
+      "stringValue": "LevelExperiment/EarlyLevels/7"
+    }
+  ]
+}

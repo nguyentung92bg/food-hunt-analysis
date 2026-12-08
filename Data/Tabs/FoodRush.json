@@ -1,0 +1,268 @@
+{
+  "tab": "FoodRush",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/level1_12045.json",
+    "Evidence/Assets/level2_4943.json",
+    "Evidence/Assets/sharedassets0.assets_464.json"
+  ],
+  "tables": [
+    {
+      "title": "FoodRushData mặc định — level1",
+      "columns": [
+        "Field",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "currentState",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/currentState",
+          "raw": 0
+        },
+        {
+          "values": [
+            "readyJoinTime",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/readyJoinTime",
+          "raw": 0
+        },
+        {
+          "values": [
+            "failedTime",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/failedTime",
+          "raw": 0
+        },
+        {
+          "values": [
+            "hasLevelPassed",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/hasLevelPassed",
+          "raw": 0
+        },
+        {
+          "values": [
+            "hasLevelFailed",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/hasLevelFailed",
+          "raw": 0
+        },
+        {
+          "values": [
+            "currentLevelPassed",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/currentLevelPassed",
+          "raw": 0
+        },
+        {
+          "values": [
+            "playerGraphicDatas",
+            []
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/playerGraphicDatas",
+          "raw": []
+        },
+        {
+          "values": [
+            "remainingPlayerGraphicQtys",
+            []
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/remainingPlayerGraphicQtys",
+          "raw": []
+        },
+        {
+          "values": [
+            "remainingRateTable",
+            {
+              "remainingPlayers": []
+            }
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/remainingRateTable",
+          "raw": {
+            "remainingPlayers": []
+          }
+        },
+        {
+          "values": [
+            "remindShowJoinTime",
+            0
+          ],
+          "source": "Evidence/Assets/level1_12045.json",
+          "jsonPath": "/foodRushData/remindShowJoinTime",
+          "raw": 0
+        }
+      ],
+      "note": "Đây là serialized default của scene/prefab (inHome=1), không phải save người chơi. Timer/reward tính từ native không được giả làm JSON runtime."
+    },
+    {
+      "title": "FoodRushData mặc định — level2",
+      "columns": [
+        "Field",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "currentState",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/currentState",
+          "raw": 0
+        },
+        {
+          "values": [
+            "readyJoinTime",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/readyJoinTime",
+          "raw": 0
+        },
+        {
+          "values": [
+            "failedTime",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/failedTime",
+          "raw": 0
+        },
+        {
+          "values": [
+            "hasLevelPassed",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/hasLevelPassed",
+          "raw": 0
+        },
+        {
+          "values": [
+            "hasLevelFailed",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/hasLevelFailed",
+          "raw": 0
+        },
+        {
+          "values": [
+            "currentLevelPassed",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/currentLevelPassed",
+          "raw": 0
+        },
+        {
+          "values": [
+            "playerGraphicDatas",
+            []
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/playerGraphicDatas",
+          "raw": []
+        },
+        {
+          "values": [
+            "remainingPlayerGraphicQtys",
+            []
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/remainingPlayerGraphicQtys",
+          "raw": []
+        },
+        {
+          "values": [
+            "remainingRateTable",
+            {
+              "remainingPlayers": []
+            }
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/remainingRateTable",
+          "raw": {
+            "remainingPlayers": []
+          }
+        },
+        {
+          "values": [
+            "remindShowJoinTime",
+            0
+          ],
+          "source": "Evidence/Assets/level2_4943.json",
+          "jsonPath": "/foodRushData/remindShowJoinTime",
+          "raw": 0
+        }
+      ],
+      "note": "Đây là serialized default của scene/prefab (inHome=0), không phải save người chơi. Timer/reward tính từ native không được giả làm JSON runtime."
+    },
+    {
+      "title": "Notification config",
+      "columns": [
+        "Key",
+        "Priority",
+        "scheduleTimeHours",
+        "Title",
+        "Body"
+      ],
+      "rows": [
+        {
+          "values": [
+            "food_rush_ready_to_join",
+            2,
+            1,
+            ":hamburger: A New Food Rush Has Begun!",
+            ":ant: Help your ants clear the board, finish levels, and scoop up fun rewards!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/3",
+          "raw": {
+            "key": "food_rush_ready_to_join",
+            "title": ":hamburger: A New Food Rush Has Begun!",
+            "body": ":ant: Help your ants clear the board, finish levels, and scoop up fun rewards!",
+            "priority": 2,
+            "scheduleTimeHours": 1
+          }
+        },
+        {
+          "values": [
+            "food_rush_ending_soon",
+            2,
+            1,
+            ":alarm_clock: Food Rush Ends Soon!",
+            ":gift: There’s still time to tidy up the remaining treats and claim your prizes!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/4",
+          "raw": {
+            "key": "food_rush_ending_soon",
+            "title": ":alarm_clock: Food Rush Ends Soon!",
+            "body": ":gift: There’s still time to tidy up the remaining treats and claim your prizes!",
+            "priority": 2,
+            "scheduleTimeHours": 1
+          }
+        }
+      ],
+      "note": "scheduleTimeHours là trường cấu hình notification; không dùng nó làm duration event, thời điểm đã gửi, hoặc bằng chứng push đã được lên lịch."
+    }
+  ]
+}

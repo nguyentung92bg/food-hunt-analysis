@@ -1,0 +1,39 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 2533359616
+  },
+  "m_Name": "SGGameplayTutorialStartUpAsset",
+  "executionMode": 0,
+  "tutorials": [
+    {
+      "m_FileID": 4,
+      "m_PathID": 2474
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 2477
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 2465
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 2468
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 2471
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 2483
+    }
+  ]
+}

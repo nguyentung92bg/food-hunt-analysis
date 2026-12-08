@@ -1,0 +1,107 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 47647293440
+  },
+  "m_Name": "RemoteConfigSettingsData",
+  "useRemoteConfig": 1,
+  "configDatas": [
+    {
+      "key": "interstitialTimer",
+      "value": "120"
+    },
+    {
+      "key": "durationFirstInter",
+      "value": "120"
+    },
+    {
+      "key": "levelShowInter",
+      "value": "20"
+    },
+    {
+      "key": "levelForceBackHome",
+      "value": "25"
+    },
+    {
+      "key": "ShowAdsRvRevive",
+      "value": "0"
+    },
+    {
+      "key": "timeRecovery",
+      "value": "20"
+    },
+    {
+      "key": "showAdsWhenFail",
+      "value": "0"
+    },
+    {
+      "key": "levelChangeList",
+      "value": ""
+    },
+    {
+      "key": "stableVersion",
+      "value": ""
+    },
+    {
+      "key": "startLoopLevel",
+      "value": "10"
+    },
+    {
+      "key": "stepLoopLevel",
+      "value": "30"
+    },
+    {
+      "key": "speedFreeAdsCount",
+      "value": "2"
+    },
+    {
+      "key": "checkCloudSaveOpenGame",
+      "value": "true"
+    },
+    {
+      "key": "enableSaveAchievementStats",
+      "value": "false"
+    },
+    {
+      "key": "abExperimentJson",
+      "value": ""
+    },
+    {
+      "key": "EnableSurvey",
+      "value": "false"
+    },
+    {
+      "key": "IAP_D28_Camp",
+      "value": "FoodHunt_GP_IAPD28_28062026,FoodHunt_iOS_IAPROASD28_23062026,FoodHunt_Unity_IOS_IAPD28"
+    },
+    {
+      "key": "None_Payer_User",
+      "value": "true"
+    },
+    {
+      "key": "Ads_Country",
+      "value": "IN,IND,RU,RUS,VN"
+    },
+    {
+      "key": "monthlyLeaderboardEnabled",
+      "value": "true"
+    },
+    {
+      "key": "monthlyLeaderboardCurrentUrl",
+      "value": "https://foodhunt.b-cdn.net/leaderboard/{platform}/monthly/current/global.json"
+    },
+    {
+      "key": "speedUpPack",
+      "value": "{\"versionPack\":1,\"levelShow\":80,\"startTime\":\"2026-11-18T00:00:00Z\",\"endTime\":\"2026-11-30T00:00:00Z\"}"
+    },
+    {
+      "key": "cardCollectionLiveOps",
+      "value": "{\"season\":0,\"levelShow\":41,\"startTime\":\"2026-11-20T00:00:00Z\",\"endTime\":\"2026-12-30T00:00:00Z\",\"useDeepLink\": false, \"deepLinkURL\": \"foodhunt://event/christmas\"}"
+    }
+  ]
+}

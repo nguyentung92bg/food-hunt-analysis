@@ -1,0 +1,129 @@
+{
+  "types": {
+    "PlayerSettings": 1,
+    "InputManager": 1,
+    "TagManager": 1,
+    "AudioManager": 1,
+    "ScriptMapper": 1,
+    "MonoManager": 1,
+    "GraphicsSettings": 1,
+    "TimeManager": 1,
+    "DelayedCallManager": 1,
+    "PhysicsManager": 1,
+    "BuildSettings": 1,
+    "QualitySettings": 1,
+    "ResourceManager": 1,
+    "NavMeshProjectSettings": 1,
+    "Physics2DSettings": 1,
+    "RuntimeInitializeOnLoadManager": 1,
+    "StreamingManager": 1,
+    "VFXManager": 1,
+    "Shader": 98,
+    "PreloadData": 4,
+    "Material": 366,
+    "Texture2D": 1173,
+    "MonoScript": 3341,
+    "ShaderVariantCollection": 2,
+    "Sprite": 1063,
+    "MonoBehaviour": 7733,
+    "TextAsset": 2321,
+    "AudioClip": 62,
+    "Font": 4,
+    "AudioMixerController": 1,
+    "AudioMixerGroupController": 4,
+    "AudioMixerSnapshotController": 1,
+    "GameObject": 6730,
+    "CanvasRenderer": 4335,
+    "RectTransform": 6284,
+    "CanvasGroup": 404,
+    "SpriteAtlas": 2,
+    "Cubemap": 3,
+    "Transform": 446,
+    "Camera": 3,
+    "AudioListener": 3,
+    "Animator": 87,
+    "RenderSettings": 3,
+    "Light": 3,
+    "LightmapSettings": 3,
+    "NavMeshSettings": 3,
+    "Canvas": 44,
+    "Mesh": 96,
+    "AnimationClip": 53,
+    "AnimatorController": 20,
+    "MeshRenderer": 41,
+    "MeshFilter": 41,
+    "ParticleSystem": 68,
+    "ParticleSystemRenderer": 68,
+    "SpriteRenderer": 26,
+    "RenderTexture": 1,
+    "VideoClip": 2,
+    "BoxCollider": 2,
+    "TrailRenderer": 2,
+    "LineRenderer": 2,
+    "SphereCollider": 1,
+    "SkinnedMeshRenderer": 14,
+    "VideoPlayer": 1,
+    "Grid": 1,
+    "TilemapRenderer": 1,
+    "Tilemap": 1
+  },
+  "errors": [
+    {
+      "type": "MonoBehaviour",
+      "asset": "level0",
+      "path_id": 1106,
+      "error": "Expected to read 216 bytes, but only read 92 bytes"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "level0",
+      "path_id": 1438,
+      "error": "read_str out of bounds"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "sharedassets1.assets",
+      "path_id": 2204,
+      "error": "read_str out of bounds"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "sharedassets1.assets",
+      "path_id": 2205,
+      "error": "read_str out of bounds"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "sharedassets1.assets",
+      "path_id": 2206,
+      "error": "Expected to read 912 bytes, but only read 192 bytes"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "sharedassets1.assets",
+      "path_id": 2207,
+      "error": "read_str out of bounds"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "resources.assets",
+      "path_id": 2519,
+      "error": "failed to dump nodes raw"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "resources.assets",
+      "path_id": 2521,
+      "error": "failed to dump nodes raw"
+    },
+    {
+      "type": "MonoBehaviour",
+      "asset": "resources.assets",
+      "path_id": 2522,
+      "error": "Expected to read 1564 bytes, but only read 208 bytes"
+    }
+  ],
+  "records": 7724,
+  "texts": 2321,
+  "images": 238
+}

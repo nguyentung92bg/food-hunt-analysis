@@ -1,0 +1,32 @@
+[
+  {
+    "name": "BattlePass static fields",
+    "ghidraVA": "0x00d4f740",
+    "elfVA": "0x00c4f740",
+    "values": [
+      10,
+      125,
+      5000,
+      35
+    ],
+    "fields": [
+      "KeyRequireUnlockBonusBank",
+      "BonusBankCoinReward",
+      "TargetBonusBankCoin",
+      "LevelUnlockBattlePass"
+    ]
+  },
+  {
+    "name": "BattlePass duration seconds",
+    "ghidraVA": "0x00d09458",
+    "elfVA": "0x00c09458",
+    "value": 2592000
+  },
+  {
+    "name": "FoodRush prize pool",
+    "ghidraVA": "0x00d4f568",
+    "elfVA": "0x00c4f568",
+    "float32Value": 10000,
+    "formula": "round(10000 / CurrentPlayerRemaining); native adds this amount to Coin and CoinDisplay"
+  }
+]

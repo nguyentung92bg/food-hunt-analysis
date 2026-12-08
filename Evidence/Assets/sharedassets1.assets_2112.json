@@ -1,0 +1,30 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 29930553344
+  },
+  "m_Name": "CageConfig",
+  "baseSize": 0.5,
+  "containedBoxScale": 0.8199999928474426,
+  "hpOffset": {
+    "x": 0.0,
+    "y": 0.019999999552965164,
+    "z": 0.0
+  },
+  "hitDuration": 0.11999999731779099,
+  "hitDirection": {
+    "x": 0.0,
+    "y": 1.0,
+    "z": 0.0
+  },
+  "hitStrength": 0.07999999821186066,
+  "hitVibrato": 2,
+  "hitElasticity": 0.5,
+  "releaseDuration": 0.20000000298023224,
+  "releaseEase": 9
+}

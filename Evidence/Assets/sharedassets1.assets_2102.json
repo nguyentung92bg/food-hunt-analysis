@@ -1,0 +1,92 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 16223567872
+  },
+  "m_Name": "WorkerAntMoveAnim",
+  "materials": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 84
+    }
+  ],
+  "clips": [
+    {
+      "clipName": "Walk",
+      "frameRate": 9.0,
+      "playbackSpeed": 6.0,
+      "loop": 1,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 733
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 724
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 728
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 731
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 739
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 734
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 726
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 738
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 727
+        }
+      ]
+    },
+    {
+      "clipName": "Stand",
+      "frameRate": 7.0,
+      "playbackSpeed": 5.0,
+      "loop": 1,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 725
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 729
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 732
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 740
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 735
+        }
+      ]
+    }
+  ]
+}

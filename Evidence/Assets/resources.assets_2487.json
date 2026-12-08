@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 36876320768
+  },
+  "m_Name": "LeaderboardTutorialStep",
+  "id": "LeaderboardTutorial",
+  "backgroundOpacity": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.9800000190734863
+  },
+  "focusSize": {
+    "x": 140.0,
+    "y": 140.0
+  },
+  "focusOffset": {
+    "x": 0.0,
+    "y": 5.0
+  },
+  "focusShape": {
+    "m_FileID": 0,
+    "m_PathID": 2301
+  },
+  "handAnim": 0,
+  "handOffset": {
+    "x": 20.0,
+    "y": -35.0
+  },
+  "handScale": {
+    "x": 0.5,
+    "y": 0.5,
+    "z": 0.5
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 35685138432
+  },
+  "m_Name": "PlayGamesSettings",
+  "mAppId": "[CONFIGURED-REDACTED]",
+  "mWebClientId": "[CONFIGURED-REDACTED]-e8idvrvn6lq74akevuubjd3qqqm292dn.apps.googleusercontent.com",
+  "mNearbyServiceId": ""
+}

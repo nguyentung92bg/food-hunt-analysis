@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 42295361536
+  },
+  "m_Name": "KitPackHalloween",
+  "key": 30,
+  "keyFake": 0,
+  "justBuyOneTime": 0,
+  "rewards": {
+    "keys": [
+      10,
+      2
+    ],
+    "values": [
+      8,
+      2000
+    ]
+  },
+  "levelShow": 0,
+  "permanentShow": 0,
+  "timeMode": 0,
+  "offerShowDuration": 0.0
+}

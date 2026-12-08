@@ -1,0 +1,81 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 18522046464
+  },
+  "m_Name": "WorkerAntConfig",
+  "moveSpeedInBoard": 5.081999778747559,
+  "moveSpeedBackBoard": 5.808000087738037,
+  "simplifyPathCornerSizeLimit": 5,
+  "useMoveToNestStartFacingTurn": 1,
+  "moveToNestAccelerationDistance": 0.5,
+  "moveToNestStartSpeedMultiplier": 0.6000000238418579,
+  "moveToNestAccelerationCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.4599056541919708,
+        "outSlope": 0.4599056541919708,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.13333334028720856
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "antNestRotation": {
+    "x": 40.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "antNestScale": {
+    "x": 0.800000011920929,
+    "y": 0.800000011920929,
+    "z": 0.800000011920929
+  },
+  "antNestMouthDistance": 1.25,
+  "antNestCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "delayBiteTarget": 0.15000000596046448,
+  "delayMoveToNest": 0.0
+}

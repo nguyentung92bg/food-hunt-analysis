@@ -1,0 +1,15 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 11223957504
+  },
+  "m_Name": "LifeConfig",
+  "maxLife": 5,
+  "maxLifeBattlePass": 8,
+  "priceRefillLife": 900
+}

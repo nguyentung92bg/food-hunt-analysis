@@ -1,0 +1,97 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 42530242560
+  },
+  "m_Name": "CardTokenConfig",
+  "scaleDuration": 0.30000001192092896,
+  "scaleEase": {
+    "m_Curve": [
+      {
+        "time": 0.11792546510696411,
+        "value": 0.24652099609375,
+        "inSlope": -1.1805177927017212,
+        "outSlope": -2.1234216690063477,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.09433230012655258
+      },
+      {
+        "time": 1.002166748046875,
+        "value": 1.0,
+        "inSlope": -1.9145299196243286,
+        "outSlope": -1.9145299196243286,
+        "weightedMode": 0,
+        "inWeight": 0.06427503377199173,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "delayMove": 0.5,
+  "moveDuration": 0.5,
+  "moveSpeed": 3800.0,
+  "curveOffset": {
+    "x": 0.0,
+    "y": -180.0
+  },
+  "moveEase": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 2.8294618129730225,
+        "outSlope": 2.8294618129730225,
+        "weightedMode": 0,
+        "inWeight": 0.041438519954681396,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "storagePower": 0.25,
+  "storagePunchDuration": 0.25,
+  "storagePunchEase": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

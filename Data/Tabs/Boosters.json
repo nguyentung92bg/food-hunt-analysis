@@ -1,0 +1,637 @@
+{
+  "tab": "Boosters",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/sharedassets2.assets_1984.json",
+    "Evidence/Assets/sharedassets2.assets_1985.json",
+    "Evidence/Assets/sharedassets2.assets_1986.json",
+    "Evidence/Assets/sharedassets2.assets_1988.json",
+    "Evidence/Assets/level2_6134.json",
+    "Evidence/Assets/sharedassets2.assets_1994.json",
+    "Evidence/Assets/sharedassets2.assets_1989.json"
+  ],
+  "tables": [
+    {
+      "title": "CherryPickBooster — toàn bộ trường chức năng",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "boosterType",
+            2
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/boosterType",
+          "raw": 2
+        },
+        {
+          "values": [
+            "boosterName",
+            "Cherry Pick"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/boosterName",
+          "raw": "Cherry Pick"
+        },
+        {
+          "values": [
+            "boostValue",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/boostValue",
+          "raw": 0
+        },
+        {
+          "values": [
+            "Level mở khóa",
+            12
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/levelUnlock",
+          "raw": 12
+        },
+        {
+          "values": [
+            "unlockDescription",
+            "Pick any box, even before front row"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/unlockDescription",
+          "raw": "Pick any box, even before front row"
+        },
+        {
+          "values": [
+            "Giá coin",
+            1500
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/price",
+          "raw": 1500
+        },
+        {
+          "values": [
+            "Số booster / lần mua",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/buyAmount",
+          "raw": 3
+        },
+        {
+          "values": [
+            "boosterIcon",
+            {
+              "m_FileID": 0,
+              "m_PathID": 965
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/boosterIcon",
+          "raw": {
+            "m_FileID": 0,
+            "m_PathID": 965
+          }
+        },
+        {
+          "values": [
+            "buyDescription",
+            "Get 3 more Cherry pick <br>and continue"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/buyDescription",
+          "raw": "Get 3 more Cherry pick <br>and continue"
+        },
+        {
+          "values": [
+            "useDescription",
+            "Pick any box to free the ants"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1984.json",
+          "jsonPath": "/useDescription",
+          "raw": "Pick any box to free the ants"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "GunBooster — toàn bộ trường chức năng",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "boosterType",
+            4
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/boosterType",
+          "raw": 4
+        },
+        {
+          "values": [
+            "boosterName",
+            "Gun Blaster"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/boosterName",
+          "raw": "Gun Blaster"
+        },
+        {
+          "values": [
+            "boostValue",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/boostValue",
+          "raw": 0
+        },
+        {
+          "values": [
+            "Level mở khóa",
+            15
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/levelUnlock",
+          "raw": 15
+        },
+        {
+          "values": [
+            "unlockDescription",
+            "Blast a portion of the pixels"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/unlockDescription",
+          "raw": "Blast a portion of the pixels"
+        },
+        {
+          "values": [
+            "Giá coin",
+            1700
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/price",
+          "raw": 1700
+        },
+        {
+          "values": [
+            "Số booster / lần mua",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/buyAmount",
+          "raw": 3
+        },
+        {
+          "values": [
+            "boosterIcon",
+            {
+              "m_FileID": 0,
+              "m_PathID": 855
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/boosterIcon",
+          "raw": {
+            "m_FileID": 0,
+            "m_PathID": 855
+          }
+        },
+        {
+          "values": [
+            "buyDescription",
+            "Get 3 more Gun Blaster <br>and continue"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/buyDescription",
+          "raw": "Get 3 more Gun Blaster <br>and continue"
+        },
+        {
+          "values": [
+            "useDescription",
+            ""
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1985.json",
+          "jsonPath": "/useDescription",
+          "raw": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "SlotBooster — toàn bộ trường chức năng",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "boosterType",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/boosterType",
+          "raw": 1
+        },
+        {
+          "values": [
+            "boosterName",
+            "Add Slot"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/boosterName",
+          "raw": "Add Slot"
+        },
+        {
+          "values": [
+            "boostValue",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/boostValue",
+          "raw": 0
+        },
+        {
+          "values": [
+            "Level mở khóa",
+            6
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/levelUnlock",
+          "raw": 6
+        },
+        {
+          "values": [
+            "unlockDescription",
+            "Unlock 1 extra slot to gain more space"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/unlockDescription",
+          "raw": "Unlock 1 extra slot to gain more space"
+        },
+        {
+          "values": [
+            "Giá coin",
+            1500
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/price",
+          "raw": 1500
+        },
+        {
+          "values": [
+            "Số booster / lần mua",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/buyAmount",
+          "raw": 3
+        },
+        {
+          "values": [
+            "boosterIcon",
+            {
+              "m_FileID": 0,
+              "m_PathID": 860
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/boosterIcon",
+          "raw": {
+            "m_FileID": 0,
+            "m_PathID": 860
+          }
+        },
+        {
+          "values": [
+            "buyDescription",
+            "Get 3 more Add Slot <br>and continue"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/buyDescription",
+          "raw": "Get 3 more Add Slot <br>and continue"
+        },
+        {
+          "values": [
+            "useDescription",
+            ""
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1986.json",
+          "jsonPath": "/useDescription",
+          "raw": ""
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "UfoBooster — toàn bộ trường chức năng",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "boosterType",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/boosterType",
+          "raw": 3
+        },
+        {
+          "values": [
+            "boosterName",
+            "UFO"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/boosterName",
+          "raw": "UFO"
+        },
+        {
+          "values": [
+            "boostValue",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/boostValue",
+          "raw": 0
+        },
+        {
+          "values": [
+            "Level mở khóa",
+            17
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/levelUnlock",
+          "raw": 17
+        },
+        {
+          "values": [
+            "unlockDescription",
+            "Pick a color to clear all matching pixels"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/unlockDescription",
+          "raw": "Pick a color to clear all matching pixels"
+        },
+        {
+          "values": [
+            "Giá coin",
+            1900
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/price",
+          "raw": 1900
+        },
+        {
+          "values": [
+            "Số booster / lần mua",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/buyAmount",
+          "raw": 3
+        },
+        {
+          "values": [
+            "boosterIcon",
+            {
+              "m_FileID": 5,
+              "m_PathID": 254
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/boosterIcon",
+          "raw": {
+            "m_FileID": 5,
+            "m_PathID": 254
+          }
+        },
+        {
+          "values": [
+            "buyDescription",
+            "Get 3 more UFO booster <br>and continue"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/buyDescription",
+          "raw": "Get 3 more UFO booster <br>and continue"
+        },
+        {
+          "values": [
+            "useDescription",
+            "Pick a color to clear all matching pixels"
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1988.json",
+          "jsonPath": "/useDescription",
+          "raw": "Pick a color to clear all matching pixels"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": " — toàn bộ trường chức năng",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "boosterName",
+            {
+              "m_FileID": 0,
+              "m_PathID": 4700
+            }
+          ],
+          "source": "Evidence/Assets/level2_6134.json",
+          "jsonPath": "/boosterName",
+          "raw": {
+            "m_FileID": 0,
+            "m_PathID": 4700
+          }
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "SpeedBuffPriceConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "pack1Value",
+            12
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack1Value",
+          "raw": 12
+        },
+        {
+          "values": [
+            "pack1Price",
+            1000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack1Price",
+          "raw": 1000
+        },
+        {
+          "values": [
+            "pack2Value",
+            30
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack2Value",
+          "raw": 30
+        },
+        {
+          "values": [
+            "pack2Price",
+            2000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack2Price",
+          "raw": 2000
+        },
+        {
+          "values": [
+            "pack3Value",
+            80
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack3Value",
+          "raw": 80
+        },
+        {
+          "values": [
+            "pack3Price",
+            5000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack3Price",
+          "raw": 5000
+        },
+        {
+          "values": [
+            "pack4Value",
+            160
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack4Value",
+          "raw": 160
+        },
+        {
+          "values": [
+            "pack4Price",
+            10000
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/pack4Price",
+          "raw": 10000
+        },
+        {
+          "values": [
+            "freePackValue",
+            8
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1994.json",
+          "jsonPath": "/freePackValue",
+          "raw": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "WinStreakConfig",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "factorPixelBreak",
+            0.05000000074505806
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/factorPixelBreak",
+          "raw": 0.05000000074505806
+        },
+        {
+          "values": [
+            "delayAppear",
+            0.550000011920929
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/delayAppear",
+          "raw": 0.550000011920929
+        },
+        {
+          "values": [
+            "delayLoading",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/delayLoading",
+          "raw": 0.5
+        },
+        {
+          "values": [
+            "delayFire",
+            0.5
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/delayFire",
+          "raw": 0.5
+        },
+        {
+          "values": [
+            "delayBetweenFire",
+            0.0010000000474974513
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/delayBetweenFire",
+          "raw": 0.0010000000474974513
+        },
+        {
+          "values": [
+            "delayDisappear",
+            1.100000023841858
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/delayDisappear",
+          "raw": 1.100000023841858
+        },
+        {
+          "values": [
+            "speed",
+            30
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/speed",
+          "raw": 30
+        },
+        {
+          "values": [
+            "shakeDuration",
+            0.07500000298023224
+          ],
+          "source": "Evidence/Assets/sharedassets2.assets_1989.json",
+          "jsonPath": "/shakeDuration",
+          "raw": 0.07500000298023224
+        }
+      ],
+      "note": ""
+    }
+  ]
+}

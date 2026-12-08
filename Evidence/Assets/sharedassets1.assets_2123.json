@@ -1,0 +1,68 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 49727668224
+  },
+  "m_Name": "LeaderboardRewardVisualConfig",
+  "backgrounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1389
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1014
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 937
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1222
+    }
+  ],
+  "scoreBackgrounds": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 1402
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1361
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1016
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 916
+    }
+  ],
+  "avatars": {
+    "m_FileID": 0,
+    "m_PathID": 2126
+  },
+  "frames": {
+    "m_FileID": 0,
+    "m_PathID": 2127
+  },
+  "itemConfig": {
+    "m_FileID": 0,
+    "m_PathID": 2122
+  },
+  "catalog": {
+    "m_FileID": 0,
+    "m_PathID": 2121
+  },
+  "topTenMedal": {
+    "m_FileID": 0,
+    "m_PathID": 1229
+  }
+}

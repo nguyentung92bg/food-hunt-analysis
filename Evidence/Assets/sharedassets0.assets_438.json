@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 40600862720
+  },
+  "m_Name": "BasicCardPackDefinition",
+  "packId": "BasicPack",
+  "cardRewards": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 442
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 443
+    }
+  ]
+}

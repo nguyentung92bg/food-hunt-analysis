@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 54072967168
+  },
+  "m_Name": "SpiderNestDisplayFollowerConfig",
+  "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 956
+  },
+  "color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "raycastTarget": 0,
+  "imageType": 0,
+  "material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "initOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "sizeDelta": {
+    "x": 40.0,
+    "y": 40.0
+  },
+  "initRotation": {
+    "x": 90.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "localScale": {
+    "x": 0.009999999776482582,
+    "y": 0.009999999776482582,
+    "z": 0.009999999776482582
+  },
+  "useAnimation": 0,
+  "followerAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 21206401024
+  },
+  "m_Name": "NoAds",
+  "key": 8,
+  "keyFake": 0,
+  "justBuyOneTime": 1,
+  "rewards": {
+    "keys": [
+      1
+    ],
+    "values": [
+      1
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 36624662528
+  },
+  "m_Name": "SpiderNestConfig",
+  "countTxtOffset": {
+    "x": 0.0,
+    "y": 1.2999999523162842,
+    "z": 0.25
+  },
+  "imageDisplayOffset": {
+    "x": 0.0,
+    "y": 1.2000000476837158,
+    "z": -0.20000000298023224
+  },
+  "maxSizeSpider": 7,
+  "verticalRatio": 0.699999988079071,
+  "horizontalRatio": 1.2999999523162842,
+  "horizontalWeb": {
+    "m_FileID": 0,
+    "m_PathID": 954
+  },
+  "squareWeb": {
+    "m_FileID": 0,
+    "m_PathID": 956
+  },
+  "verticalWeb": {
+    "m_FileID": 0,
+    "m_PathID": 849
+  }
+}

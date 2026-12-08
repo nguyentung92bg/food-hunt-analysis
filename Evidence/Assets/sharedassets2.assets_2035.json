@@ -1,0 +1,53 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 53234106368
+  },
+  "m_Name": "PixelCurtainConfig",
+  "flightDuration": 0.3499999940395355,
+  "flightArcHeight": 1.5,
+  "flightCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "retractDuration": 0.15000000596046448,
+  "retractEase": 6,
+  "coverHeight": 1.149999976158142,
+  "receiveOffset": {
+    "x": 0.0,
+    "y": 0.20000000298023224,
+    "z": 0.0
+  },
+  "textOffset": {
+    "x": 0.0,
+    "y": 0.30000001192092896,
+    "z": 0.0
+  },
+  "flyingPixelScale": 1.0
+}

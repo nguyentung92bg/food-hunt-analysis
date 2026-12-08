@@ -1,0 +1,164 @@
+[
+  {
+    "tab": "index",
+    "available": "Có dữ liệu local và các trang chi tiết",
+    "needed": "Cần Home screenshot + runtime config để xác định tính năng thực sự đang bật.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần Home screenshot + runtime config để xác định tính năng thực sự đang bật."
+  },
+  {
+    "tab": "Home",
+    "available": "Có unlock/config/asset từng nhóm",
+    "needed": "Cần ảnh Home thực tế và popup queue ở các mốc level; chưa coi asset là UI đã quan sát.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần ảnh Home thực tế và popup queue ở các mốc level; chưa coi asset là UI đã quan sát."
+  },
+  {
+    "tab": "Levels",
+    "available": "2201 layout đã giải mã; có sơ đồ, queue và dữ liệu từng file",
+    "needed": "Cần dump level đang load, remote/AB mapping để gắn source ID với màn người chơi và so sánh layout live.",
+    "runtimeCaptured": false,
+    "reportStatus": "complete_apk",
+    "blockingRuntimeDump": false,
+    "statusExplanation": "Đủ 2.201 layout local, sơ đồ và bảng dữ liệu. Mapping remote/AB là bước đối chiếu runtime bổ sung."
+  },
+  {
+    "tab": "Items",
+    "available": "26 mechanic intro và bảng thống kê layout local",
+    "needed": "Cần ảnh hoặc video màn có mechanic để xác nhận animation và hành vi vận hành.",
+    "runtimeCaptured": false,
+    "reportStatus": "complete_apk",
+    "blockingRuntimeDump": false,
+    "statusExplanation": "Đủ bảng mechanic, mốc giới thiệu, ảnh và thống kê cờ trong APK. Animation thực tế là phần đối chiếu bổ sung."
+  },
+  {
+    "tab": "Boosters",
+    "available": "4 booster có unlock, giá coin, số lượng và mô tả",
+    "needed": "Cần UI kho, trạng thái trước/sau dùng và giá tiếp tục khi hết booster.",
+    "runtimeCaptured": false,
+    "reportStatus": "complete_apk",
+    "blockingRuntimeDump": false,
+    "statusExplanation": "Đủ booster config, ảnh, level mở, giá coin và buyAmount local. UI thực tế có thể đối chiếu sau."
+  },
+  {
+    "tab": "Economy",
+    "available": "Life, coin miễn phí, speed pack, reward và giá local",
+    "needed": "Cần số dư, timer hồi mạng thực tế và transaction trước/sau win/fail/claim.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần số dư, timer hồi mạng thực tế và transaction trước/sau win/fail/claim."
+  },
+  {
+    "tab": "Ads",
+    "available": "23 default remote key; Video Bar reward có bảng",
+    "needed": "Cần config fetched + log ad lifecycle/reward và ảnh placement.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần config fetched + log ad lifecycle/reward và ảnh placement."
+  },
+  {
+    "tab": "Events",
+    "available": "Đã lập ma trận activation/timer/reward local",
+    "needed": "Cần danh sách icon event, điều kiện khóa và timer ở Home để xác nhận calendar live.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần danh sách icon event, điều kiện khóa và timer ở Home để xác nhận calendar live."
+  },
+  {
+    "tab": "FoodRush",
+    "available": "Logic native, state, timer, thưởng và ảnh asset",
+    "needed": "Cần một lượt join → thắng/thua → cooldown; dump state trước/sau, ảnh thưởng và số người còn lại.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần một lượt join → thắng/thua → cooldown; dump state trước/sau, ảnh thưởng và số người còn lại."
+  },
+  {
+    "tab": "FoodPass",
+    "available": "31 entry ID 0–30, key, Free/Premium, Bonus Bank",
+    "needed": "Cần UI pass, premium offer/giá, tiến trình key và trạng thái claim/finish.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần UI pass, premium offer/giá, tiến trình key và trạng thái claim/finish."
+  },
+  {
+    "tab": "Collection",
+    "available": "54 card mùa + 3 album; set, rarity, boost, pack và reward",
+    "needed": "Cần remote season fetched, album trước/sau mở pack, token trước/sau thẻ trùng và kết thúc mùa.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần remote season fetched, album trước/sau mở pack, token trước/sau thẻ trùng và kết thúc mùa."
+  },
+  {
+    "tab": "LuckySpin",
+    "available": "4 pool × 12 entry và giá 50–600 token",
+    "needed": "Cần board/pool hiện hành, token, spin index, quantity còn lại và kết quả trước/sau một lần quay.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần board/pool hiện hành, token, spin index, quantity còn lại và kết quả trước/sau một lần quay."
+  },
+  {
+    "tab": "Daily",
+    "available": "9 reward option + Video Bar và free coin local",
+    "needed": "Cần screenshot basket đã chọn, reward thực nhận, cờ claim và reset ngày.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần screenshot basket đã chọn, reward thực nhận, cờ claim và reset ngày."
+  },
+  {
+    "tab": "Leaderboard",
+    "available": "Top 10 reward, scoring, refresh và season break",
+    "needed": "Cần World/Country snapshot, pending/confirmed score và previous-season reward.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần World/Country snapshot, pending/confirmed score và previous-season reward."
+  },
+  {
+    "tab": "IAP",
+    "available": "38 SKU và các pack config đã map theo key",
+    "needed": "Cần store product metadata/giá bản địa, trạng thái offer và ảnh từng gói. Không cần mua để lấy giá.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần store product metadata/giá bản địa, trạng thái offer và ảnh từng gói. Không cần mua để lấy giá."
+  },
+  {
+    "tab": "Analytics",
+    "available": "Có remote default, tracking fields và luồng native",
+    "needed": "Cần log gameplay/event enqueue/send/ack. Không lấy việc có method làm bằng chứng event đã gửi.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Cần log gameplay/event enqueue/send/ack. Không lấy việc có method làm bằng chứng event đã gửi."
+  },
+  {
+    "tab": "Evidence",
+    "available": "Có source/hash, metadata, native, JSON và ảnh local",
+    "needed": "Phần runtime còn thiếu được liệt kê theo tab ở Kế hoạch dump.",
+    "runtimeCaptured": false,
+    "reportStatus": "complete_apk",
+    "blockingRuntimeDump": false,
+    "statusExplanation": "Đủ bộ nguồn đã dùng, bằng chứng liên kết và nhật ký kiểm chứng của báo cáo; các lỗi trích xuất còn lại đã ghi rõ."
+  },
+  {
+    "tab": "Capture",
+    "available": "Đã có danh sách thao tác và dữ liệu cần thu",
+    "needed": "Người dùng chạy game; báo cáo này chưa tự thu runtime.",
+    "runtimeCaptured": false,
+    "reportStatus": "needs_runtime_dump",
+    "blockingRuntimeDump": true,
+    "statusExplanation": "Người dùng chạy game; báo cáo này chưa tự thu runtime."
+  }
+]

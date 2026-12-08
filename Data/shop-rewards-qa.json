@@ -1,0 +1,162 @@
+{
+  "packChecks": [
+    {
+      "pack": "CoinPack1",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2489.json"
+    },
+    {
+      "pack": "CoinPack2",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2490.json"
+    },
+    {
+      "pack": "CoinPack3",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2491.json"
+    },
+    {
+      "pack": "CoinPack4",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2492.json"
+    },
+    {
+      "pack": "CoinPack5",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2493.json"
+    },
+    {
+      "pack": "CoinPack6",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2494.json"
+    },
+    {
+      "pack": "NoAdsPack",
+      "rewards": 8,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2503.json"
+    },
+    {
+      "pack": "NoAds",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2502.json"
+    },
+    {
+      "pack": "StarterPack",
+      "rewards": 3,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2506.json"
+    },
+    {
+      "pack": "MiniBundlePack",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2501.json"
+    },
+    {
+      "pack": "ValueBundlePack",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2510.json"
+    },
+    {
+      "pack": "MegaBundlePack",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2500.json"
+    },
+    {
+      "pack": "SpecialOffer",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2498.json"
+    },
+    {
+      "pack": "PremiumOffer",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2497.json"
+    },
+    {
+      "pack": "UltimateOffer",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2499.json"
+    },
+    {
+      "pack": "MasterOffer",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2496.json"
+    },
+    {
+      "pack": "InfinityOffer",
+      "rewards": 7,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2495.json"
+    },
+    {
+      "pack": "BattlePass",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2488.json"
+    },
+    {
+      "pack": "BasicCardPack",
+      "rewards": 0,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2511.json"
+    },
+    {
+      "pack": "RareCardPack",
+      "rewards": 0,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2517.json"
+    },
+    {
+      "pack": "EpicCardPack",
+      "rewards": 0,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2512.json"
+    },
+    {
+      "pack": "SpecialCardPack",
+      "rewards": 0,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2518.json"
+    },
+    {
+      "pack": "KitPackHalloween",
+      "rewards": 2,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2513.json"
+    },
+    {
+      "pack": "PickOneHalloween1",
+      "rewards": 4,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2514.json"
+    },
+    {
+      "pack": "PickOneHalloween2",
+      "rewards": 5,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2515.json"
+    },
+    {
+      "pack": "PickOneHalloween3",
+      "rewards": 6,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2516.json"
+    },
+    {
+      "pack": "SpeedUpPack1",
+      "rewards": 1,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2504.json"
+    },
+    {
+      "pack": "SpeedUpPack2",
+      "rewards": 6,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2505.json"
+    },
+    {
+      "pack": "ThanksGiving1Pack",
+      "rewards": 4,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2507.json"
+    },
+    {
+      "pack": "ThanksGiving2Pack",
+      "rewards": 5,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2508.json"
+    },
+    {
+      "pack": "ThanksGivingAllPack",
+      "rewards": 9,
+      "verifiedAgainst": "Evidence/Assets/resources.assets_2509.json"
+    }
+  ],
+  "missingImages": 0,
+  "mobileOverflow": false,
+  "allFallbackPricesVerified": true
+}

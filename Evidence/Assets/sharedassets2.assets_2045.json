@@ -1,0 +1,38 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 46070235136
+  },
+  "m_Name": "LevelExtreamThemeSO",
+  "cameraColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "levelBackground": {
+    "m_FileID": 0,
+    "m_PathID": 935
+  },
+  "levelTextMat": {
+    "m_FileID": 6,
+    "m_PathID": 50
+  },
+  "boosterBtnSprite": {
+    "m_FileID": 0,
+    "m_PathID": 837
+  },
+  "boosterBgSprite": {
+    "m_FileID": 0,
+    "m_PathID": 924
+  },
+  "settingBtnSprite": {
+    "m_FileID": 0,
+    "m_PathID": 964
+  }
+}

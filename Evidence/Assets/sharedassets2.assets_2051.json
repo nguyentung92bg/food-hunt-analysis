@@ -1,0 +1,145 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 31725715456
+  },
+  "m_Name": "NormalGachaRule",
+  "ruleId": "1",
+  "rarityWeights": [
+    {
+      "rarity": 1,
+      "weight": 600
+    },
+    {
+      "rarity": 2,
+      "weight": 300
+    },
+    {
+      "rarity": 3,
+      "weight": 100
+    }
+  ],
+  "setRules": [
+    {
+      "set": {
+        "m_FileID": 5,
+        "m_PathID": 454
+      },
+      "baseSetWeight": 40,
+      "earlyBoostEnabled": 1,
+      "earlyBoostStrength": 2.0,
+      "finishBoostEnabled": 1,
+      "finishBoostStrength": 1.0,
+      "finishCurve": 2.0,
+      "missBoostEnabled": 1,
+      "missBoostPerDraw": 0.10000000149011612,
+      "newCardBoostEnabled": 1,
+      "newCardMultiplier": 2.0,
+      "hardGuaranteeEnabled": 1,
+      "missedDrawsBeforeGuarantee": 1,
+      "guaranteePriority": 1
+    },
+    {
+      "set": {
+        "m_FileID": 5,
+        "m_PathID": 455
+      },
+      "baseSetWeight": 24,
+      "earlyBoostEnabled": 1,
+      "earlyBoostStrength": 1.0,
+      "finishBoostEnabled": 1,
+      "finishBoostStrength": 1.0,
+      "finishCurve": 2.0,
+      "missBoostEnabled": 1,
+      "missBoostPerDraw": 0.10000000149011612,
+      "newCardBoostEnabled": 1,
+      "newCardMultiplier": 2.0,
+      "hardGuaranteeEnabled": 1,
+      "missedDrawsBeforeGuarantee": 2,
+      "guaranteePriority": 1
+    },
+    {
+      "set": {
+        "m_FileID": 5,
+        "m_PathID": 456
+      },
+      "baseSetWeight": 16,
+      "earlyBoostEnabled": 0,
+      "earlyBoostStrength": 0.0,
+      "finishBoostEnabled": 1,
+      "finishBoostStrength": 1.0,
+      "finishCurve": 2.0,
+      "missBoostEnabled": 1,
+      "missBoostPerDraw": 0.10000000149011612,
+      "newCardBoostEnabled": 1,
+      "newCardMultiplier": 2.0,
+      "hardGuaranteeEnabled": 1,
+      "missedDrawsBeforeGuarantee": 35,
+      "guaranteePriority": 1
+    },
+    {
+      "set": {
+        "m_FileID": 5,
+        "m_PathID": 457
+      },
+      "baseSetWeight": 5,
+      "earlyBoostEnabled": 0,
+      "earlyBoostStrength": 0.0,
+      "finishBoostEnabled": 1,
+      "finishBoostStrength": 0.5,
+      "finishCurve": 2.0,
+      "missBoostEnabled": 1,
+      "missBoostPerDraw": 0.029999999329447746,
+      "newCardBoostEnabled": 1,
+      "newCardMultiplier": 1.5,
+      "hardGuaranteeEnabled": 1,
+      "missedDrawsBeforeGuarantee": 40,
+      "guaranteePriority": 1
+    },
+    {
+      "set": {
+        "m_FileID": 5,
+        "m_PathID": 458
+      },
+      "baseSetWeight": 3,
+      "earlyBoostEnabled": 0,
+      "earlyBoostStrength": 0.0,
+      "finishBoostEnabled": 1,
+      "finishBoostStrength": 1.0,
+      "finishCurve": 2.0,
+      "missBoostEnabled": 1,
+      "missBoostPerDraw": 0.10000000149011612,
+      "newCardBoostEnabled": 1,
+      "newCardMultiplier": 2.0,
+      "hardGuaranteeEnabled": 1,
+      "missedDrawsBeforeGuarantee": 30,
+      "guaranteePriority": 1
+    },
+    {
+      "set": {
+        "m_FileID": 5,
+        "m_PathID": 459
+      },
+      "baseSetWeight": 2,
+      "earlyBoostEnabled": 0,
+      "earlyBoostStrength": 0.0,
+      "finishBoostEnabled": 1,
+      "finishBoostStrength": 0.5,
+      "finishCurve": 2.0,
+      "missBoostEnabled": 1,
+      "missBoostPerDraw": 0.029999999329447746,
+      "newCardBoostEnabled": 1,
+      "newCardMultiplier": 1.5,
+      "hardGuaranteeEnabled": 1,
+      "missedDrawsBeforeGuarantee": 45,
+      "guaranteePriority": 1
+    }
+  ],
+  "defaultCardWeight": 1,
+  "cardWeightOverrides": []
+}

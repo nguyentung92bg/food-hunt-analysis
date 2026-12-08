@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 43587207168
+  },
+  "m_Name": "UfoAnimConfig",
+  "collectRate": [
+    0
+  ],
+  "pixelPullAmountRange": {
+    "x": 5,
+    "y": 10
+  },
+  "pixelPullBatchInterval": 0.019999999552965164,
+  "pixelPullTimeout": 1.0
+}

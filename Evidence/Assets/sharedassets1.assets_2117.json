@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 2533359616
+  },
+  "m_Name": "SGHomeTutorialCollectionAsset",
+  "executionMode": 0,
+  "tutorials": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2114
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 2485
+    }
+  ]
+}

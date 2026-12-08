@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 45868908544
+  },
+  "m_Name": "CardSet4Data",
+  "setId": "4",
+  "isActive": 1,
+  "artwork": {
+    "m_FileID": 0,
+    "m_PathID": 279
+  },
+  "titleBg": {
+    "m_FileID": 0,
+    "m_PathID": 313
+  },
+  "titleText": "Winter",
+  "titleStyle": {
+    "m_FileID": 0,
+    "m_PathID": 16
+  },
+  "topicBg": {
+    "m_FileID": 0,
+    "m_PathID": 264
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 29091692544
+  },
+  "m_Name": "SGSoundManagerSetting",
+  "TargetAudioMixer": {
+    "m_FileID": 0,
+    "m_PathID": 326
+  },
+  "MasterAudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 328
+  },
+  "MusicAudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 329
+  },
+  "SfxAudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 330
+  },
+  "UIAudioMixerGroup": {
+    "m_FileID": 0,
+    "m_PathID": 327
+  },
+  "MixerValuesMultiplier": 20.0
+}

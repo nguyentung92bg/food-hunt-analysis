@@ -1,0 +1,63 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 15435038720
+  },
+  "m_Name": "LockTextConfig",
+  "fontAsset": {
+    "m_FileID": 5,
+    "m_PathID": 430
+  },
+  "material": {
+    "m_FileID": 5,
+    "m_PathID": 21
+  },
+  "fontSize": 0.8999999761581421,
+  "autoSize": 0,
+  "autoSizeOptions": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "fontColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "horizontalAlignment": 32,
+  "verticalAlignment": 4096,
+  "enableWordWrapping": 1,
+  "margins": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "raycastTarget": 0,
+  "initOffset": {
+    "x": 0.0,
+    "y": 0.6000000238418579,
+    "z": -0.4000000059604645
+  },
+  "sizeDelta": {
+    "x": 2.0,
+    "y": 2.0
+  },
+  "initRotation": {
+    "x": 60.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "useAnimation": 0,
+  "followerAnimation": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

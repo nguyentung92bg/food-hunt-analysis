@@ -1,0 +1,103 @@
+{
+  "game": "Food Hunt",
+  "version": "0.65",
+  "generatedAt": "2026-12-08T11:37:34.271Z",
+  "scope": "Static APK LiveOps analysis",
+  "systems": [
+    {
+      "name": "Food Rush",
+      "unlock": "Level 61 (native)",
+      "timing": "24 giờ từ readyJoinTime; chờ thua 900 giây",
+      "loop": "Thắng 6 màn để vào Win; đối thủ/diễn biến được tạo local",
+      "page": "FoodRush.html"
+    },
+    {
+      "name": "Food Pass",
+      "unlock": "Level 35 (native)",
+      "timing": "30 ngày từ DayStart",
+      "loop": "Free/Premium, key, stage và Bonus Bank",
+      "page": "FoodPass.html"
+    },
+    {
+      "name": "Card Collection",
+      "unlock": "levelShow trong remote JSON",
+      "timing": "startTime ≤ giờ hiện tại &lt; endTime; season",
+      "loop": "Thu thẻ → hoàn set → hoàn mùa; có album nền",
+      "page": "Collection.html"
+    },
+    {
+      "name": "Lucky Spin",
+      "unlock": "Phụ thuộc collection/token và config",
+      "timing": "Pool + contentRevision; không xác nhận lịch độc lập",
+      "loop": "Tiêu token, rút entry, xử lý pool",
+      "page": "LuckySpin.html"
+    },
+    {
+      "name": "Daily Login",
+      "unlock": "levelUnlock trong asset",
+      "timing": "Cờ claim ngày; reset tại Home",
+      "loop": "Chọn basket rồi cấp thưởng",
+      "page": "Daily.html"
+    },
+    {
+      "name": "Monthly Leaderboard",
+      "unlock": "Mốc scored level 30; config mở UI riêng",
+      "timing": "Tháng UTC + khoảng nghỉ seasonBreakHours",
+      "loop": "World / Country; chỉ World có reward theo native",
+      "page": "Leaderboard.html"
+    },
+    {
+      "name": "Speed Up Pack",
+      "unlock": "levelShow + versionPack + chưa claim",
+      "timing": "Cửa sổ startTime/endTime; yêu cầu giờ server",
+      "loop": "Gói theo phiên bản và countdown",
+      "page": "IAP.html"
+    }
+  ],
+  "counts": {
+    "assets": 7728,
+    "namedAssets": 401,
+    "classes": 1893,
+    "native": 521,
+    "images": 238
+  },
+  "runtimeVerified": false,
+  "recoveredPools": 4,
+  "catalogCards": 54,
+  "albumCardAssets": 3,
+  "defaultRemote": {
+    "cardCollectionLiveOps": {
+      "season": 0,
+      "levelShow": 41,
+      "startTime": "2026-11-20T00:00:00Z",
+      "endTime": "2026-12-30T00:00:00Z",
+      "useDeepLink": false,
+      "deepLinkURL": "foodhunt://event/christmas"
+    },
+    "speedUpPack": {
+      "versionPack": 1,
+      "levelShow": 80,
+      "startTime": "2026-11-18T00:00:00Z",
+      "endTime": "2026-11-30T00:00:00Z"
+    }
+  },
+  "reportPages": 18,
+  "levels": 2201,
+  "levelIdMismatches": 435,
+  "expandedImages": 1063,
+  "runtimeCapturePlan": "Data/runtime-capture-plan.json",
+  "shopRewardExtraction": {
+    "packs": 31,
+    "catalog": 38,
+    "metadataOnly": 7,
+    "data": "Data/shop-pack-rewards.json",
+    "csv": "Data/shop-pack-rewards.csv",
+    "qa": "Data/shop-rewards-qa.json"
+  },
+  "tabJsonExtraction": {
+    "tabs": 14,
+    "tables": 114,
+    "rows": 3080,
+    "manifest": "Data/tab-json-manifest.json"
+  }
+}

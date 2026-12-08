@@ -1,0 +1,455 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 20149436416
+  },
+  "m_Name": "CardCollectionLuckySpinConfig",
+  "luckySpinId": "card_collection_lucky_spin",
+  "contentRevision": 1,
+  "stateDisplay": [
+    {
+      "icon": {
+        "m_FileID": 5,
+        "m_PathID": 279
+      },
+      "mascotHalo": {
+        "m_FileID": 0,
+        "m_PathID": 1176
+      },
+      "spinBackground": {
+        "m_FileID": 0,
+        "m_PathID": 1020
+      },
+      "bigItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1107
+      },
+      "bigItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1455
+      },
+      "bigItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 909
+      },
+      "smallItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1243
+      },
+      "smallItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1116
+      },
+      "smallItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 1263
+      }
+    },
+    {
+      "icon": {
+        "m_FileID": 5,
+        "m_PathID": 291
+      },
+      "mascotHalo": {
+        "m_FileID": 0,
+        "m_PathID": 1176
+      },
+      "spinBackground": {
+        "m_FileID": 0,
+        "m_PathID": 1020
+      },
+      "bigItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1107
+      },
+      "bigItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1455
+      },
+      "bigItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 909
+      },
+      "smallItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1243
+      },
+      "smallItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1116
+      },
+      "smallItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 1263
+      }
+    },
+    {
+      "icon": {
+        "m_FileID": 5,
+        "m_PathID": 295
+      },
+      "mascotHalo": {
+        "m_FileID": 0,
+        "m_PathID": 1176
+      },
+      "spinBackground": {
+        "m_FileID": 0,
+        "m_PathID": 1020
+      },
+      "bigItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1107
+      },
+      "bigItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1455
+      },
+      "bigItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 909
+      },
+      "smallItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1243
+      },
+      "smallItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1116
+      },
+      "smallItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 1263
+      }
+    },
+    {
+      "icon": {
+        "m_FileID": 5,
+        "m_PathID": 280
+      },
+      "mascotHalo": {
+        "m_FileID": 0,
+        "m_PathID": 980
+      },
+      "spinBackground": {
+        "m_FileID": 0,
+        "m_PathID": 1372
+      },
+      "bigItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1384
+      },
+      "bigItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1455
+      },
+      "bigItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 909
+      },
+      "smallItemFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1083
+      },
+      "smallItemSelectedFrame": {
+        "m_FileID": 0,
+        "m_PathID": 1116
+      },
+      "smallItemMask": {
+        "m_FileID": 0,
+        "m_PathID": 1263
+      }
+    }
+  ],
+  "rewardPools": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2204
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2205
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2206
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2207
+    }
+  ],
+  "spinPrices": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    350,
+    400,
+    450,
+    500,
+    550,
+    600
+  ],
+  "minimumPasses": 3,
+  "stepDuration": 0.03999999910593033,
+  "decelerationMultiplier": 3.0,
+  "decelerationCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "selectedHoldDuration": 0.800000011920929,
+  "refreshCornerLeadDelay": 0.2800000011920929,
+  "refreshSlotsDelay": 0.03999999910593033,
+  "refreshCheckDelay": 0.0,
+  "refreshCheckStartScale": 0.0,
+  "refreshCheckPopScale": 1.1799999475479126,
+  "refreshCheckDuration": 0.4000000059604645,
+  "refreshCheckPopDurationRatio": 0.6499999761581421,
+  "refreshCheckPopCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshCheckSettleCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshCheckHoldDuration": 0.46000000834465027,
+  "refreshIconCollapsedScale": 0.0,
+  "refreshIconOutDelay": 1.100000023841858,
+  "refreshIconOutDuration": 0.14000000059604645,
+  "refreshIconOutCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshIconInDelay": 0.07999999821186066,
+  "refreshIconInDuration": 0.20000000298023224,
+  "refreshIconInCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshDescFrameCollapsedScale": 0.0,
+  "refreshDescFrameOutDelay": 0.9200000166893005,
+  "refreshDescFrameOutDuration": 0.18000000715255737,
+  "refreshDescFrameOutCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshDescFrameInDelay": 0.0,
+  "refreshDescFrameInDuration": 0.20000000298023224,
+  "refreshDescFrameInCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshLoopInDelay": 0.03999999910593033,
+  "refreshLoopInDuration": 0.6200000047683716,
+  "refreshLoopInCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 4.599999904632568,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "refreshLoopFadeDelay": 0.05000000074505806,
+  "refreshLoopFadeDuration": 0.05999999865889549,
+  "refreshThemeFlashDelay": 0.0,
+  "refreshThemeFlashIntensity": 0.550000011920929,
+  "refreshThemeFlashInDuration": 0.2800000011920929,
+  "refreshThemeFlashOutDuration": 0.6499999761581421,
+  "refreshThemeFlashCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 54374957056
+  },
+  "m_Name": "WoodenConfig",
+  "countTxtOffset": {
+    "x": 0.0,
+    "y": 1.5,
+    "z": -0.30000001192092896
+  },
+  "hitScaleOutDuration": 0.30000001192092896,
+  "hitScaleOutSize": {
+    "x": 0.3199999928474426,
+    "y": 0.3499999940395355,
+    "z": 0.3199999928474426
+  },
+  "hitScaleOutCurve": {
+    "m_Curve": [
+      {
+        "time": 0.7941551208496094,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 0.872711181640625,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "hitScaleInDuration": 0.15000000596046448,
+  "hitScaleInCurve": {
+    "m_Curve": [
+      {
+        "time": 0.3705596923828125,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

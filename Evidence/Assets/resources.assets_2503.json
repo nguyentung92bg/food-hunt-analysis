@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 42295361536
+  },
+  "m_Name": "NoAdsPack",
+  "key": 7,
+  "keyFake": 0,
+  "justBuyOneTime": 1,
+  "rewards": {
+    "keys": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "values": [
+      1,
+      2000,
+      30,
+      2,
+      2,
+      2,
+      2,
+      30
+    ]
+  },
+  "levelShow": 0,
+  "permanentShow": 0,
+  "timeMode": 2,
+  "offerShowDuration": 24.0
+}

@@ -1,0 +1,154 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 15133048832
+  },
+  "m_Name": "AchievementData",
+  "achievements": [
+    {
+      "achievementName": 15,
+      "achievementType": 6,
+      "achievementId": "CgkI5eaLrqsZEAIQJw",
+      "requiredSteps": 1,
+      "description": "Complete Tutorial"
+    },
+    {
+      "achievementName": 19,
+      "achievementType": 9,
+      "achievementId": "CgkI5eaLrqsZEAIQKw",
+      "requiredSteps": 1,
+      "description": "Unlock first Booster"
+    },
+    {
+      "achievementName": 16,
+      "achievementType": 0,
+      "achievementId": "CgkI5eaLrqsZEAIQKA",
+      "requiredSteps": 1,
+      "description": "Complete 1 level."
+    },
+    {
+      "achievementName": 0,
+      "achievementType": 0,
+      "achievementId": "CgkI5eaLrqsZEAIQAw",
+      "requiredSteps": 10,
+      "description": "Complete 10 levels."
+    },
+    {
+      "achievementName": 1,
+      "achievementType": 0,
+      "achievementId": "CgkI5eaLrqsZEAIQBA",
+      "requiredSteps": 50,
+      "description": "Complete 50 levels."
+    },
+    {
+      "achievementName": 2,
+      "achievementType": 0,
+      "achievementId": "CgkI5eaLrqsZEAIQBQ",
+      "requiredSteps": 100,
+      "description": "Complete 100 levels."
+    },
+    {
+      "achievementName": 3,
+      "achievementType": 0,
+      "achievementId": "CgkI5eaLrqsZEAIQBg",
+      "requiredSteps": 250,
+      "description": "Complete 250 levels."
+    },
+    {
+      "achievementName": 4,
+      "achievementType": 0,
+      "achievementId": "CgkI5eaLrqsZEAIQBw",
+      "requiredSteps": 500,
+      "description": "Complete 500 levels."
+    },
+    {
+      "achievementName": 5,
+      "achievementType": 1,
+      "achievementId": "CgkI5eaLrqsZEAIQCA",
+      "requiredSteps": 10,
+      "description": "Use 10 boosters."
+    },
+    {
+      "achievementName": 6,
+      "achievementType": 1,
+      "achievementId": "CgkI5eaLrqsZEAIQCQ",
+      "requiredSteps": 50,
+      "description": "Use 50 boosters."
+    },
+    {
+      "achievementName": 7,
+      "achievementType": 1,
+      "achievementId": "CgkI5eaLrqsZEAIQCg",
+      "requiredSteps": 200,
+      "description": "Use 200 boosters."
+    },
+    {
+      "achievementName": 8,
+      "achievementType": 2,
+      "achievementId": "CgkI5eaLrqsZEAIQCw",
+      "requiredSteps": 10,
+      "description": "Complete 10 levels without using boosters."
+    },
+    {
+      "achievementName": 9,
+      "achievementType": 2,
+      "achievementId": "CgkI5eaLrqsZEAIQDA",
+      "requiredSteps": 30,
+      "description": "Complete 30 levels without using boosters."
+    },
+    {
+      "achievementName": 10,
+      "achievementType": 2,
+      "achievementId": "CgkI5eaLrqsZEAIQDQ",
+      "requiredSteps": 50,
+      "description": "Complete 50 levels without using boosters."
+    },
+    {
+      "achievementName": 11,
+      "achievementType": 3,
+      "achievementId": "CgkI5eaLrqsZEAIQDg",
+      "requiredSteps": 25,
+      "description": "Complete 25 levels on the first attempt."
+    },
+    {
+      "achievementName": 12,
+      "achievementType": 3,
+      "achievementId": "CgkI5eaLrqsZEAIQDw",
+      "requiredSteps": 50,
+      "description": "Complete 50 levels on the first attempt."
+    },
+    {
+      "achievementName": 13,
+      "achievementType": 4,
+      "achievementId": "CgkI5eaLrqsZEAIQEA",
+      "requiredSteps": 7,
+      "description": "Play the game for 7 consecutive days."
+    },
+    {
+      "achievementName": 14,
+      "achievementType": 5,
+      "achievementId": "CgkI5eaLrqsZEAIQEQ",
+      "requiredSteps": 1000,
+      "description": "Reach level 1000."
+    },
+    {
+      "achievementName": 17,
+      "achievementType": 7,
+      "achievementId": "CgkI5eaLrqsZEAIQKQ",
+      "requiredSteps": 1,
+      "description": "Clear your first ant box."
+    },
+    {
+      "achievementName": 18,
+      "achievementType": 8,
+      "achievementId": "CgkI5eaLrqsZEAIQKg",
+      "requiredSteps": 1,
+      "description": "Release 100 ants."
+    }
+  ]
+}

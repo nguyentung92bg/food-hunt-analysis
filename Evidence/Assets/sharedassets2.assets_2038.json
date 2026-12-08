@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 22598909952
+  },
+  "m_Name": "VineConfig",
+  "rootSize": 0.25,
+  "corridorHalfWidth": 0.6000000238418579,
+  "helperPointSpacing": 2.0,
+  "helperPointSideOffset": 0.20000000298023224,
+  "width": 1.0,
+  "uvTiling": 0.6000000238418579,
+  "spawnLeaves": 0,
+  "startOffset": 0.6000000238418579,
+  "endOffset": 0.6000000238418579,
+  "leafSpacing": 0.6000000238418579,
+  "leafCountLimitLength": 2.0,
+  "sideOffset": 0.15000000596046448,
+  "leafBoundsHalfWidth": 0.6000000238418579,
+  "scaleRange": {
+    "x": 0.0,
+    "y": 0.0
+  }
+}

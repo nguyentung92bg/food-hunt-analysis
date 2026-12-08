@@ -1,0 +1,684 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 10703863808
+  },
+  "m_Name": "SGRewardCatalog",
+  "rewards": [
+    {
+      "rewardType": 1,
+      "displayName": "Coin",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 268
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [
+        {
+          "rewardVisualId": "coin_win",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 323
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "coin_pack_1",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 268
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "coin_pack_2",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 323
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "coin_pack_3",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 305
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "coin_pack_4",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 277
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "coin_pack_5",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 322
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "coin_pack_6",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 267
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "mini_bundle",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 258
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "value_bundle",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 288
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "mega_bundle",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 261
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 2,
+      "displayName": "Life",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 294
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 3,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 304
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 460
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 8,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 246
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "x{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 9,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 259
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "x{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 10,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 254
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "x{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 11,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 286
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "x{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 17,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 318
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 460
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 20,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 257
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [
+        {
+          "rewardVisualId": "7days",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 239
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "30days",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 296
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 18,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 250
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 50,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 244
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 51,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 52,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 287
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [
+        {
+          "rewardVisualId": "card_spin_1",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 234
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "card_spin_2",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 233
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "card_spin_3",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 255
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "card_spin_4",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 314
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 15,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 278
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [
+        {
+          "rewardVisualId": "avatar_halloween_s1_1",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 260
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "avatar_special_reward",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 263
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "avatar_25",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 283
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "avatar_christmas_s1_1",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 324
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        }
+      ],
+      "valueFormat": "",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 0
+    },
+    {
+      "rewardType": 16,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 240
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [
+        {
+          "rewardVisualId": "frame_halloween_s1_1",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 409
+          }
+        },
+        {
+          "rewardVisualId": "frame_halloween_s1_2",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 412
+          }
+        },
+        {
+          "rewardVisualId": "frame_special_reward",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 270
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          }
+        },
+        {
+          "rewardVisualId": "frame_10",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 410
+          }
+        },
+        {
+          "rewardVisualId": "frame_christmas_s1_1",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 413
+          }
+        },
+        {
+          "rewardVisualId": "frame_christmas_s1_2",
+          "icon": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "customVisualPrefab": {
+            "m_FileID": 0,
+            "m_PathID": 411
+          }
+        }
+      ],
+      "valueFormat": "",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 0
+    },
+    {
+      "rewardType": 53,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 238
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 54,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 309
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 55,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 316
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    },
+    {
+      "rewardType": 56,
+      "displayName": "",
+      "defaultIcon": {
+        "m_FileID": 0,
+        "m_PathID": 252
+      },
+      "defaultCustomVisualPrefab": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "visuals": [],
+      "valueFormat": "{0:d}",
+      "customTextFormatter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "stackable": 1
+    }
+  ],
+  "cardPackConfigs": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 438
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 440
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 439
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 441
+    }
+  ]
+}

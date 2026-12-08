@@ -1,0 +1,91 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 7918845952
+  },
+  "m_Name": "AntWaveConfig",
+  "sideSwayAmplitude": 0.11999999731779099,
+  "sideSwaySpeed": 4.0,
+  "sideSwayAmplitudeMultiplierRange": {
+    "x": 0.5,
+    "y": 1.2000000476837158
+  },
+  "sideSwaySpeedMultiplierRange": {
+    "x": 0.5,
+    "y": 1.149999976158142
+  },
+  "secondarySwayAmplitudeRatio": 0.3499999940395355,
+  "secondarySwaySpeedMultiplier": 1.7999999523162842,
+  "driftSwayAmplitudeRatio": 0.25,
+  "driftSwaySpeedMultiplier": 0.3499999940395355,
+  "noiseSwayAmplitudeRatio": 0.30000001192092896,
+  "noiseSwaySpeed": 0.8999999761581421,
+  "usePathVisualOffset": 1,
+  "pathVisualSegmentDurationRange": {
+    "x": 0.800000011920929,
+    "y": 1.600000023841858
+  },
+  "pathVisualChangeSmoothTime": 0.18000000715255737,
+  "pathVisualOffsetReturnSpeed": 0.07999999821186066,
+  "usePathVisualForwardOffset": 0,
+  "pathVisualSpeedUpMultiplierRange": {
+    "x": 1.149999976158142,
+    "y": 1.350000023841858
+  },
+  "pathVisualSlowDownMultiplierRange": {
+    "x": 0.699999988079071,
+    "y": 0.8999999761581421
+  },
+  "pathVisualStableSpeedMultiplierRange": {
+    "x": 0.9800000190734863,
+    "y": 1.0199999809265137
+  },
+  "pathVisualSideSpeedRange": {
+    "x": -0.25,
+    "y": 0.25
+  },
+  "pathVisualStraightSegmentChance": 0.25,
+  "pathVisualMaxForwardLead": 0.44999998807907104,
+  "pathVisualPathPointForwardOffsetRatio": 0.44999998807907104,
+  "pathVisualMaxForwardLag": 0.25,
+  "pathVisualMaxSideOffset": 0.25,
+  "pathVisualPathPointSideFadeDistance": 0.25,
+  "pathVisualSettleDistance": 0.25,
+  "pathFacingTurnSpeedDegrees": 750.0,
+  "useVisualMovementFacing": 1,
+  "visualMovementFacingInfluence": 0.20000000298023224,
+  "visualMovementFacingMaxAngleDegrees": 45.0,
+  "visualMovementFacingSmoothTime": 0.25,
+  "visualMovementFacingTurnSpeedDegrees": 240.0,
+  "moveToNestStartFacingTurnSpeedDegrees": 720.0,
+  "moveToNestStartFacingTurnCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

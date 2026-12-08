@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 26575110144
+  },
+  "m_Name": "GunBoosterTutorial",
+  "id": "GunBoosterTutorial",
+  "backgroundOpacity": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.9803921580314636
+  },
+  "focusSize": {
+    "x": 200.0,
+    "y": 200.0
+  },
+  "focusOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "focusShape": {
+    "m_FileID": 0,
+    "m_PathID": 2301
+  },
+  "handAnim": 0,
+  "handOffset": {
+    "x": 40.0,
+    "y": 15.0
+  },
+  "handScale": {
+    "x": 0.3499999940395355,
+    "y": 0.3499999940395355,
+    "z": 0.3499999940395355
+  }
+}

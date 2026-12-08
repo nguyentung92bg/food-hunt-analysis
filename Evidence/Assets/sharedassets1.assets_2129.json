@@ -1,0 +1,49 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 37144756224
+  },
+  "m_Name": "VideoBarRewardConfig",
+  "videoBarRewardInfos": [
+    {
+      "id": 1,
+      "videoBarRewardItemInfos": [
+        {
+          "rewardVisualId": "coin_pack_2",
+          "rewardType": 1,
+          "amount": 150
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "videoBarRewardItemInfos": [
+        {
+          "rewardVisualId": "coin_pack_3",
+          "rewardType": 1,
+          "amount": 350
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "videoBarRewardItemInfos": [
+        {
+          "rewardVisualId": "coin_pack_3",
+          "rewardType": 1,
+          "amount": 300
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 60
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 21642608640
+  },
+  "m_Name": "Card 11",
+  "cardId": "11",
+  "set": {
+    "m_FileID": 5,
+    "m_PathID": 455
+  },
+  "rarity": 1,
+  "isActive": 1,
+  "albumCardId": 0,
+  "cardName": "WREATH",
+  "artwork": {
+    "m_FileID": 0,
+    "m_PathID": 1395
+  }
+}

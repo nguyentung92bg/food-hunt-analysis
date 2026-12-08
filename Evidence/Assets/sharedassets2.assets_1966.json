@@ -1,0 +1,136 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 16223567872
+  },
+  "m_Name": "FireAntMoveAnim",
+  "materials": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 54
+    }
+  ],
+  "clips": [
+    {
+      "clipName": "Walk",
+      "frameRate": 9.0,
+      "playbackSpeed": 6.0,
+      "loop": 1,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 698
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 653
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 674
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 660
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 675
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 635
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 670
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 646
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 636
+        }
+      ]
+    },
+    {
+      "clipName": "WalkNest",
+      "frameRate": 9.0,
+      "playbackSpeed": 6.0,
+      "loop": 1,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 698
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 653
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 674
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 660
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 675
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 635
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 670
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 646
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 636
+        }
+      ]
+    },
+    {
+      "clipName": "Bite",
+      "frameRate": 5.0,
+      "playbackSpeed": 5.0,
+      "loop": 0,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 668
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 629
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 651
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 697
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 681
+        }
+      ]
+    }
+  ]
+}

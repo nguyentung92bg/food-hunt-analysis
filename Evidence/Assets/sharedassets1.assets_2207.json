@@ -1,0 +1,215 @@
+{
+  "m_Name": "CCLuckySpinRewardPool4Config",
+  "rewardPoolId": "reward_pool_04",
+  "repeatMode": 1,
+  "subPoolOrder": [
+    "1",
+    "2"
+  ],
+  "entries": [
+    {
+      "entryId": "1",
+      "subPoolId": "2",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 10,
+        "rewardVisualId": "",
+        "rewardValue": 3,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "2",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 8,
+        "rewardVisualId": "",
+        "rewardValue": 1,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "3",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 9,
+        "rewardVisualId": "",
+        "rewardValue": 1,
+        "showValue": 0,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "4",
+      "subPoolId": "2",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 1,
+        "rewardVisualId": "coin_pack_3",
+        "rewardValue": 3000,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "5",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 11,
+        "rewardVisualId": "",
+        "rewardValue": 2,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "6",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 1,
+        "rewardVisualId": "coin_pack_2",
+        "rewardValue": 900,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "7",
+      "subPoolId": "2",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 8,
+        "rewardVisualId": "",
+        "rewardValue": 3,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "8",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 1,
+        "rewardVisualId": "coin_pack_2",
+        "rewardValue": 600,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "9",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 10,
+        "rewardVisualId": "",
+        "rewardValue": 1,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "10",
+      "subPoolId": "2",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 1,
+        "rewardVisualId": "coin_pack_2",
+        "rewardValue": 1500,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "11",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 9,
+        "rewardVisualId": "",
+        "rewardValue": 2,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    },
+    {
+      "entryId": "12",
+      "subPoolId": "1",
+      "enabled": 1,
+      "initialQuantity": 1,
+      "baseWeight": 1,
+      "rewardInfo": {
+        "rewardType": 1,
+        "rewardVisualId": "coin_pack_2",
+        "rewardValue": 300,
+        "showValue": 1,
+        "cardReward": {
+          "m_FileID": 0,
+          "m_PathID": 0
+        }
+      }
+    }
+  ]
+}

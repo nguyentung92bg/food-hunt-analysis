@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 30098325504
+  },
+  "m_Name": "GunBooster",
+  "boosterType": 4,
+  "boosterName": "Gun Blaster",
+  "boostValue": 0.0,
+  "levelUnlock": 15,
+  "unlockDescription": "Blast a portion of the pixels",
+  "price": 1700,
+  "buyAmount": 3,
+  "boosterIcon": {
+    "m_FileID": 0,
+    "m_PathID": 855
+  },
+  "buyDescription": "Get 3 more Gun Blaster <br>and continue",
+  "anchorMin": {
+    "x": 0.5,
+    "y": 0.0
+  },
+  "anchorMax": {
+    "x": 0.5,
+    "y": 0.0
+  },
+  "usePosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "useDescription": ""
+}

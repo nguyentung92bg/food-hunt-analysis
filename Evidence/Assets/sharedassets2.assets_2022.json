@@ -1,0 +1,183 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 31692161024
+  },
+  "m_Name": "BoxCollectorConfig",
+  "baseSize": 0.36500000953674316,
+  "collectDelay": 0.10000000149011612,
+  "collectSpeed": 20.0,
+  "collectJumpHeight": 1.5,
+  "collectPathSampleCount": 5,
+  "collectScaleCurve": {
+    "m_Curve": [
+      {
+        "time": 0.240208238363266,
+        "value": 0.013739429414272308,
+        "inSlope": -0.37275657057762146,
+        "outSlope": -0.37275657057762146,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.17083333432674408
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "collectMoveCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "collectHeightCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": -0.005157470703125,
+        "inSlope": 11.493647575378418,
+        "outSlope": 11.493647575378418,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.06678352504968643
+      },
+      {
+        "time": 0.3883999288082123,
+        "value": 1.503701090812683,
+        "inSlope": 0.09433022141456604,
+        "outSlope": 0.09433022141456604,
+        "weightedMode": 0,
+        "inWeight": 0.388516902923584,
+        "outWeight": 0.3664160668849945
+      },
+      {
+        "time": 1.0,
+        "value": 0.0,
+        "inSlope": -4.0,
+        "outSlope": -4.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "disappearMoveDistance": 10.0,
+  "disappearMoveAngle": 30.0,
+  "moveSpeed": 10.0,
+  "initialSpeedMultiplier": 1.0,
+  "finalSpeedMultiplier": 1.0,
+  "finalCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "rotationDuration": 1.0,
+  "rotationCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "accelerationDuration": 0.0,
+  "accelerationCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  }
+}

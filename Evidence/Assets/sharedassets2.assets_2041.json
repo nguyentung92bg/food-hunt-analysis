@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 23286775808
+  },
+  "m_Name": "WormConfig",
+  "heightOffset": 0.699999988079071,
+  "bodyRadius": 0.15000000596046448,
+  "bodyVerticalScale": 0.75,
+  "ringSegments": 16,
+  "sampleSpacing": 0.25,
+  "uvTiling": 1.0,
+  "headBodyOffset": 0.09000000357627869,
+  "tailBodyOffset": 0.20000000298023224,
+  "retractDuration": 0.15000000596046448,
+  "retractCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "headHitPopStrength": 0.30000001192092896,
+  "headHitPopDuration": 0.20000000298023224,
+  "headHitPopVibrato": 1,
+  "headHitPopElasticity": 0.5,
+  "headForwardSign": 1.0,
+  "tailForwardSign": -1.0
+}

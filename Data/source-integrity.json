@@ -1,0 +1,7 @@
+{
+  "binarySha256": "c26e1f6425d3d3755850be98fb1d50c3201b53360d83432febba1c48d5987a3f",
+  "dumpSha256": "d937a1d64656210c27916143cb976cd19d783ec1e28f3495f4a04a5fdc2ef973",
+  "nativeBaseDifference": "Ghidra VA = IL2CPP RVA + 0x100000",
+  "generatedAt": "2026-12-08T10:29:53.657Z",
+  "scope": "Static APK analysis; no runtime capture supplied"
+}

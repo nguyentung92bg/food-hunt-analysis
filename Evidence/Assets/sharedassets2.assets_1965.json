@@ -1,0 +1,152 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 16223567872
+  },
+  "m_Name": "ArcherAntMoveAnim",
+  "materials": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 53
+    }
+  ],
+  "clips": [
+    {
+      "clipName": "Walk",
+      "frameRate": 9.0,
+      "playbackSpeed": 6.0,
+      "loop": 1,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 693
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 638
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 631
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 637
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 679
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 666
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 627
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 692
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 655
+        }
+      ]
+    },
+    {
+      "clipName": "WalkNest",
+      "frameRate": 9.0,
+      "playbackSpeed": 6.0,
+      "loop": 1,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 682
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 628
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 672
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 689
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 654
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 632
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 686
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 625
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 642
+        }
+      ]
+    },
+    {
+      "clipName": "Shoot",
+      "frameRate": 10.0,
+      "playbackSpeed": 2.0,
+      "loop": 0,
+      "frames": [
+        {
+          "m_FileID": 0,
+          "m_PathID": 685
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 691
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 669
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 673
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 680
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 676
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 700
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 694
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": 671
+        }
+      ]
+    }
+  ]
+}

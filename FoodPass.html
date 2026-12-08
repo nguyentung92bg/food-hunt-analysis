@@ -1,0 +1,727 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Food Pass · Food Hunt</title><link rel="stylesheet" href="report.css"></head><body><nav><div class="brand">FOOD HUNT<span>GAME & LIVEOPS RESEARCH</span></div><small>APK 0.65 · 08/12/2026</small><a href="index.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Tổng quan</span></a><a href="Home.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Home & mở khóa</span></a><a href="Levels.html" ><span class="tab-status status-complete" role="img" aria-label="Đủ dữ liệu APK" title="Đủ 2.201 layout local, sơ đồ và bảng dữ liệu. Mapping remote/AB là bước đối chiếu runtime bổ sung.">✓</span><span class="tab-label">Chi tiết Level</span></a><a href="Items.html" ><span class="tab-status status-complete" role="img" aria-label="Đủ dữ liệu APK" title="Đủ bảng mechanic, mốc giới thiệu, ảnh và thống kê cờ trong APK. Animation thực tế là phần đối chiếu bổ sung.">✓</span><span class="tab-label">Vật thể & cơ chế</span></a><a href="Boosters.html" ><span class="tab-status status-complete" role="img" aria-label="Đủ dữ liệu APK" title="Đủ booster config, ảnh, level mở, giá coin và buyAmount local. UI thực tế có thể đối chiếu sau.">✓</span><span class="tab-label">Boosters</span></a><a href="Economy.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Kinh tế</span></a><a href="Ads.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Quảng cáo</span></a><a href="Events.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Bản đồ LiveOps</span></a><a href="FoodRush.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Food Rush</span></a><a href="FoodPass.html" class="active" aria-current="page"><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Food Pass</span></a><a href="Collection.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Card Collection</span></a><a href="LuckySpin.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Lucky Spin</span></a><a href="Daily.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Daily & Win Streak</span></a><a href="Leaderboard.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Leaderboard</span></a><a href="IAP.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Offer & Shop</span></a><a href="Analytics.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Vận hành & Analytics</span></a><a href="Capture.html" ><span class="tab-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><span class="tab-label">Cần dump giả lập</span></a><a href="Evidence.html" ><span class="tab-status status-complete" role="img" aria-label="Đủ dữ liệu APK" title="Đủ bộ nguồn đã dùng, bằng chứng liên kết và nhật ký kiểm chứng của báo cáo; các lỗi trích xuất còn lại đã ghi rõ.">✓</span><span class="tab-label">Dữ liệu & bằng chứng</span></a><div class="navnote">Asset / bảng local đã giải mã<br>Runtime còn thiếu được ghi từng tab</div></nav><main><header><div class="eyebrow">FOOD HUNT / Food Pass</div><h1>Food Pass</h1><p>Battle Pass trong code; HomeStartManager dùng tên Food Pass cho luồng tutorial.</p><div class="badge">APK local · Chưa có snapshot runtime</div><div class="page-status-line"><span class="page-status status-loading" role="img" aria-label="Cần dump runtime" title="Chờ file dump runtime; chưa thu dữ liệu từ giả lập">◌</span><strong>Chờ dump runtime</strong><small>Dữ liệu local đã có; phần cần dump được ghi ngay bên dưới và tại tab Cần dump giả lập.</small></div></header><section class="coverage"><strong>Đã có:</strong> 31 entry ID 0–30, key, Free/Premium, Bonus Bank<br><strong>Cần dump giả lập:</strong> Cần UI pass, premium offer/giá, tiến trình key và trạng thái claim/finish. <a href="Capture.html">Xem cách thu →</a></section><section class="status-legend"><span><b class="status-complete">✓</b> Đủ dữ liệu APK cho phạm vi tab</span><span><b class="status-loading legend-spinner">◌</b> Cần file dump runtime</span><small>Biểu tượng loading nghĩa là đang chờ dữ liệu; không có tiến trình dump đang chạy.</small></section><section class="reward-showcase"><h2>Ảnh phần thưởng Food Pass</h2><div class="reward-showcase-items"><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 15</b></span></div><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></div><p>Ví dụ lấy trực tiếp từ các stage; bảng Free/Premium bên dưới có ảnh và giá trị cho từng mốc.</p></section><section id="json-data" class="json-tab-data"><h2>FoodPass: dữ liệu đã trích từ JSON</h2><p><b>2 bảng · 33 dòng · 2 nguồn</b>. Giữ liên kết JSON gốc và JSON Pointer cho từng dòng để đối chiếu.</p><p><a href="Data/Tabs/FoodPass.json">Tải JSON đã chuẩn hóa</a> · <a href="Data/Tabs/FoodPass.csv">Tải CSV toàn bộ trường</a></p><div class="json-toc"><a href="#json-table-0">Notification config</a> · <a href="#json-table-1">Từng stage: key và reward Free/Premium</a></div><h3 id="json-table-0">Notification config</h3><p class="json-note">scheduleTimeHours là trường cấu hình notification; không dùng nó làm duration event, thời điểm đã gửi, hoặc bằng chứng push đã được lên lịch.</p><div class="tablewrap"><table><thead><tr><th>Key</th><th>Priority</th><th>scheduleTimeHours</th><th>Title</th><th>Body</th><th>JSON / Pointer</th></tr></thead><tbody><tr><td>food_pass_not_purchased</td><td>2</td><td>1</td><td>:gift: Your New Food Pass is Here</td><td>:ant: Treat your colony to a fresh set of fun rewards starting today!</td><td><a href="Evidence/Assets/sharedassets0.assets_464.json">JSON gốc</a><small class="json-pointer">/notifications/5</small></td></tr><tr><td>food_pass_ending_soon</td><td>2</td><td>1</td><td>:alarm_clock: Food Pass is Ending Soon!</td><td>:alarm_clock: Almost out of time! Pop back in to finish your pass and grab your goodies.</td><td><a href="Evidence/Assets/sharedassets0.assets_464.json">JSON gốc</a><small class="json-pointer">/notifications/6</small></td></tr></tbody></table></div><h3 id="json-table-1">Từng stage: key và reward Free/Premium</h3><p class="json-note">Mỗi reward được lấy đúng từ listItemFree/listItemPremium. Các hằng số duration/unlock/Bonus Bank đến từ native, không nằm trong bảng JSON stage này.</p><div class="tablewrap"><table><thead><tr><th>Stage ID</th><th>Key yêu cầu</th><th>Free</th><th>Premium</th><th>JSON / Pointer</th></tr></thead><tbody><tr><td>0</td><td>0</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 15</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="18" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_250.png" target="_blank" title="icon_buy_Pre_lv00_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_250.png" alt="Food Pass" loading="lazy"></a><span><b>Food Pass: 1</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/0</small></td></tr><tr><td>1</td><td>1</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/1</small></td></tr><tr><td>2</td><td>2</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/2</small></td></tr><tr><td>3</td><td>3</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 2</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/3</small></td></tr><tr><td>4</td><td>4</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 20</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/4</small></td></tr><tr><td>5</td><td>5</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 2</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/5</small></td></tr><tr><td>6</td><td>6</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 250</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/6</small></td></tr><tr><td>7</td><td>7</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/7</small></td></tr><tr><td>8</td><td>8</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 2</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/8</small></td></tr><tr><td>9</td><td>9</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 20</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/9</small></td></tr><tr><td>10</td><td>10</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/10</small></td></tr><tr><td>11</td><td>11</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 150</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 300</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/11</small></td></tr><tr><td>12</td><td>12</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/12</small></td></tr><tr><td>13</td><td>13</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 2</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/13</small></td></tr><tr><td>14</td><td>13</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/14</small></td></tr><tr><td>15</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/15</small></td></tr><tr><td>16</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 60</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/16</small></td></tr><tr><td>17</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 150</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="10" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a><span><b>UFO: 1</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/17</small></td></tr><tr><td>18</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 2</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/18</small></td></tr><tr><td>19</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 30</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/19</small></td></tr><tr><td>20</td><td>18</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 5</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/20</small></td></tr><tr><td>21</td><td>18</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="10" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a><span><b>UFO: 1</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/21</small></td></tr><tr><td>22</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 60</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/22</small></td></tr><tr><td>23</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 350</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/23</small></td></tr><tr><td>24</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 15</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 2</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/24</small></td></tr><tr><td>25</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/25</small></td></tr><tr><td>26</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 40</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/26</small></td></tr><tr><td>27</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 60</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/27</small></td></tr><tr><td>28</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 2</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/28</small></td></tr><tr><td>29</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/29</small></td></tr><tr><td>30</td><td>25</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 300</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 15</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 1000</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 2</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 2</b></span></div><div class="reward-entry" data-reward-type="10" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a><span><b>UFO: 2</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 40</b></span></div></div></td><td><a href="Evidence/Assets/sharedassets1.assets_2118.json">JSON gốc</a><small class="json-pointer">/stages/30</small></td></tr></tbody></table></div></section><div class="stats"><article><strong>35</strong><span>level mở mặc định native</span></article><article><strong>30 ngày</strong><span>2.592.000 giây</span></article><article><strong>10 key</strong><span>KeyRequireUnlockBonusBank</span></article><article><strong>125 coin</strong><span>BonusBankCoinReward</span></article></div><p>Native static fields còn có TargetBonusBankCoin = 5.000. Đây là các giá trị mặc định trong binary; không tự diễn giải 125 coin là toàn bộ thưởng ngân hàng hoặc 10 key là chi phí của mọi stage. Điều kiện claim cụ thể nằm trong CanClaimBonusBank và cấu hình stage.</p><div class="flow"><span>Chơi main / thu key</span><b>→</b><span>Mở stage</span><b>→</b><span>Claim Free hoặc Premium</span><b>→</b><span>Đủ điều kiện Bonus Bank</span><b>→</b><span>Hết hạn → finish / reset</span></div><div class="tablewrap"><table><thead><tr><th>Thành phần</th><th>Cách lưu / xử lý</th><th>Nguồn</th></tr></thead><tbody><tr><td>Hai nhánh thưởng</td><td>listBattlePassFreeCollected và listBattlePassPremiumCollected tách riêng</td><td><a href="Evidence/Classes/1646.cs">WorkSpace.BattlePassManager</a></td></tr><tr><td>Premium</td><td>isBattlePassPremiumUnlocked là trạng thái riêng</td><td><a href="Evidence/Classes/198.cs">Vigasoft.GameServices.SavedGame.BattlePassData</a> · <a href="Evidence/Classes/1857.cs">WorkSpace.BattlePassData</a></td></tr><tr><td>Timer</td><td>DayStart được đọc/lưu; StartTime cộng 2.592.000 giây</td><td><a href="Evidence/Native/0205f550_WorkSpace_BattlePassManager__StartTime_1f5f550.c">BattlePassManager__StartTime</a></td></tr><tr><td>Rollover</td><td>IsExpired, CanResetSeason, ResetSeason, HaveCollectedAllReward</td><td><a href="Evidence/Classes/1646.cs">WorkSpace.BattlePassManager</a></td></tr><tr><td>Hằng số</td><td>10 / 125 / 5.000 / 35 và địa chỉ ELF</td><td><a href="Data/native-constants.json">Bản giải mã hằng số</a></td></tr></tbody></table></div><h2>Bảng thưởng Food Pass đã giải nghĩa</h2><p>Có 31 entry: ID 0–30. Entry ID 0 là mốc mở đầu; 30 mốc tiến trình còn lại có tổng keyCount = 400. Chỉ coi tổng này là nhu cầu cộng dồn khi đối chiếu đúng logic tiêu key mỗi stage; không nhầm ID 0 thành màn 1.</p><div class="tablewrap"><table><thead><tr><th>Stage ID</th><th>KeyCount local</th><th>Free</th><th>Premium</th></tr></thead><tbody><tr><td>0</td><td>0</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 15</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="18" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_250.png" target="_blank" title="icon_buy_Pre_lv00_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_250.png" alt="Food Pass" loading="lazy"></a><span><b>Food Pass: 1</b></span></div></div></td></tr><tr><td>1</td><td>1</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td></tr><tr><td>2</td><td>2</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td></tr><tr><td>3</td><td>3</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 2</b></span></div></div></td></tr><tr><td>4</td><td>4</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 20</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td></tr><tr><td>5</td><td>5</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 2</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td></tr><tr><td>6</td><td>6</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 100</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 250</b></span></div></div></td></tr><tr><td>7</td><td>7</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td></tr><tr><td>8</td><td>8</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 2</b></span></div></div></td></tr><tr><td>9</td><td>9</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 20</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td></tr><tr><td>10</td><td>10</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td></tr><tr><td>11</td><td>11</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 150</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 300</b></span></div></div></td></tr><tr><td>12</td><td>12</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td></tr><tr><td>13</td><td>13</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 2</b></span></div></div></td></tr><tr><td>14</td><td>13</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div></div></td></tr><tr><td>15</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td></tr><tr><td>16</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 60</b></span></div></div></td></tr><tr><td>17</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 150</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="10" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a><span><b>UFO: 1</b></span></div></div></td></tr><tr><td>18</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 30</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 2</b></span></div></div></td></tr><tr><td>19</td><td>15</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 30</b></span></div></div></td></tr><tr><td>20</td><td>18</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 5</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 20</b></span></div></div></td></tr><tr><td>21</td><td>18</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="10" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a><span><b>UFO: 1</b></span></div></div></td></tr><tr><td>22</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 60</b></span></div></div></td></tr><tr><td>23</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 350</b></span></div></div></td></tr><tr><td>24</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 15</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 2</b></span></div></div></td></tr><tr><td>25</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 400</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td></tr><tr><td>26</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 40</b></span></div></div></td></tr><tr><td>27</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 200</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 60</b></span></div></div></td></tr><tr><td>28</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 10</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 2</b></span></div></div></td></tr><tr><td>29</td><td>20</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="3" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a><span><b>Mạng vô hạn: 45</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div></div></td></tr><tr><td>30</td><td>25</td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 300</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 1</b></span></div><div class="reward-entry" data-reward-type="9" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a><span><b>Cherry Pick: 1</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 1</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 15</b></span></div></div></td><td><div class="reward-list"><div class="reward-entry" data-reward-type="1" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a><span><b>Coin: 1000</b></span></div><div class="reward-entry" data-reward-type="8" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a><span><b>Add Slot: 2</b></span></div><div class="reward-entry" data-reward-type="11" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a><span><b>Gun Blaster: 2</b></span></div><div class="reward-entry" data-reward-type="10" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a><span><b>UFO: 2</b></span></div><div class="reward-entry" data-reward-type="17" data-reward-visual=""><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a><span><b>X2 Speed: 40</b></span></div></div></td></tr></tbody></table></div><div class="tablewrap"><table><thead><tr><th>Loại</th><th>Tổng Free trong cấu hình</th><th>Tổng Premium trong cấu hình</th></tr></thead><tbody><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_268.png" target="_blank" title="icon_coin_pack_01"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_268.png" alt="Coin" loading="lazy"></a>Coin</td><td>2500</td><td>4300</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_304.png" target="_blank" title="icon_life_infinity_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_304.png" alt="Mạng vô hạn" loading="lazy"></a>Mạng vô hạn</td><td>280</td><td>330</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_246.png" target="_blank" title="icon_booster_add_slot_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_246.png" alt="Add Slot" loading="lazy"></a>Slot booster</td><td>5</td><td>9</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_259.png" target="_blank" title="icon_booster_Cherry_Pick_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_259.png" alt="Cherry Pick" loading="lazy"></a>Cherry Pick</td><td>5</td><td>9</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_286.png" target="_blank" title="icon_booster_minigun_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_286.png" alt="Gun Blaster" loading="lazy"></a>Gun</td><td>4</td><td>10</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_318.png" target="_blank" title="icon_x2_speed 1"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_318.png" alt="X2 Speed" loading="lazy"></a>X2 Speed</td><td>75</td><td>200</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_254.png" target="_blank" title="icon_booster_UFO_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_254.png" alt="UFO" loading="lazy"></a>UFO</td><td>0</td><td>4</td></tr><tr><td><a class="reward-image-link" href="Images/Assets/sharedassets0.assets_250.png" target="_blank" title="icon_buy_Pre_lv00_big"><img class="reward-icon" src="Images/Assets/sharedassets0.assets_250.png" alt="Food Pass" loading="lazy"></a>Battle Pass</td><td>0</td><td>1</td></tr></tbody></table></div><p>Tổng trên cộng các entry, chưa cộng Bonus Bank. Với reward thời lượng, con số giữ theo đơn vị cấu hình; Avatar/Frame là ID, không phải số lượng. Premium là nhánh thưởng bổ sung, chưa phải tổng giá trị một người mua nhận được.</p><p><a href="Evidence/Assets/sharedassets1.assets_2118.json">BattlePassData</a></p><h2>Stage đóng gói</h2><p><a href="Evidence/Assets/sharedassets1.assets_2118.json">BattlePassData</a> · ID 0–30; bảng giải nghĩa ở trên.</p><h2>Phân tích thiết kế</h2><p>Nhánh miễn phí tạo tiến trình cho toàn bộ người chơi, nhánh Premium mở một lớp giá trị trả tiền trên cùng hành trình. Bonus Bank tạo mục tiêu sau các mốc chính. Timer bắt đầu từ DayStart cho thấy cần kiểm tra nhịp mùa cá nhân trên UI, không mặc định đồng bộ với tháng leaderboard.</p><h2>Asset và logic gốc</h2><a href="Evidence/Assets/sharedassets1.assets_2118.json">BattlePassData</a><p><a href="Evidence/Native/0205b84c_WorkSpace_BattlePassManager__CanClaimBonusBank_1f5b84c.c">BattlePassManager__CanClaimBonusBank</a> · <a href="Evidence/Native/0205c844_WorkSpace_BattlePassManager__ResetSeason_1f5c844.c">BattlePassManager__ResetSeason</a></p><details class="config"><summary><a href="Evidence/Assets/sharedassets1.assets_2118.json">BattlePassData</a></summary><pre>{
+  &quot;m_GameObject&quot;: {
+    &quot;m_FileID&quot;: 0,
+    &quot;m_PathID&quot;: 0
+  },
+  &quot;m_Enabled&quot;: 1,
+  &quot;m_Script&quot;: {
+    &quot;m_FileID&quot;: 16777216,
+    &quot;m_PathID&quot;: 17565745152
+  },
+  &quot;m_Name&quot;: &quot;BattlePassData&quot;,
+  &quot;stages&quot;: [
+    {
+      &quot;levelID&quot;: 0,
+      &quot;keyCount&quot;: 0,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 15
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 18,
+          &quot;amount&quot;: 1
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 1,
+      &quot;keyCount&quot;: 1,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 100
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 2,
+      &quot;keyCount&quot;: 2,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 10
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 20
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 3,
+      &quot;keyCount&quot;: 3,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 2
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 4,
+      &quot;keyCount&quot;: 4,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 20
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 30
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 5,
+      &quot;keyCount&quot;: 5,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 100
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 2
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 10
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 6,
+      &quot;keyCount&quot;: 6,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 100
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 250
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 7,
+      &quot;keyCount&quot;: 7,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 10
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 20
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 8,
+      &quot;keyCount&quot;: 8,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 2
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 9,
+      &quot;keyCount&quot;: 9,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 20
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 45
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 10,
+      &quot;keyCount&quot;: 10,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 400
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 20
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 11,
+      &quot;keyCount&quot;: 11,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 150
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 300
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 12,
+      &quot;keyCount&quot;: 12,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 30
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 45
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 13,
+      &quot;keyCount&quot;: 13,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 2
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 14,
+      &quot;keyCount&quot;: 13,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 400
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 15,
+      &quot;keyCount&quot;: 15,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 400
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 30
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 16,
+      &quot;keyCount&quot;: 15,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 30
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 60
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 17,
+      &quot;keyCount&quot;: 15,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 150
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 10,
+          &quot;amount&quot;: 1
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 18,
+      &quot;keyCount&quot;: 15,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 30
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 2
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 19,
+      &quot;keyCount&quot;: 15,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 30
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 20,
+      &quot;keyCount&quot;: 18,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 5
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 400
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 20
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 21,
+      &quot;keyCount&quot;: 18,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 10,
+          &quot;amount&quot;: 1
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 22,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 45
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 60
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 23,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 350
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 24,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 15
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 2
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 25,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 10
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 400
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 26,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 45
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 40
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 27,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 200
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 60
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 28,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 10
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 2
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 29,
+      &quot;keyCount&quot;: 20,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 3,
+          &quot;amount&quot;: 45
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        }
+      ]
+    },
+    {
+      &quot;levelID&quot;: 30,
+      &quot;keyCount&quot;: 25,
+      &quot;listItemFree&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 300
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 9,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 1
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 15
+        }
+      ],
+      &quot;listItemPremium&quot;: [
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 1,
+          &quot;amount&quot;: 1000
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 8,
+          &quot;amount&quot;: 2
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 11,
+          &quot;amount&quot;: 2
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 10,
+          &quot;amount&quot;: 2
+        },
+        {
+          &quot;rewardVisualId&quot;: &quot;&quot;,
+          &quot;rewardType&quot;: 17,
+          &quot;amount&quot;: 40
+        }
+      ]
+    }
+  ]
+}</pre></details><div class="gallery"><figure><img src="Images/UI/sharedassets1.assets_1264.png" alt="popup_pack_Food_Pass" loading="lazy"><figcaption>popup_pack_Food_Pass</figcaption></figure><figure><img src="Images/UI/sharedassets2.assets_826.png" alt="key_Olive" loading="lazy"><figcaption>key_Olive</figcaption></figure></div><h2>Bonus Bank: điều kiện claim trong native</h2><p>CanClaimBonusBank kiểm tra progress đạt TargetBonusBankCoin, chưa claimed và Premium đã mở. Khi current stage đã tới phần tử cuối của stage array, hàm đặt progress bằng target trước khi kiểm tra. Do đó Bonus Bank gắn với Premium và trạng thái hoàn pass; 125 coin là hằng số tăng thưởng, không phải toàn bộ giá trị ngân hàng.</p><h2>Ảnh ticket, chest và panel Food Pass</h2><div class="gallery"><figure><a href="Images/Assets/sharedassets1.assets_876.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_876.png" alt="icon_chest_Pre_Lv05-10" loading="lazy"></a><figcaption>icon_chest_Pre_Lv05-10</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_911.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_911.png" alt="progress_bar_bonus_coin_01" loading="lazy"></a><figcaption>progress_bar_bonus_coin_01</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_954.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_954.png" alt="icon_ticket_spin_big" loading="lazy"></a><figcaption>icon_ticket_spin_big</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_983.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_983.png" alt="progress_bar_bonus_coin_02" loading="lazy"></a><figcaption>progress_bar_bonus_coin_02</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1024.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1024.png" alt="ticket_premium" loading="lazy"></a><figcaption>ticket_premium</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1099.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1099.png" alt="icon_chest_Pre_Lv15-20" loading="lazy"></a><figcaption>icon_chest_Pre_Lv15-20</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1130.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1130.png" alt="ticket_premium" loading="lazy"></a><figcaption>ticket_premium</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1189.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1189.png" alt="currency_ticket_spin" loading="lazy"></a><figcaption>currency_ticket_spin</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1198.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1198.png" alt="icon_chest_Free_lv05-25" loading="lazy"></a><figcaption>icon_chest_Free_lv05-25</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1221.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1221.png" alt="icon_chest_Pre_Lv25" loading="lazy"></a><figcaption>icon_chest_Pre_Lv25</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1264.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1264.png" alt="popup_pack_Food_Pass" loading="lazy"></a><figcaption>popup_pack_Food_Pass</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1320.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1320.png" alt="icon_chest_Pre_Lv30" loading="lazy"></a><figcaption>icon_chest_Pre_Lv30</figcaption></figure><figure><a href="Images/Assets/sharedassets1.assets_1369.png" target="_blank"><img src="Images/Assets/sharedassets1.assets_1369.png" alt="ticket_Free" loading="lazy"></a><figcaption>ticket_Free</figcaption></figure></div><footer>Phân tích bản build 0.65 do người dùng cung cấp. Cấu hình đóng gói có thể khác remote đang phát hành. Ảnh là asset trích từ APK, không phải ảnh chụp gameplay. Mọi nhận định về tác động retention/doanh thu là phân tích thiết kế, chưa phải kết quả A/B đo được.</footer></main><script src="report.js"></script><script src="table-images.js"></script></body></html>

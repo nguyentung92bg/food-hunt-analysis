@@ -1,0 +1,222 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 11794382848
+  },
+  "m_Name": "ProfileFrameConfig",
+  "profileFrameInfos": [
+    {
+      "id": 0,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 5,
+        "m_PathID": 240
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 1,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 1,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1026
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 10,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 2,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1197
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 50,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 3,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1289
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 100,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 4,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1325
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 150,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 5,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 874
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 200,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 6,
+      "profileVisualType": 0,
+      "profileCollectType": 0,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1090
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 300,
+      "coinUnlockAmount": 0,
+      "eventName": ""
+    },
+    {
+      "id": 7,
+      "profileVisualType": 1,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1276
+      },
+      "skeleton": {
+        "m_FileID": 5,
+        "m_PathID": 425
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Halloween Collection 2026"
+    },
+    {
+      "id": 8,
+      "profileVisualType": 1,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1084
+      },
+      "skeleton": {
+        "m_FileID": 5,
+        "m_PathID": 423
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Halloween Collection 2026"
+    },
+    {
+      "id": 9,
+      "profileVisualType": 0,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 5,
+        "m_PathID": 270
+      },
+      "skeleton": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Special Reward"
+    },
+    {
+      "id": 10,
+      "profileVisualType": 1,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 1002
+      },
+      "skeleton": {
+        "m_FileID": 5,
+        "m_PathID": 427
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Thanks Giving 2026"
+    },
+    {
+      "id": 11,
+      "profileVisualType": 1,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "skeleton": {
+        "m_FileID": 5,
+        "m_PathID": 419
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Christmas Collection 2026"
+    },
+    {
+      "id": 12,
+      "profileVisualType": 1,
+      "profileCollectType": 3,
+      "sprite": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "skeleton": {
+        "m_FileID": 5,
+        "m_PathID": 421
+      },
+      "levelUnlockID": 0,
+      "coinUnlockAmount": 0,
+      "eventName": "Christmas Collection 2026"
+    }
+  ]
+}

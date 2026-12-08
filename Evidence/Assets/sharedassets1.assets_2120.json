@@ -1,0 +1,193 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 32380026880
+  },
+  "m_Name": "LeaderboardConfig",
+  "unlockCompletedLevel": 29,
+  "listLimit": 1000,
+  "snapshotRefreshSeconds": 900.0,
+  "minimumRefreshSeconds": 5.0,
+  "playerNameMaxCharacters": 12,
+  "seasonBreakHours": 4.0,
+  "worldRewards": [
+    {
+      "rewards": [
+        {
+          "rewardType": 1,
+          "rewardVisualId": "",
+          "rewardValue": 5000.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 8,
+          "rewardVisualId": "",
+          "rewardValue": 3.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 9,
+          "rewardVisualId": "",
+          "rewardValue": 3.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 11,
+          "rewardVisualId": "",
+          "rewardValue": 3.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 10,
+          "rewardVisualId": "",
+          "rewardValue": 3.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 1,
+          "rewardVisualId": "",
+          "rewardValue": 3000.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 8,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 9,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 11,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 1,
+          "rewardVisualId": "",
+          "rewardValue": 2000.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 8,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 9,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 11,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 11,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 10,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 9,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        },
+        {
+          "rewardType": 11,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 9,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 8,
+          "rewardVisualId": "",
+          "rewardValue": 2.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 11,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 9,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        }
+      ]
+    },
+    {
+      "rewards": [
+        {
+          "rewardType": 8,
+          "rewardVisualId": "",
+          "rewardValue": 1.0,
+          "showValue": 1
+        }
+      ]
+    }
+  ],
+  "countryRewards": []
+}

@@ -1,0 +1,43 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 42295361536
+  },
+  "m_Name": "ThanksGivingAllPack",
+  "key": 38,
+  "keyFake": 0,
+  "justBuyOneTime": 0,
+  "rewards": {
+    "keys": [
+      7,
+      14,
+      5,
+      6,
+      9,
+      2,
+      13,
+      4,
+      10
+    ],
+    "values": [
+      5,
+      10,
+      5,
+      5,
+      5,
+      2000,
+      25,
+      1440,
+      60
+    ]
+  },
+  "levelShow": 25,
+  "permanentShow": 0,
+  "timeMode": 0,
+  "offerShowDuration": 0.0
+}

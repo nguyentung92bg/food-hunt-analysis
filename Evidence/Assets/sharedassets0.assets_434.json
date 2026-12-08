@@ -1,0 +1,17 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 30500978688
+  },
+  "m_Name": "GameConfig",
+  "LINK_REMOTE_LEVEL": "https://foodhunt.b-cdn.net",
+  "freeCoinCd": 8.0,
+  "freeCoinValue": 100,
+  "winStreakUnlockLevel": 55,
+  "profileNameMaxChar": 12
+}

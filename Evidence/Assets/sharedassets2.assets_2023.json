@@ -1,0 +1,548 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 872415232
+  },
+  "m_Name": "BoxConfig",
+  "boxLocalScale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  },
+  "delayCombinePick": 0.05000000074505806,
+  "activeColCenter": {
+    "x": 0.0,
+    "y": 0.44999998807907104,
+    "z": 0.0
+  },
+  "activeColSize": {
+    "x": 1.5,
+    "y": 0.8999999761581421,
+    "z": 2.0
+  },
+  "inactiveColCenter": {
+    "x": 0.0,
+    "y": 0.20000000298023224,
+    "z": 0.0
+  },
+  "inactiveColSize": {
+    "x": 1.5,
+    "y": 0.30000001192092896,
+    "z": 1.5
+  },
+  "boxQueuePosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "activePosition": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "frozenPosition": {
+    "x": 0.0,
+    "y": 0.25,
+    "z": 0.0
+  },
+  "inActiveTextOpacity": 0.328000009059906,
+  "jumpToQueuePower": 2.0,
+  "jumpToQueueDuration": 0.20000000298023224,
+  "jumpToQueueCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "jumpToQueueDelay": 0.10000000149011612,
+  "jumpQueueHeadEpsilonSqr": 9.999999747378752e-05,
+  "boxCellJumpToQueuePower": 2.0,
+  "boxCellJumpToQueueSpeed": 20.0,
+  "boxCellJumpToQueueCount": 1,
+  "boxCellJumpToQueueCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 2.0,
+        "outSlope": 2.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "curseActive": {
+    "m_FileID": 0,
+    "m_PathID": 916
+  },
+  "curseActiveLeft": {
+    "m_FileID": 0,
+    "m_PathID": 887
+  },
+  "curseActiveRight": {
+    "m_FileID": 0,
+    "m_PathID": 815
+  },
+  "curseActiveBoth": {
+    "m_FileID": 0,
+    "m_PathID": 878
+  },
+  "curseInactive": {
+    "m_FileID": 0,
+    "m_PathID": 1022
+  },
+  "curseInactiveLeft": {
+    "m_FileID": 0,
+    "m_PathID": 812
+  },
+  "curseInactiveRight": {
+    "m_FileID": 0,
+    "m_PathID": 944
+  },
+  "curseInactiveBoth": {
+    "m_FileID": 0,
+    "m_PathID": 847
+  },
+  "cursedSprite": {
+    "m_FileID": 0,
+    "m_PathID": 863
+  },
+  "delayRefreshFromRelocate": 0.10000000149011612,
+  "specialStates": {
+    "keys": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "values": [
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 988
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 912
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 894
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 884
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1031
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1021
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 933
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1005
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 821
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 978
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1075
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 873
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1062
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1059
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 929
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1029
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1047
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1074
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1015
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 844
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1052
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 882
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1046
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1007
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 829
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 945
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 871
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 908
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 959
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 949
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 970
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1055
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 943
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 920
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 962
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1052
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 882
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1031
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1021
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 933
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 1005
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      },
+      {
+        "items": [
+          {
+            "m_FileID": 0,
+            "m_PathID": 1052
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 882
+          },
+          {
+            "m_FileID": 0,
+            "m_PathID": 941
+          }
+        ]
+      }
+    ]
+  },
+  "sbJumpInterval": 0.20000000298023224,
+  "sbJumpToSpecialPower": 1.5,
+  "sbJumpToSpecialDuration": 0.30000001192092896,
+  "sbJumpToSpecialCurve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 3.151280403137207,
+        "outSlope": 3.151280403137207,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.035175878554582596
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "sbIntervalDuration": 0.5,
+  "knifeUiMoveDuration": 0.6000000238418579,
+  "knifeUiScale": 1.0,
+  "knifeUiRotate": {
+    "x": 0.0,
+    "y": 90.0,
+    "z": -135.0
+  },
+  "knifeUiRotateDuration": 0.20000000298023224
+}

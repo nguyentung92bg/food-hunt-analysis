@@ -1,0 +1,41 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 3707764736
+  },
+  "m_Name": "SpeedBuffHoldTutorial",
+  "id": "SpeedBuffHoldTutorial",
+  "backgroundOpacity": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.5882353186607361
+  },
+  "focusSize": {
+    "x": 2000.0,
+    "y": 1500.0
+  },
+  "focusOffset": {
+    "x": 0.0,
+    "y": -200.0
+  },
+  "focusShape": {
+    "m_FileID": 0,
+    "m_PathID": 2305
+  },
+  "handAnim": 1,
+  "handOffset": {
+    "x": 320.0,
+    "y": 0.0
+  },
+  "handScale": {
+    "x": 1.0,
+    "y": 1.0,
+    "z": 1.0
+  }
+}

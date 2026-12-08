@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 33185333248
+  },
+  "m_Name": "SpiderFollowerConfig",
+  "skeletonDataAsset": {
+    "m_FileID": 0,
+    "m_PathID": 1974
+  },
+  "skeletonMaterial": {
+    "m_FileID": 5,
+    "m_PathID": 29
+  },
+  "skeletonColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "startingLoop": 0,
+  "timeScale": 1.0,
+  "unscaledTime": 0,
+  "freeze": 0,
+  "raycastTarget": 0,
+  "maskable": 1,
+  "initOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "initRotation": {
+    "x": 90.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "localScale": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "unitScale": {
+    "x": 0.003000000026077032,
+    "y": 0.003000000026077032,
+    "z": 0.003000000026077032
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 42295361536
+  },
+  "m_Name": "StarterPack",
+  "key": 9,
+  "keyFake": 0,
+  "justBuyOneTime": 0,
+  "rewards": {
+    "keys": [
+      2,
+      4,
+      10
+    ],
+    "values": [
+      2000,
+      30,
+      30
+    ]
+  },
+  "levelShow": 11,
+  "permanentShow": 0,
+  "timeMode": 2,
+  "offerShowDuration": 24.0
+}

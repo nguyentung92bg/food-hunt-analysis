@@ -1,0 +1,114 @@
+[
+  {
+    "tab": "Home",
+    "tables": 4,
+    "rows": 65,
+    "sources": 4,
+    "json": "Data/Tabs/Home.json",
+    "csv": "Data/Tabs/Home.csv"
+  },
+  {
+    "tab": "Levels",
+    "tables": 4,
+    "rows": 2223,
+    "sources": 2204,
+    "json": "Data/Tabs/Levels.json",
+    "csv": "Data/Tabs/Levels.csv"
+  },
+  {
+    "tab": "Items",
+    "tables": 15,
+    "rows": 127,
+    "sources": 15,
+    "json": "Data/Tabs/Items.json",
+    "csv": "Data/Tabs/Items.csv"
+  },
+  {
+    "tab": "Boosters",
+    "tables": 7,
+    "rows": 58,
+    "sources": 7,
+    "json": "Data/Tabs/Boosters.json",
+    "csv": "Data/Tabs/Boosters.csv"
+  },
+  {
+    "tab": "Economy",
+    "tables": 4,
+    "rows": 19,
+    "sources": 4,
+    "json": "Data/Tabs/Economy.json",
+    "csv": "Data/Tabs/Economy.csv"
+  },
+  {
+    "tab": "Ads",
+    "tables": 5,
+    "rows": 39,
+    "sources": 3,
+    "json": "Data/Tabs/Ads.json",
+    "csv": "Data/Tabs/Ads.csv"
+  },
+  {
+    "tab": "Events",
+    "tables": 3,
+    "rows": 27,
+    "sources": 18,
+    "json": "Data/Tabs/Events.json",
+    "csv": "Data/Tabs/Events.csv"
+  },
+  {
+    "tab": "FoodRush",
+    "tables": 3,
+    "rows": 22,
+    "sources": 3,
+    "json": "Data/Tabs/FoodRush.json",
+    "csv": "Data/Tabs/FoodRush.csv"
+  },
+  {
+    "tab": "FoodPass",
+    "tables": 2,
+    "rows": 33,
+    "sources": 2,
+    "json": "Data/Tabs/FoodPass.json",
+    "csv": "Data/Tabs/FoodPass.csv"
+  },
+  {
+    "tab": "Collection",
+    "tables": 41,
+    "rows": 220,
+    "sources": 83,
+    "json": "Data/Tabs/Collection.json",
+    "csv": "Data/Tabs/Collection.csv"
+  },
+  {
+    "tab": "LuckySpin",
+    "tables": 10,
+    "rows": 79,
+    "sources": 5,
+    "json": "Data/Tabs/LuckySpin.json",
+    "csv": "Data/Tabs/LuckySpin.csv"
+  },
+  {
+    "tab": "Daily",
+    "tables": 6,
+    "rows": 69,
+    "sources": 5,
+    "json": "Data/Tabs/Daily.json",
+    "csv": "Data/Tabs/Daily.csv"
+  },
+  {
+    "tab": "Leaderboard",
+    "tables": 4,
+    "rows": 19,
+    "sources": 2,
+    "json": "Data/Tabs/Leaderboard.json",
+    "csv": "Data/Tabs/Leaderboard.csv"
+  },
+  {
+    "tab": "Analytics",
+    "tables": 6,
+    "rows": 80,
+    "sources": 4,
+    "json": "Data/Tabs/Analytics.json",
+    "csv": "Data/Tabs/Analytics.csv"
+  }
+]

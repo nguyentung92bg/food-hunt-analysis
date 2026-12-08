@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 15602810880
+  },
+  "m_Name": "SpeedUpPack1",
+  "key": 34,
+  "keyFake": 0,
+  "justBuyOneTime": 0,
+  "rewards": {
+    "keys": [
+      12
+    ],
+    "values": [
+      7
+    ]
+  },
+  "versionPack": 1,
+  "levelShow": 80,
+  "permanentShow": 0,
+  "startTime": "2026-11-18T00:00:00.0000000",
+  "endTime": "2026-11-30T00:00:00.0000000"
+}

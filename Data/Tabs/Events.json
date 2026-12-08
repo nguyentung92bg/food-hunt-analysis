@@ -1,0 +1,1005 @@
+{
+  "tab": "Events",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/resources.assets_2535.json",
+    "Evidence/Assets/resources.assets_2488.json",
+    "Evidence/Assets/resources.assets_2495.json",
+    "Evidence/Assets/resources.assets_2496.json",
+    "Evidence/Assets/resources.assets_2497.json",
+    "Evidence/Assets/resources.assets_2498.json",
+    "Evidence/Assets/resources.assets_2499.json",
+    "Evidence/Assets/resources.assets_2503.json",
+    "Evidence/Assets/resources.assets_2504.json",
+    "Evidence/Assets/resources.assets_2505.json",
+    "Evidence/Assets/resources.assets_2506.json",
+    "Evidence/Assets/resources.assets_2507.json",
+    "Evidence/Assets/resources.assets_2508.json",
+    "Evidence/Assets/resources.assets_2509.json",
+    "Evidence/Assets/resources.assets_2513.json",
+    "Evidence/Assets/resources.assets_2514.json",
+    "Evidence/Assets/resources.assets_2515.json",
+    "Evidence/Assets/resources.assets_2516.json"
+  ],
+  "tables": [
+    {
+      "title": "cardCollectionLiveOps — từng trường trong JSON lồng",
+      "columns": [
+        "Field",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "season",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22/value",
+          "embeddedJsonPath": "/season",
+          "raw": 0
+        },
+        {
+          "values": [
+            "levelShow",
+            41
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22/value",
+          "embeddedJsonPath": "/levelShow",
+          "raw": 41
+        },
+        {
+          "values": [
+            "startTime",
+            "2026-11-20T00:00:00Z"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22/value",
+          "embeddedJsonPath": "/startTime",
+          "raw": "2026-11-20T00:00:00Z"
+        },
+        {
+          "values": [
+            "endTime",
+            "2026-12-30T00:00:00Z"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22/value",
+          "embeddedJsonPath": "/endTime",
+          "raw": "2026-12-30T00:00:00Z"
+        },
+        {
+          "values": [
+            "useDeepLink",
+            false
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22/value",
+          "embeddedJsonPath": "/useDeepLink",
+          "raw": false
+        },
+        {
+          "values": [
+            "deepLinkURL",
+            "foodhunt://event/christmas"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22/value",
+          "embeddedJsonPath": "/deepLinkURL",
+          "raw": "foodhunt://event/christmas"
+        }
+      ],
+      "note": "JSON này là default đóng gói, chưa phải payload vừa fetch."
+    },
+    {
+      "title": "speedUpPack — từng trường trong JSON lồng",
+      "columns": [
+        "Field",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "versionPack",
+            1
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/21/value",
+          "embeddedJsonPath": "/versionPack",
+          "raw": 1
+        },
+        {
+          "values": [
+            "levelShow",
+            80
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/21/value",
+          "embeddedJsonPath": "/levelShow",
+          "raw": 80
+        },
+        {
+          "values": [
+            "startTime",
+            "2026-11-18T00:00:00Z"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/21/value",
+          "embeddedJsonPath": "/startTime",
+          "raw": "2026-11-18T00:00:00Z"
+        },
+        {
+          "values": [
+            "endTime",
+            "2026-11-30T00:00:00Z"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/21/value",
+          "embeddedJsonPath": "/endTime",
+          "raw": "2026-11-30T00:00:00Z"
+        }
+      ],
+      "note": "JSON này là default đóng gói, chưa phải payload vừa fetch."
+    },
+    {
+      "title": "Điều kiện pack/offer trong asset",
+      "columns": [
+        "Tên config",
+        "Product key",
+        "levelShow",
+        "timeMode",
+        "offerShowDuration",
+        "versionPack",
+        "startTime",
+        "endTime"
+      ],
+      "rows": [
+        {
+          "values": [
+            "BattlePass",
+            23,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2488.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "BattlePass",
+            "key": 23,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                8
+              ],
+              "values": [
+                8
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "InfinityOffer",
+            22,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2495.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "InfinityOffer",
+            "key": 22,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                4,
+                10
+              ],
+              "values": [
+                90000,
+                20,
+                20,
+                20,
+                20,
+                1440,
+                400
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "MasterOffer",
+            21,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2496.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "MasterOffer",
+            "key": 21,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                4,
+                10
+              ],
+              "values": [
+                35000,
+                12,
+                12,
+                12,
+                12,
+                1440,
+                200
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "PremiumOffer",
+            19,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2497.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "PremiumOffer",
+            "key": 19,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                4,
+                10
+              ],
+              "values": [
+                4000,
+                4,
+                4,
+                4,
+                4,
+                60,
+                30
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "SpecialOffer",
+            18,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2498.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "SpecialOffer",
+            "key": 18,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                4,
+                10
+              ],
+              "values": [
+                2000,
+                1,
+                1,
+                1,
+                1,
+                30,
+                20
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "UltimateOffer",
+            20,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2499.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "UltimateOffer",
+            "key": 20,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                7,
+                9,
+                4,
+                10
+              ],
+              "values": [
+                15000,
+                7,
+                7,
+                7,
+                7,
+                360,
+                100
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "NoAdsPack",
+            7,
+            0,
+            2,
+            24,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2503.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "NoAdsPack",
+            "key": 7,
+            "keyFake": 0,
+            "justBuyOneTime": 1,
+            "rewards": {
+              "keys": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7,
+                9,
+                10
+              ],
+              "values": [
+                1,
+                2000,
+                30,
+                2,
+                2,
+                2,
+                2,
+                30
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 2,
+            "offerShowDuration": 24
+          }
+        },
+        {
+          "values": [
+            "SpeedUpPack1",
+            34,
+            80,
+            null,
+            null,
+            1,
+            "2026-11-18T00:00:00.0000000",
+            "2026-11-30T00:00:00.0000000"
+          ],
+          "source": "Evidence/Assets/resources.assets_2504.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 15602810880
+            },
+            "m_Name": "SpeedUpPack1",
+            "key": 34,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                12
+              ],
+              "values": [
+                7
+              ]
+            },
+            "versionPack": 1,
+            "levelShow": 80,
+            "permanentShow": 0,
+            "startTime": "2026-11-18T00:00:00.0000000",
+            "endTime": "2026-11-30T00:00:00.0000000"
+          }
+        },
+        {
+          "values": [
+            "SpeedUpPack2",
+            35,
+            80,
+            null,
+            null,
+            1,
+            "2026-11-18T00:00:00.0000000",
+            "2026-11-30T00:00:00.0000000"
+          ],
+          "source": "Evidence/Assets/resources.assets_2505.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 15602810880
+            },
+            "m_Name": "SpeedUpPack2",
+            "key": 35,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                12,
+                2,
+                5,
+                6,
+                7,
+                9
+              ],
+              "values": [
+                30,
+                2000,
+                2,
+                2,
+                2,
+                2
+              ]
+            },
+            "versionPack": 1,
+            "levelShow": 80,
+            "permanentShow": 0,
+            "startTime": "2026-11-18T00:00:00.0000000",
+            "endTime": "2026-11-30T00:00:00.0000000"
+          }
+        },
+        {
+          "values": [
+            "StarterPack",
+            9,
+            11,
+            2,
+            24,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2506.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "StarterPack",
+            "key": 9,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                4,
+                10
+              ],
+              "values": [
+                2000,
+                30,
+                30
+              ]
+            },
+            "levelShow": 11,
+            "permanentShow": 0,
+            "timeMode": 2,
+            "offerShowDuration": 24
+          }
+        },
+        {
+          "values": [
+            "ThanksGiving1Pack",
+            36,
+            25,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2507.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "ThanksGiving1Pack",
+            "key": 36,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                13,
+                2,
+                4,
+                10
+              ],
+              "values": [
+                25,
+                2000,
+                1440,
+                60
+              ]
+            },
+            "levelShow": 25,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "ThanksGiving2Pack",
+            37,
+            25,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2508.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "ThanksGiving2Pack",
+            "key": 37,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                7,
+                14,
+                5,
+                6,
+                9
+              ],
+              "values": [
+                5,
+                10,
+                5,
+                5,
+                5
+              ]
+            },
+            "levelShow": 25,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "ThanksGivingAllPack",
+            38,
+            25,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2509.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "ThanksGivingAllPack",
+            "key": 38,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                7,
+                14,
+                5,
+                6,
+                9,
+                2,
+                13,
+                4,
+                10
+              ],
+              "values": [
+                5,
+                10,
+                5,
+                5,
+                5,
+                2000,
+                25,
+                1440,
+                60
+              ]
+            },
+            "levelShow": 25,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "KitPackHalloween",
+            30,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2513.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "KitPackHalloween",
+            "key": 30,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                10,
+                2
+              ],
+              "values": [
+                8,
+                2000
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "PickOneHalloween1",
+            31,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2514.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "PickOneHalloween1",
+            "key": 31,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                11
+              ],
+              "values": [
+                1000,
+                1,
+                1,
+                1
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "PickOneHalloween2",
+            32,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2515.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "PickOneHalloween2",
+            "key": 32,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                5,
+                6,
+                9,
+                11
+              ],
+              "values": [
+                2000,
+                1,
+                1,
+                1,
+                2
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        },
+        {
+          "values": [
+            "PickOneHalloween3",
+            33,
+            0,
+            0,
+            0,
+            null,
+            null,
+            null
+          ],
+          "source": "Evidence/Assets/resources.assets_2516.json",
+          "jsonPath": "",
+          "raw": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_Enabled": 1,
+            "m_Script": {
+              "m_FileID": 16777216,
+              "m_PathID": 42295361536
+            },
+            "m_Name": "PickOneHalloween3",
+            "key": 33,
+            "keyFake": 0,
+            "justBuyOneTime": 0,
+            "rewards": {
+              "keys": [
+                2,
+                10,
+                6,
+                9,
+                7,
+                11
+              ],
+              "values": [
+                3000,
+                12,
+                1,
+                1,
+                1,
+                3
+              ]
+            },
+            "levelShow": 0,
+            "permanentShow": 0,
+            "timeMode": 0,
+            "offerShowDuration": 0
+          }
+        }
+      ],
+      "note": "timeMode/duration giữ raw value khi chưa đối chiếu enum/đơn vị. Offer có trong APK không đồng nghĩa đang bật."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 11492392960
+  },
+  "m_Name": "RankListVisualConfig",
+  "pinnedTopPivotY": 1.0,
+  "pinnedBottomPivotY": 0.0,
+  "pinnedTopOffset": {
+    "x": 0.0,
+    "y": 5.0
+  },
+  "pinnedBottomOffset": {
+    "x": 0.0,
+    "y": -20.0
+  },
+  "userCardWidth": 1065.0
+}

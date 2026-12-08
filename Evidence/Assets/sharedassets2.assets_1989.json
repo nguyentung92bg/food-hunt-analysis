@@ -1,0 +1,58 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 40818966528
+  },
+  "m_Name": "WinStreakConfig",
+  "factorPixelBreak": 0.05000000074505806,
+  "delayAppear": 0.550000011920929,
+  "delayLoading": 0.5,
+  "delayFire": 0.5,
+  "delayBetweenFire": 0.0010000000474974513,
+  "delayDisappear": 1.100000023841858,
+  "speed": 30.0,
+  "curve": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      },
+      {
+        "time": 1.0,
+        "value": 1.0,
+        "inSlope": 1.0,
+        "outSlope": 1.0,
+        "weightedMode": 0,
+        "inWeight": 0.0,
+        "outWeight": 0.0
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 2,
+    "m_RotationOrder": 4
+  },
+  "shakeDuration": 0.07500000298023224,
+  "positionStrength": {
+    "x": 0.019999999552965164,
+    "y": 0.0,
+    "z": 0.019999999552965164
+  },
+  "rotationStrength": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  "vibrato": 25,
+  "randomness": 50.0,
+  "fadeOut": 1
+}

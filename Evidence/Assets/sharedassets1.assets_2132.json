@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 21642608640
+  },
+  "m_Name": "AlbumCard 3",
+  "cardId": "54",
+  "set": {
+    "m_FileID": 5,
+    "m_PathID": 459
+  },
+  "rarity": 4,
+  "isActive": 1,
+  "albumCardId": 3,
+  "cardName": "Garden Trip",
+  "artwork": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  }
+}

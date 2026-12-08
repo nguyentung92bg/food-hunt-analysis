@@ -1,0 +1,39 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 53016002560
+  },
+  "m_Name": "ProfileNameConfig",
+  "profileNameInfos": [
+    {
+      "id": 0,
+      "fontMat": {
+        "m_FileID": 0,
+        "m_PathID": 81
+      }
+    },
+    {
+      "id": 1,
+      "fontMat": {
+        "m_FileID": 0,
+        "m_PathID": 82
+      }
+    },
+    {
+      "id": 2,
+      "fontMat": {
+        "m_FileID": 0,
+        "m_PathID": 83
+      }
+    }
+  ],
+  "defaultNameFontMat": {
+    "m_FileID": 0,
+    "m_PathID": 82
+  }
+}

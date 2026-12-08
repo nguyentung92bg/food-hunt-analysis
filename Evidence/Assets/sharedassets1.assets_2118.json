@@ -1,0 +1,727 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 17565745152
+  },
+  "m_Name": "BattlePassData",
+  "stages": [
+    {
+      "levelID": 0,
+      "keyCount": 0,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 15
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 18,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "levelID": 1,
+      "keyCount": 1,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 100
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        }
+      ]
+    },
+    {
+      "levelID": 2,
+      "keyCount": 2,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 10
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "levelID": 3,
+      "keyCount": 3,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "levelID": 4,
+      "keyCount": 4,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 20
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "levelID": 5,
+      "keyCount": 5,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 100
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 2
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "levelID": 6,
+      "keyCount": 6,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 100
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 250
+        }
+      ]
+    },
+    {
+      "levelID": 7,
+      "keyCount": 7,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 10
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "levelID": 8,
+      "keyCount": 8,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "levelID": 9,
+      "keyCount": 9,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 20
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 45
+        }
+      ]
+    },
+    {
+      "levelID": 10,
+      "keyCount": 10,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 400
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "levelID": 11,
+      "keyCount": 11,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 150
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 300
+        }
+      ]
+    },
+    {
+      "levelID": 12,
+      "keyCount": 12,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 30
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 45
+        }
+      ]
+    },
+    {
+      "levelID": 13,
+      "keyCount": 13,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "levelID": 14,
+      "keyCount": 13,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 400
+        }
+      ]
+    },
+    {
+      "levelID": 15,
+      "keyCount": 15,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 400
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "levelID": 16,
+      "keyCount": 15,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 30
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "levelID": 17,
+      "keyCount": 15,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 150
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 10,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "levelID": 18,
+      "keyCount": 15,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 30
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "levelID": 19,
+      "keyCount": 15,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "levelID": 20,
+      "keyCount": 18,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 5
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 400
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "levelID": 21,
+      "keyCount": 18,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 10,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "levelID": 22,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 45
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "levelID": 23,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 350
+        }
+      ]
+    },
+    {
+      "levelID": 24,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 15
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "levelID": 25,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 10
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 400
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "levelID": 26,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 45
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "levelID": 27,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 200
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "levelID": 28,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 10
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "levelID": 29,
+      "keyCount": 20,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 3,
+          "amount": 45
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "levelID": 30,
+      "keyCount": 25,
+      "listItemFree": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 300
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 9,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 1
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 15
+        }
+      ],
+      "listItemPremium": [
+        {
+          "rewardVisualId": "",
+          "rewardType": 1,
+          "amount": 1000
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 8,
+          "amount": 2
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 11,
+          "amount": 2
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 10,
+          "amount": 2
+        },
+        {
+          "rewardVisualId": "",
+          "rewardType": 17,
+          "amount": 40
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2592 @@
+{
+  "tab": "LuckySpin",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/sharedassets1.assets_2209.json",
+    "Evidence/Assets/sharedassets1.assets_2204.json",
+    "Evidence/Assets/sharedassets1.assets_2205.json",
+    "Evidence/Assets/sharedassets1.assets_2206.json",
+    "Evidence/Assets/sharedassets1.assets_2207.json"
+  ],
+  "tables": [
+    {
+      "title": "Định danh và phiên bản spin",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "luckySpinId",
+            "card_collection_lucky_spin"
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/luckySpinId",
+          "raw": "card_collection_lucky_spin"
+        },
+        {
+          "values": [
+            "contentRevision",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/contentRevision",
+          "raw": 1
+        },
+        {
+          "values": [
+            "spinPrices",
+            [
+              50,
+              100,
+              150,
+              200,
+              250,
+              300,
+              350,
+              400,
+              450,
+              500,
+              550,
+              600
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices",
+          "raw": [
+            50,
+            100,
+            150,
+            200,
+            250,
+            300,
+            350,
+            400,
+            450,
+            500,
+            550,
+            600
+          ]
+        },
+        {
+          "values": [
+            "minimumPasses",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/minimumPasses",
+          "raw": 3
+        },
+        {
+          "values": [
+            "stepDuration",
+            0.03999999910593033
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/stepDuration",
+          "raw": 0.03999999910593033
+        },
+        {
+          "values": [
+            "decelerationMultiplier",
+            3
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/decelerationMultiplier",
+          "raw": 3
+        },
+        {
+          "values": [
+            "selectedHoldDuration",
+            0.800000011920929
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/selectedHoldDuration",
+          "raw": 0.800000011920929
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Giá từng chỉ số spin",
+      "columns": [
+        "Index trong config",
+        "Giá token"
+      ],
+      "rows": [
+        {
+          "values": [
+            0,
+            50
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/0",
+          "raw": 50
+        },
+        {
+          "values": [
+            1,
+            100
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/1",
+          "raw": 100
+        },
+        {
+          "values": [
+            2,
+            150
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/2",
+          "raw": 150
+        },
+        {
+          "values": [
+            3,
+            200
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/3",
+          "raw": 200
+        },
+        {
+          "values": [
+            4,
+            250
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/4",
+          "raw": 250
+        },
+        {
+          "values": [
+            5,
+            300
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/5",
+          "raw": 300
+        },
+        {
+          "values": [
+            6,
+            350
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/6",
+          "raw": 350
+        },
+        {
+          "values": [
+            7,
+            400
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/7",
+          "raw": 400
+        },
+        {
+          "values": [
+            8,
+            450
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/8",
+          "raw": 450
+        },
+        {
+          "values": [
+            9,
+            500
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/9",
+          "raw": 500
+        },
+        {
+          "values": [
+            10,
+            550
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/10",
+          "raw": 550
+        },
+        {
+          "values": [
+            11,
+            600
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2209.json",
+          "jsonPath": "/spinPrices/11",
+          "raw": 600
+        }
+      ],
+      "note": "Index 0–11 là vị trí trong mảng config. Không khẳng định hành vi sau index cuối nếu chưa đọc state/logic runtime."
+    },
+    {
+      "title": "CCLuckySpinRewardPool1Config — cấu trúc pool",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "rewardPoolId",
+            "1"
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/rewardPoolId",
+          "raw": "1"
+        },
+        {
+          "values": [
+            "repeatMode",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/repeatMode",
+          "raw": 0
+        },
+        {
+          "values": [
+            "subPoolOrder",
+            [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/subPoolOrder",
+          "raw": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "CCLuckySpinRewardPool1Config — từng entry",
+      "columns": [
+        "Entry",
+        "SubPool",
+        "Enabled",
+        "Quantity",
+        "Weight",
+        "Reward",
+        "Card PPtr"
+      ],
+      "rows": [
+        {
+          "values": [
+            "1",
+            "3",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 1000,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/0",
+          "raw": {
+            "entryId": "1",
+            "subPoolId": "3",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 1000,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "2",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2155
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2155
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/1",
+          "raw": {
+            "entryId": "2",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2155
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "3",
+            "4",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_3",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2162
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2162
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/2",
+          "raw": {
+            "entryId": "3",
+            "subPoolId": "4",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_3",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2162
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "4",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/3",
+          "raw": {
+            "entryId": "4",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 8,
+              "rewardVisualId": "",
+              "rewardValue": 1,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "5",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2156
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2156
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/4",
+          "raw": {
+            "entryId": "5",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2156
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "6",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2159
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2159
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/5",
+          "raw": {
+            "entryId": "6",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2159
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "7",
+            "5",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_4",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2164
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2164
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/6",
+          "raw": {
+            "entryId": "7",
+            "subPoolId": "5",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_4",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2164
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "8",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2160
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2160
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/7",
+          "raw": {
+            "entryId": "8",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2160
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "9",
+            "4",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_3",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2163
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2163
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/8",
+          "raw": {
+            "entryId": "9",
+            "subPoolId": "4",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_3",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2163
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "10",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/9",
+          "raw": {
+            "entryId": "10",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 9,
+              "rewardVisualId": "",
+              "rewardValue": 1,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "11",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2158
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2158
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/10",
+          "raw": {
+            "entryId": "11",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2158
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "12",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2161
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2161
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2204.json",
+          "jsonPath": "/entries/11",
+          "raw": {
+            "entryId": "12",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2161
+              }
+            }
+          }
+        }
+      ],
+      "note": "4 pool này đã khôi phục từ binary theo metadata; JSON được liên kết với Data/pool-recovery.json."
+    },
+    {
+      "title": "CCLuckySpinRewardPool2Config — cấu trúc pool",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "rewardPoolId",
+            "2"
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/rewardPoolId",
+          "raw": "2"
+        },
+        {
+          "values": [
+            "repeatMode",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/repeatMode",
+          "raw": 0
+        },
+        {
+          "values": [
+            "subPoolOrder",
+            [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/subPoolOrder",
+          "raw": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "CCLuckySpinRewardPool2Config — từng entry",
+      "columns": [
+        "Entry",
+        "SubPool",
+        "Enabled",
+        "Quantity",
+        "Weight",
+        "Reward",
+        "Card PPtr"
+      ],
+      "rows": [
+        {
+          "values": [
+            "1",
+            "3",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 1500,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/0",
+          "raw": {
+            "entryId": "1",
+            "subPoolId": "3",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 1500,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "2",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2165
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2165
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/1",
+          "raw": {
+            "entryId": "2",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2165
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "3",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2171
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2171
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/2",
+          "raw": {
+            "entryId": "3",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2171
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "4",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/3",
+          "raw": {
+            "entryId": "4",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 11,
+              "rewardVisualId": "",
+              "rewardValue": 1,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "5",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2166
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2166
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/4",
+          "raw": {
+            "entryId": "5",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2166
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "6",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2169
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2169
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/5",
+          "raw": {
+            "entryId": "6",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2169
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "7",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/6",
+          "raw": {
+            "entryId": "7",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 9,
+              "rewardVisualId": "",
+              "rewardValue": 2,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "8",
+            "4",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_3",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2172
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2172
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/7",
+          "raw": {
+            "entryId": "8",
+            "subPoolId": "4",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_3",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2172
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "9",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2170
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2170
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/8",
+          "raw": {
+            "entryId": "9",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2170
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "10",
+            "5",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_4",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2174
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2174
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/9",
+          "raw": {
+            "entryId": "10",
+            "subPoolId": "5",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_4",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2174
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "11",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2167
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2167
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/10",
+          "raw": {
+            "entryId": "11",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2167
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "12",
+            "4",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_3",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2173
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2173
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2205.json",
+          "jsonPath": "/entries/11",
+          "raw": {
+            "entryId": "12",
+            "subPoolId": "4",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_3",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2173
+              }
+            }
+          }
+        }
+      ],
+      "note": "4 pool này đã khôi phục từ binary theo metadata; JSON được liên kết với Data/pool-recovery.json."
+    },
+    {
+      "title": "CCLuckySpinRewardPool3Config — cấu trúc pool",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "rewardPoolId",
+            "3"
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/rewardPoolId",
+          "raw": "3"
+        },
+        {
+          "values": [
+            "repeatMode",
+            0
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/repeatMode",
+          "raw": 0
+        },
+        {
+          "values": [
+            "subPoolOrder",
+            [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/subPoolOrder",
+          "raw": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "CCLuckySpinRewardPool3Config — từng entry",
+      "columns": [
+        "Entry",
+        "SubPool",
+        "Enabled",
+        "Quantity",
+        "Weight",
+        "Reward",
+        "Card PPtr"
+      ],
+      "rows": [
+        {
+          "values": [
+            "1",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/0",
+          "raw": {
+            "entryId": "1",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 10,
+              "rewardVisualId": "",
+              "rewardValue": 2,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "2",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2175
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2175
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/1",
+          "raw": {
+            "entryId": "2",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2175
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "3",
+            "4",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_3",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2182
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2182
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/2",
+          "raw": {
+            "entryId": "3",
+            "subPoolId": "4",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_3",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2182
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "4",
+            "5",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_4",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2184
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2184
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/3",
+          "raw": {
+            "entryId": "4",
+            "subPoolId": "5",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_4",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2184
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "5",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2176
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2176
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/4",
+          "raw": {
+            "entryId": "5",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2176
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "6",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2180
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2180
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/5",
+          "raw": {
+            "entryId": "6",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2180
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "7",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/6",
+          "raw": {
+            "entryId": "7",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 11,
+              "rewardVisualId": "",
+              "rewardValue": 2,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "8",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2178
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2178
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/7",
+          "raw": {
+            "entryId": "8",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2178
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "9",
+            "4",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_3",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2183
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2183
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/8",
+          "raw": {
+            "entryId": "9",
+            "subPoolId": "4",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_3",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2183
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "10",
+            "3",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 2000,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/9",
+          "raw": {
+            "entryId": "10",
+            "subPoolId": "3",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 2000,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "11",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_1",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2177
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2177
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/10",
+          "raw": {
+            "entryId": "11",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_1",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2177
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "12",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 52,
+                "rewardVisualId": "card_spin_2",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 2181
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 2181
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2206.json",
+          "jsonPath": "/entries/11",
+          "raw": {
+            "entryId": "12",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 52,
+              "rewardVisualId": "card_spin_2",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 2181
+              }
+            }
+          }
+        }
+      ],
+      "note": "4 pool này đã khôi phục từ binary theo metadata; JSON được liên kết với Data/pool-recovery.json."
+    },
+    {
+      "title": "CCLuckySpinRewardPool4Config — cấu trúc pool",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "rewardPoolId",
+            "reward_pool_04"
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/rewardPoolId",
+          "raw": "reward_pool_04"
+        },
+        {
+          "values": [
+            "repeatMode",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/repeatMode",
+          "raw": 1
+        },
+        {
+          "values": [
+            "subPoolOrder",
+            [
+              "1",
+              "2"
+            ]
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/subPoolOrder",
+          "raw": [
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "CCLuckySpinRewardPool4Config — từng entry",
+      "columns": [
+        "Entry",
+        "SubPool",
+        "Enabled",
+        "Quantity",
+        "Weight",
+        "Reward",
+        "Card PPtr"
+      ],
+      "rows": [
+        {
+          "values": [
+            "1",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/0",
+          "raw": {
+            "entryId": "1",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 10,
+              "rewardVisualId": "",
+              "rewardValue": 3,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "2",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/1",
+          "raw": {
+            "entryId": "2",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 8,
+              "rewardVisualId": "",
+              "rewardValue": 1,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "3",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 0,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/2",
+          "raw": {
+            "entryId": "3",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 9,
+              "rewardVisualId": "",
+              "rewardValue": 1,
+              "showValue": 0,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "4",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_3",
+                "rewardValue": 3000,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/3",
+          "raw": {
+            "entryId": "4",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_3",
+              "rewardValue": 3000,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "5",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 11,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/4",
+          "raw": {
+            "entryId": "5",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 11,
+              "rewardVisualId": "",
+              "rewardValue": 2,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "6",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 900,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/5",
+          "raw": {
+            "entryId": "6",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 900,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "7",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 8,
+                "rewardVisualId": "",
+                "rewardValue": 3,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/6",
+          "raw": {
+            "entryId": "7",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 8,
+              "rewardVisualId": "",
+              "rewardValue": 3,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "8",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 600,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/7",
+          "raw": {
+            "entryId": "8",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 600,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "9",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 10,
+                "rewardVisualId": "",
+                "rewardValue": 1,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/8",
+          "raw": {
+            "entryId": "9",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 10,
+              "rewardVisualId": "",
+              "rewardValue": 1,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "10",
+            "2",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 1500,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/9",
+          "raw": {
+            "entryId": "10",
+            "subPoolId": "2",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 1500,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "11",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 9,
+                "rewardVisualId": "",
+                "rewardValue": 2,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/10",
+          "raw": {
+            "entryId": "11",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 9,
+              "rewardVisualId": "",
+              "rewardValue": 2,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        },
+        {
+          "values": [
+            "12",
+            "1",
+            1,
+            1,
+            1,
+            [
+              {
+                "rewardType": 1,
+                "rewardVisualId": "coin_pack_2",
+                "rewardValue": 300,
+                "showValue": 1,
+                "cardReward": {
+                  "m_FileID": 0,
+                  "m_PathID": 0
+                }
+              }
+            ],
+            {
+              "m_FileID": 0,
+              "m_PathID": 0
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets1.assets_2207.json",
+          "jsonPath": "/entries/11",
+          "raw": {
+            "entryId": "12",
+            "subPoolId": "1",
+            "enabled": 1,
+            "initialQuantity": 1,
+            "baseWeight": 1,
+            "rewardInfo": {
+              "rewardType": 1,
+              "rewardVisualId": "coin_pack_2",
+              "rewardValue": 300,
+              "showValue": 1,
+              "cardReward": {
+                "m_FileID": 0,
+                "m_PathID": 0
+              }
+            }
+          }
+        }
+      ],
+      "note": "4 pool này đã khôi phục từ binary theo metadata; JSON được liên kết với Data/pool-recovery.json."
+    }
+  ]
+}

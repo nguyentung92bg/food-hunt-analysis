@@ -1,0 +1,38 @@
+[
+  {
+    "id": 2204,
+    "file": "Evidence/Assets/sharedassets1.assets_2204.json",
+    "bytes": 912,
+    "bytesConsumed": 912,
+    "entries": 12,
+    "name": "CCLuckySpinRewardPool1Config",
+    "method": "Manual sequential binary parse using metadata field order; aligned strings and booleans; exact byte consumption verified."
+  },
+  {
+    "id": 2205,
+    "file": "Evidence/Assets/sharedassets1.assets_2205.json",
+    "bytes": 912,
+    "bytesConsumed": 912,
+    "entries": 12,
+    "name": "CCLuckySpinRewardPool2Config",
+    "method": "Manual sequential binary parse using metadata field order; aligned strings and booleans; exact byte consumption verified."
+  },
+  {
+    "id": 2206,
+    "file": "Evidence/Assets/sharedassets1.assets_2206.json",
+    "bytes": 912,
+    "bytesConsumed": 912,
+    "entries": 12,
+    "name": "CCLuckySpinRewardPool3Config",
+    "method": "Manual sequential binary parse using metadata field order; aligned strings and booleans; exact byte consumption verified."
+  },
+  {
+    "id": 2207,
+    "file": "Evidence/Assets/sharedassets1.assets_2207.json",
+    "bytes": 840,
+    "bytesConsumed": 840,
+    "entries": 12,
+    "name": "CCLuckySpinRewardPool4Config",
+    "method": "Manual sequential binary parse using metadata field order; aligned strings and booleans; exact byte consumption verified."
+  }
+]

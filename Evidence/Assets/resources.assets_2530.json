@@ -1,0 +1,40 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 16777216,
+    "m_PathID": 23639097344
+  },
+  "m_Name": "AdSettingsData",
+  "enableAppOpenAds": 0,
+  "appOpenAdsUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "appOpenAdsUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "enableMaxAppOpenAds": 0,
+  "maxAppOpenAdsUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "maxAppOpenAdsUnitIdIos": "",
+  "enableMax": 1,
+  "enableMultipleUnitId": 1,
+  "maxSdkKeyAndroid": "[REDACTED]",
+  "bannerUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "interstitialUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "interstitialMediumUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "interstitialHightUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "rewardedUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "rewardedMediumUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "rewardedHightUnitIdAndroid": "[CONFIGURED-REDACTED]",
+  "maxSdkKeyiOS": "[REDACTED]",
+  "bannerUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "interstitialUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "interstitialMediumUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "interstitialHightUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "rewardedUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "rewardedMediumUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "rewardedHightUnitIdiOS": "[CONFIGURED-REDACTED]",
+  "interstitialTimer": 10.0,
+  "useAudienceNetworkAds": 0,
+  "enableAdRevenueReport": 1,
+  "showMaxMediationDebugger": 0
+}

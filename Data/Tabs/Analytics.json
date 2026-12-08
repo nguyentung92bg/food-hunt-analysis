@@ -1,0 +1,1590 @@
+{
+  "tab": "Analytics",
+  "scope": "Extracted APK JSON; no runtime capture",
+  "sources": [
+    "Evidence/Assets/resources.assets_2531.json",
+    "Evidence/Assets/resources.assets_2535.json",
+    "Evidence/Assets/sharedassets0.assets_435.json",
+    "Evidence/Assets/sharedassets0.assets_464.json"
+  ],
+  "tables": [
+    {
+      "title": "SDK analytics được bật/tắt trong JSON",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "enableAdjust",
+            1
+          ],
+          "source": "Evidence/Assets/resources.assets_2531.json",
+          "jsonPath": "/enableAdjust",
+          "raw": 1
+        },
+        {
+          "values": [
+            "enableFacebook",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2531.json",
+          "jsonPath": "/enableFacebook",
+          "raw": 0
+        },
+        {
+          "values": [
+            "enableGameAnalytics",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2531.json",
+          "jsonPath": "/enableGameAnalytics",
+          "raw": 0
+        },
+        {
+          "values": [
+            "enableAppmetrica",
+            1
+          ],
+          "source": "Evidence/Assets/resources.assets_2531.json",
+          "jsonPath": "/enableAppmetrica",
+          "raw": 1
+        },
+        {
+          "values": [
+            "enableByteBrew",
+            0
+          ],
+          "source": "Evidence/Assets/resources.assets_2531.json",
+          "jsonPath": "/enableByteBrew",
+          "raw": 0
+        }
+      ],
+      "note": "Cờ 1 không chứng minh SDK đã khởi tạo hoặc event đã gửi thành công. Token/key không được đưa vào bảng."
+    },
+    {
+      "title": "Toàn bộ remote default",
+      "columns": [
+        "Key",
+        "Value"
+      ],
+      "rows": [
+        {
+          "values": [
+            "interstitialTimer",
+            "120"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/0",
+          "raw": {
+            "key": "interstitialTimer",
+            "value": "120"
+          }
+        },
+        {
+          "values": [
+            "durationFirstInter",
+            "120"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/1",
+          "raw": {
+            "key": "durationFirstInter",
+            "value": "120"
+          }
+        },
+        {
+          "values": [
+            "levelShowInter",
+            "20"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/2",
+          "raw": {
+            "key": "levelShowInter",
+            "value": "20"
+          }
+        },
+        {
+          "values": [
+            "levelForceBackHome",
+            "25"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/3",
+          "raw": {
+            "key": "levelForceBackHome",
+            "value": "25"
+          }
+        },
+        {
+          "values": [
+            "ShowAdsRvRevive",
+            "0"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/4",
+          "raw": {
+            "key": "ShowAdsRvRevive",
+            "value": "0"
+          }
+        },
+        {
+          "values": [
+            "timeRecovery",
+            "20"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/5",
+          "raw": {
+            "key": "timeRecovery",
+            "value": "20"
+          }
+        },
+        {
+          "values": [
+            "showAdsWhenFail",
+            "0"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/6",
+          "raw": {
+            "key": "showAdsWhenFail",
+            "value": "0"
+          }
+        },
+        {
+          "values": [
+            "levelChangeList",
+            ""
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/7",
+          "raw": {
+            "key": "levelChangeList",
+            "value": ""
+          }
+        },
+        {
+          "values": [
+            "stableVersion",
+            ""
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/8",
+          "raw": {
+            "key": "stableVersion",
+            "value": ""
+          }
+        },
+        {
+          "values": [
+            "startLoopLevel",
+            "10"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/9",
+          "raw": {
+            "key": "startLoopLevel",
+            "value": "10"
+          }
+        },
+        {
+          "values": [
+            "stepLoopLevel",
+            "30"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/10",
+          "raw": {
+            "key": "stepLoopLevel",
+            "value": "30"
+          }
+        },
+        {
+          "values": [
+            "speedFreeAdsCount",
+            "2"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/11",
+          "raw": {
+            "key": "speedFreeAdsCount",
+            "value": "2"
+          }
+        },
+        {
+          "values": [
+            "checkCloudSaveOpenGame",
+            "true"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/12",
+          "raw": {
+            "key": "checkCloudSaveOpenGame",
+            "value": "true"
+          }
+        },
+        {
+          "values": [
+            "enableSaveAchievementStats",
+            "false"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/13",
+          "raw": {
+            "key": "enableSaveAchievementStats",
+            "value": "false"
+          }
+        },
+        {
+          "values": [
+            "abExperimentJson",
+            ""
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/14",
+          "raw": {
+            "key": "abExperimentJson",
+            "value": ""
+          }
+        },
+        {
+          "values": [
+            "EnableSurvey",
+            "false"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/15",
+          "raw": {
+            "key": "EnableSurvey",
+            "value": "false"
+          }
+        },
+        {
+          "values": [
+            "IAP_D28_Camp",
+            "FoodHunt_GP_IAPD28_28062026,FoodHunt_iOS_IAPROASD28_23062026,FoodHunt_Unity_IOS_IAPD28"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/16",
+          "raw": {
+            "key": "IAP_D28_Camp",
+            "value": "FoodHunt_GP_IAPD28_28062026,FoodHunt_iOS_IAPROASD28_23062026,FoodHunt_Unity_IOS_IAPD28"
+          }
+        },
+        {
+          "values": [
+            "None_Payer_User",
+            "true"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/17",
+          "raw": {
+            "key": "None_Payer_User",
+            "value": "true"
+          }
+        },
+        {
+          "values": [
+            "Ads_Country",
+            "IN,IND,RU,RUS,VN"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/18",
+          "raw": {
+            "key": "Ads_Country",
+            "value": "IN,IND,RU,RUS,VN"
+          }
+        },
+        {
+          "values": [
+            "monthlyLeaderboardEnabled",
+            "true"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/19",
+          "raw": {
+            "key": "monthlyLeaderboardEnabled",
+            "value": "true"
+          }
+        },
+        {
+          "values": [
+            "monthlyLeaderboardCurrentUrl",
+            "https://foodhunt.b-cdn.net/leaderboard/{platform}/monthly/current/global.json"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/20",
+          "raw": {
+            "key": "monthlyLeaderboardCurrentUrl",
+            "value": "https://foodhunt.b-cdn.net/leaderboard/{platform}/monthly/current/global.json"
+          }
+        },
+        {
+          "values": [
+            "speedUpPack",
+            "{\"versionPack\":1,\"levelShow\":80,\"startTime\":\"2026-11-18T00:00:00Z\",\"endTime\":\"2026-11-30T00:00:00Z\"}"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/21",
+          "raw": {
+            "key": "speedUpPack",
+            "value": "{\"versionPack\":1,\"levelShow\":80,\"startTime\":\"2026-11-18T00:00:00Z\",\"endTime\":\"2026-11-30T00:00:00Z\"}"
+          }
+        },
+        {
+          "values": [
+            "cardCollectionLiveOps",
+            "{\"season\":0,\"levelShow\":41,\"startTime\":\"2026-11-20T00:00:00Z\",\"endTime\":\"2026-12-30T00:00:00Z\",\"useDeepLink\": false, \"deepLinkURL\": \"foodhunt://event/christmas\"}"
+          ],
+          "source": "Evidence/Assets/resources.assets_2535.json",
+          "jsonPath": "/configDatas/22",
+          "raw": {
+            "key": "cardCollectionLiveOps",
+            "value": "{\"season\":0,\"levelShow\":41,\"startTime\":\"2026-11-20T00:00:00Z\",\"endTime\":\"2026-12-30T00:00:00Z\",\"useDeepLink\": false, \"deepLinkURL\": \"foodhunt://event/christmas\"}"
+          }
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "A/B config metadata",
+      "columns": [
+        "Thông số",
+        "Giá trị"
+      ],
+      "rows": [
+        {
+          "values": [
+            "configVersion",
+            "level_experiment_8_2026"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_435.json",
+          "jsonPath": "/configVersion",
+          "raw": "level_experiment_8_2026"
+        },
+        {
+          "values": [
+            "reuseEndedGroupUsers",
+            1
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_435.json",
+          "jsonPath": "/reuseEndedGroupUsers",
+          "raw": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Experiment group level_experiment",
+      "columns": [
+        "Group ID",
+        "Enabled",
+        "Traffic %"
+      ],
+      "rows": [
+        {
+          "values": [
+            "level_experiment",
+            0,
+            10
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_435.json",
+          "jsonPath": "/groups/0",
+          "raw": {
+            "id": "level_experiment",
+            "enabled": 0,
+            "trafficPercent": 10,
+            "experiments": [
+              {
+                "id": "early_levels",
+                "enabled": 1,
+                "priority": 0,
+                "preserveAssignment": 1,
+                "audience": {
+                  "onlyNewInstall": 1,
+                  "minLevel": -1,
+                  "maxLevel": -1,
+                  "minInstallAgeDays": -1,
+                  "maxInstallAgeDays": -1,
+                  "requiredSegments": "",
+                  "blockedSegments": "",
+                  "allowedAppVersions": "",
+                  "blockedAppVersions": "",
+                  "propertyRules": []
+                },
+                "variants": [
+                  {
+                    "id": 7,
+                    "enabled": 1,
+                    "weight": 34,
+                    "payload": {
+                      "values": [
+                        {
+                          "key": "level.remote.url",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": ""
+                        },
+                        {
+                          "key": "level.remote.experiment_levels",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": ""
+                        },
+                        {
+                          "key": "level.local.folder",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "LevelExperiment/EarlyLevels/7"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "id": 8,
+                    "enabled": 1,
+                    "weight": 33,
+                    "payload": {
+                      "values": [
+                        {
+                          "key": "level.remote.url",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment1"
+                        },
+                        {
+                          "key": "level.remote.experiment_levels",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "15,18,22,24,26,29,31,33,35,37,42,43,45"
+                        },
+                        {
+                          "key": "level.local.folder",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "LevelExperiment/EarlyLevels/8"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "id": 9,
+                    "enabled": 1,
+                    "weight": 33,
+                    "payload": {
+                      "values": [
+                        {
+                          "key": "level.remote.url",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment2"
+                        },
+                        {
+                          "key": "level.remote.experiment_levels",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "15,18,22,24,26,29,31,33,35,37,39,42,43,45"
+                        },
+                        {
+                          "key": "level.local.folder",
+                          "valueType": 3,
+                          "boolValue": 0,
+                          "intValue": 0,
+                          "floatValue": 0,
+                          "stringValue": "LevelExperiment/EarlyLevels/9"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "note": ""
+    },
+    {
+      "title": "Variants: early_levels",
+      "columns": [
+        "Variant ID",
+        "Enabled",
+        "Weight",
+        "Payload"
+      ],
+      "rows": [
+        {
+          "values": [
+            7,
+            1,
+            34,
+            {
+              "values": [
+                {
+                  "key": "level.remote.url",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": ""
+                },
+                {
+                  "key": "level.remote.experiment_levels",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": ""
+                },
+                {
+                  "key": "level.local.folder",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "LevelExperiment/EarlyLevels/7"
+                }
+              ]
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_435.json",
+          "jsonPath": "/groups/0/experiments/0/variants/0",
+          "raw": {
+            "id": 7,
+            "enabled": 1,
+            "weight": 34,
+            "payload": {
+              "values": [
+                {
+                  "key": "level.remote.url",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": ""
+                },
+                {
+                  "key": "level.remote.experiment_levels",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": ""
+                },
+                {
+                  "key": "level.local.folder",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "LevelExperiment/EarlyLevels/7"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "values": [
+            8,
+            1,
+            33,
+            {
+              "values": [
+                {
+                  "key": "level.remote.url",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment1"
+                },
+                {
+                  "key": "level.remote.experiment_levels",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "15,18,22,24,26,29,31,33,35,37,42,43,45"
+                },
+                {
+                  "key": "level.local.folder",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "LevelExperiment/EarlyLevels/8"
+                }
+              ]
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_435.json",
+          "jsonPath": "/groups/0/experiments/0/variants/1",
+          "raw": {
+            "id": 8,
+            "enabled": 1,
+            "weight": 33,
+            "payload": {
+              "values": [
+                {
+                  "key": "level.remote.url",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment1"
+                },
+                {
+                  "key": "level.remote.experiment_levels",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "15,18,22,24,26,29,31,33,35,37,42,43,45"
+                },
+                {
+                  "key": "level.local.folder",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "LevelExperiment/EarlyLevels/8"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "values": [
+            9,
+            1,
+            33,
+            {
+              "values": [
+                {
+                  "key": "level.remote.url",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment2"
+                },
+                {
+                  "key": "level.remote.experiment_levels",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "15,18,22,24,26,29,31,33,35,37,39,42,43,45"
+                },
+                {
+                  "key": "level.local.folder",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "LevelExperiment/EarlyLevels/9"
+                }
+              ]
+            }
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_435.json",
+          "jsonPath": "/groups/0/experiments/0/variants/2",
+          "raw": {
+            "id": 9,
+            "enabled": 1,
+            "weight": 33,
+            "payload": {
+              "values": [
+                {
+                  "key": "level.remote.url",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "https://foodhunt.b-cdn.net/ABExperiment/LevelExperiment2"
+                },
+                {
+                  "key": "level.remote.experiment_levels",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "15,18,22,24,26,29,31,33,35,37,39,42,43,45"
+                },
+                {
+                  "key": "level.local.folder",
+                  "valueType": 3,
+                  "boolValue": 0,
+                  "intValue": 0,
+                  "floatValue": 0,
+                  "stringValue": "LevelExperiment/EarlyLevels/9"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "note": "Payload là dữ liệu config. Group enabled=0 thì không coi traffic/variant là cohort đang active."
+    },
+    {
+      "title": "Notification config",
+      "columns": [
+        "Key",
+        "Priority",
+        "scheduleTimeHours",
+        "Title",
+        "Body"
+      ],
+      "rows": [
+        {
+          "values": [
+            "new_player_4h",
+            1,
+            4,
+            ":cake: Time for a Cozy Snack!",
+            ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/0",
+          "raw": {
+            "key": "new_player_4h",
+            "title": ":cake: Time for a Cozy Snack!",
+            "body": ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:",
+            "priority": 1,
+            "scheduleTimeHours": 4
+          }
+        },
+        {
+          "values": [
+            "new_player_24h",
+            1,
+            24,
+            ":cake: Time for a Cozy Snack!",
+            ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/1",
+          "raw": {
+            "key": "new_player_24h",
+            "title": ":cake: Time for a Cozy Snack!",
+            "body": ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:",
+            "priority": 1,
+            "scheduleTimeHours": 24
+          }
+        },
+        {
+          "values": [
+            "new_player_48h",
+            1,
+            48,
+            ":cake: Time for a Cozy Snack!",
+            ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/2",
+          "raw": {
+            "key": "new_player_48h",
+            "title": ":cake: Time for a Cozy Snack!",
+            "body": ":cake: Your busy little colony is ready to clear off some delicious pixel treats! :ant:",
+            "priority": 1,
+            "scheduleTimeHours": 48
+          }
+        },
+        {
+          "values": [
+            "food_rush_ready_to_join",
+            2,
+            1,
+            ":hamburger: A New Food Rush Has Begun!",
+            ":ant: Help your ants clear the board, finish levels, and scoop up fun rewards!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/3",
+          "raw": {
+            "key": "food_rush_ready_to_join",
+            "title": ":hamburger: A New Food Rush Has Begun!",
+            "body": ":ant: Help your ants clear the board, finish levels, and scoop up fun rewards!",
+            "priority": 2,
+            "scheduleTimeHours": 1
+          }
+        },
+        {
+          "values": [
+            "food_rush_ending_soon",
+            2,
+            1,
+            ":alarm_clock: Food Rush Ends Soon!",
+            ":gift: There’s still time to tidy up the remaining treats and claim your prizes!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/4",
+          "raw": {
+            "key": "food_rush_ending_soon",
+            "title": ":alarm_clock: Food Rush Ends Soon!",
+            "body": ":gift: There’s still time to tidy up the remaining treats and claim your prizes!",
+            "priority": 2,
+            "scheduleTimeHours": 1
+          }
+        },
+        {
+          "values": [
+            "food_pass_not_purchased",
+            2,
+            1,
+            ":gift: Your New Food Pass is Here",
+            ":ant: Treat your colony to a fresh set of fun rewards starting today!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/5",
+          "raw": {
+            "key": "food_pass_not_purchased",
+            "title": ":gift: Your New Food Pass is Here",
+            "body": ":ant: Treat your colony to a fresh set of fun rewards starting today!",
+            "priority": 2,
+            "scheduleTimeHours": 1
+          }
+        },
+        {
+          "values": [
+            "food_pass_ending_soon",
+            2,
+            1,
+            ":alarm_clock: Food Pass is Ending Soon!",
+            ":alarm_clock: Almost out of time! Pop back in to finish your pass and grab your goodies."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/6",
+          "raw": {
+            "key": "food_pass_ending_soon",
+            "title": ":alarm_clock: Food Pass is Ending Soon!",
+            "body": ":alarm_clock: Almost out of time! Pop back in to finish your pass and grab your goodies.",
+            "priority": 2,
+            "scheduleTimeHours": 1
+          }
+        },
+        {
+          "values": [
+            "day_2_lapse",
+            3,
+            48,
+            ":ant: Ready for a Quick Break?",
+            ":hamburger: Snacks are on the table! Your little helpers are ready whenever you are."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/7",
+          "raw": {
+            "key": "day_2_lapse",
+            "title": ":ant: Ready for a Quick Break?",
+            "body": ":hamburger: Snacks are on the table! Your little helpers are ready whenever you are.",
+            "priority": 3,
+            "scheduleTimeHours": 48
+          }
+        },
+        {
+          "values": [
+            "day_3_lapse",
+            3,
+            72,
+            ":ant: Snack Time in the Colony!",
+            ":ant: \"Our busy little team needs something sweet to nibble on...\" — The Queen :crown:"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/8",
+          "raw": {
+            "key": "day_3_lapse",
+            "title": ":ant: Snack Time in the Colony!",
+            "body": ":ant: \"Our busy little team needs something sweet to nibble on...\" — The Queen :crown:",
+            "priority": 3,
+            "scheduleTimeHours": 72
+          }
+        },
+        {
+          "values": [
+            "day_4_lapse",
+            3,
+            96,
+            ":ant: Your Colony Misses You!",
+            ":doughnut: The snack board is waiting! Come help your ants clear off the next picture."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/9",
+          "raw": {
+            "key": "day_4_lapse",
+            "title": ":ant: Your Colony Misses You!",
+            "body": ":doughnut: The snack board is waiting! Come help your ants clear off the next picture.",
+            "priority": 3,
+            "scheduleTimeHours": 96
+          }
+        },
+        {
+          "values": [
+            "day_5_lapse",
+            3,
+            120,
+            ":hamburger: A Delicious Feast Awaits!",
+            ":ant: Your hard-working colony is eager for their next project. Take a moment to relax!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/10",
+          "raw": {
+            "key": "day_5_lapse",
+            "title": ":hamburger: A Delicious Feast Awaits!",
+            "body": ":ant: Your hard-working colony is eager for their next project. Take a moment to relax!",
+            "priority": 3,
+            "scheduleTimeHours": 120
+          }
+        },
+        {
+          "values": [
+            "day_6_lapse",
+            3,
+            144,
+            ":cookie: Time to Unwind!",
+            ":pizza: Plenty of tasty pixel art is waiting to be cleared. Jump in for a quick session!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/11",
+          "raw": {
+            "key": "day_6_lapse",
+            "title": ":cookie: Time to Unwind!",
+            "body": ":pizza: Plenty of tasty pixel art is waiting to be cleared. Jump in for a quick session!",
+            "priority": 3,
+            "scheduleTimeHours": 144
+          }
+        },
+        {
+          "values": [
+            "day_7_lapse",
+            3,
+            168,
+            ":ant: A Whole Week of Treats Waiting!",
+            ":alarm_clock: Your colony saved a spot for you. Come back and enjoy a satisfying puzzle break!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/12",
+          "raw": {
+            "key": "day_7_lapse",
+            "title": ":ant: A Whole Week of Treats Waiting!",
+            "body": ":alarm_clock: Your colony saved a spot for you. Come back and enjoy a satisfying puzzle break!",
+            "priority": 3,
+            "scheduleTimeHours": 168
+          }
+        },
+        {
+          "values": [
+            "day_9_lapse",
+            3,
+            216,
+            ":cake: A Sweet Escape Awaits!",
+            ":hamburger: Your ants are ready for a fresh challenge. Unwind with a quick snack session!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/13",
+          "raw": {
+            "key": "day_9_lapse",
+            "title": ":cake: A Sweet Escape Awaits!",
+            "body": ":hamburger: Your ants are ready for a fresh challenge. Unwind with a quick snack session!",
+            "priority": 3,
+            "scheduleTimeHours": 216
+          }
+        },
+        {
+          "values": [
+            "day_12_lapse",
+            3,
+            288,
+            ":crown: The Queen Requests Your Help!",
+            ":ant: The treats are lined up and ready. All that’s missing is your touch!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/14",
+          "raw": {
+            "key": "day_12_lapse",
+            "title": ":crown: The Queen Requests Your Help!",
+            "body": ":ant: The treats are lined up and ready. All that’s missing is your touch!",
+            "priority": 3,
+            "scheduleTimeHours": 288
+          }
+        },
+        {
+          "values": [
+            "day_15_lapse",
+            3,
+            360,
+            ":hamburger: Hungry for a Relaxing Break?",
+            ":cookie: It’s been a while! Pop back in and watch your little colony clear away the snacks."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/15",
+          "raw": {
+            "key": "day_15_lapse",
+            "title": ":hamburger: Hungry for a Relaxing Break?",
+            "body": ":cookie: It’s been a while! Pop back in and watch your little colony clear away the snacks.",
+            "priority": 3,
+            "scheduleTimeHours": 360
+          }
+        },
+        {
+          "values": [
+            "day_18_lapse",
+            3,
+            432,
+            ":ant: The Colony Saved a Spot for You!",
+            ":pizza: Your busy ants haven’t forgotten you. Come enjoy a satisfying puzzle moment!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/16",
+          "raw": {
+            "key": "day_18_lapse",
+            "title": ":ant: The Colony Saved a Spot for You!",
+            "body": ":pizza: Your busy ants haven’t forgotten you. Come enjoy a satisfying puzzle moment!",
+            "priority": 3,
+            "scheduleTimeHours": 432
+          }
+        },
+        {
+          "values": [
+            "day_21_lapse",
+            3,
+            504,
+            ":cookie: Three Weeks Since Your Last Snack?",
+            ":art: The pixel art treats are piling up! Come help your colony clear the board."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/17",
+          "raw": {
+            "key": "day_21_lapse",
+            "title": ":cookie: Three Weeks Since Your Last Snack?",
+            "body": ":art: The pixel art treats are piling up! Come help your colony clear the board.",
+            "priority": 3,
+            "scheduleTimeHours": 504
+          }
+        },
+        {
+          "values": [
+            "day_24_lapse",
+            3,
+            576,
+            ":cake: Look What’s Waiting for You!",
+            ":eyes: Your ants found a delicious new picture. Come check out what they discovered!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/18",
+          "raw": {
+            "key": "day_24_lapse",
+            "title": ":cake: Look What’s Waiting for You!",
+            "body": ":eyes: Your ants found a delicious new picture. Come check out what they discovered!",
+            "priority": 3,
+            "scheduleTimeHours": 576
+          }
+        },
+        {
+          "values": [
+            "day_27_lapse",
+            3,
+            648,
+            ":ant: Your Little Helpers Are Ready!",
+            ":hamburger: Put your feet up and watch your industrious ants clear off a new treat."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/19",
+          "raw": {
+            "key": "day_27_lapse",
+            "title": ":ant: Your Little Helpers Are Ready!",
+            "body": ":hamburger: Put your feet up and watch your industrious ants clear off a new treat.",
+            "priority": 3,
+            "scheduleTimeHours": 648
+          }
+        },
+        {
+          "values": [
+            "day_30_lapse",
+            3,
+            720,
+            ":gift: We Saved Some Gifts for You!",
+            ":tada: It’s been a month! Pop back in to see what treats and rewards are waiting."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/20",
+          "raw": {
+            "key": "day_30_lapse",
+            "title": ":gift: We Saved Some Gifts for You!",
+            "body": ":tada: It’s been a month! Pop back in to see what treats and rewards are waiting.",
+            "priority": 3,
+            "scheduleTimeHours": 720
+          }
+        },
+        {
+          "values": [
+            "day_36_lapse",
+            3,
+            864,
+            ":hamburger: These Treats Won’t Eat Themselves!",
+            ":ant: Your colony is warmed up and ready to go. Drop in for a satisfying session!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/21",
+          "raw": {
+            "key": "day_36_lapse",
+            "title": ":hamburger: These Treats Won’t Eat Themselves!",
+            "body": ":ant: Your colony is warmed up and ready to go. Drop in for a satisfying session!",
+            "priority": 3,
+            "scheduleTimeHours": 864
+          }
+        },
+        {
+          "values": [
+            "day_42_lapse",
+            3,
+            1008,
+            ":ant: Your Colony Remembered You!",
+            ":crown: The Queen and her workers are waiting. Come back for a quick, cozy break!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/22",
+          "raw": {
+            "key": "day_42_lapse",
+            "title": ":ant: Your Colony Remembered You!",
+            "body": ":crown: The Queen and her workers are waiting. Come back for a quick, cozy break!",
+            "priority": 3,
+            "scheduleTimeHours": 1008
+          }
+        },
+        {
+          "values": [
+            "day_48_lapse",
+            3,
+            1152,
+            ":cookie: Something Sweet is Waiting!",
+            ":cake: Gather your little helpers and jump back in—there’s so much colorful art to clear!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/23",
+          "raw": {
+            "key": "day_48_lapse",
+            "title": ":cookie: Something Sweet is Waiting!",
+            "body": ":cake: Gather your little helpers and jump back in—there’s so much colorful art to clear!",
+            "priority": 3,
+            "scheduleTimeHours": 1152
+          }
+        },
+        {
+          "values": [
+            "day_54_lapse",
+            3,
+            1296,
+            ":crown: Your Colony is Looking for You!",
+            ":ant: The ants are ready for their next project. Take a break and join the fun!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/24",
+          "raw": {
+            "key": "day_54_lapse",
+            "title": ":crown: Your Colony is Looking for You!",
+            "body": ":ant: The ants are ready for their next project. Take a break and join the fun!",
+            "priority": 3,
+            "scheduleTimeHours": 1296
+          }
+        },
+        {
+          "values": [
+            "day_60_lapse",
+            3,
+            1440,
+            ":cake: Two Months of Tasty Fun Saved Up!",
+            ":hamburger: Your little colony has plenty to do. Come see what’s cookin' in the game!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/25",
+          "raw": {
+            "key": "day_60_lapse",
+            "title": ":cake: Two Months of Tasty Fun Saved Up!",
+            "body": ":hamburger: Your little colony has plenty to do. Come see what’s cookin' in the game!",
+            "priority": 3,
+            "scheduleTimeHours": 1440
+          }
+        },
+        {
+          "values": [
+            "day_66_lapse",
+            3,
+            1584,
+            ":ant: Ready to Direct the Colony?",
+            ":zap: Your hardworking team is ready to nibble away at some fresh pixel art!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/26",
+          "raw": {
+            "key": "day_66_lapse",
+            "title": ":ant: Ready to Direct the Colony?",
+            "body": ":zap: Your hardworking team is ready to nibble away at some fresh pixel art!",
+            "priority": 3,
+            "scheduleTimeHours": 1584
+          }
+        },
+        {
+          "values": [
+            "day_72_lapse",
+            3,
+            1728,
+            ":hamburger: A Fresh Board Awaits!",
+            ":pizza: Plenty of levels to clear and art to uncover. Your ants are ready when you are!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/27",
+          "raw": {
+            "key": "day_72_lapse",
+            "title": ":hamburger: A Fresh Board Awaits!",
+            "body": ":pizza: Plenty of levels to clear and art to uncover. Your ants are ready when you are!",
+            "priority": 3,
+            "scheduleTimeHours": 1728
+          }
+        },
+        {
+          "values": [
+            "day_78_lapse",
+            3,
+            1872,
+            ":cookie: The Ants are Still Saving Your Place!",
+            ":ant: They're keeping the treats fresh for you. Drop in for a quick, satisfying puzzle!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/28",
+          "raw": {
+            "key": "day_78_lapse",
+            "title": ":cookie: The Ants are Still Saving Your Place!",
+            "body": ":ant: They're keeping the treats fresh for you. Drop in for a quick, satisfying puzzle!",
+            "priority": 3,
+            "scheduleTimeHours": 1872
+          }
+        },
+        {
+          "values": [
+            "day_84_lapse",
+            3,
+            2016,
+            ":ant: The Colony is Calling!",
+            ":mega: It’s been a while since your last break. Come back and enjoy some relaxed fun!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/29",
+          "raw": {
+            "key": "day_84_lapse",
+            "title": ":ant: The Colony is Calling!",
+            "body": ":mega: It’s been a while since your last break. Come back and enjoy some relaxed fun!",
+            "priority": 3,
+            "scheduleTimeHours": 2016
+          }
+        },
+        {
+          "values": [
+            "day_90_lapse",
+            3,
+            2160,
+            ":gift: Look What Your Ants Found!",
+            ":sparkles: Three months away! We’ve held onto plenty of goodies and fresh art for you."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/30",
+          "raw": {
+            "key": "day_90_lapse",
+            "title": ":gift: Look What Your Ants Found!",
+            "body": ":sparkles: Three months away! We’ve held onto plenty of goodies and fresh art for you.",
+            "priority": 3,
+            "scheduleTimeHours": 2160
+          }
+        },
+        {
+          "values": [
+            "day_96_lapse",
+            3,
+            2304,
+            ":hamburger: Ready for Another Cozy Session?",
+            ":ant: Your ants are always up for a snack. Jump back in whenever you need to unwind!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/31",
+          "raw": {
+            "key": "day_96_lapse",
+            "title": ":hamburger: Ready for Another Cozy Session?",
+            "body": ":ant: Your ants are always up for a snack. Jump back in whenever you need to unwind!",
+            "priority": 3,
+            "scheduleTimeHours": 2304
+          }
+        },
+        {
+          "values": [
+            "day_102_lapse",
+            3,
+            2448,
+            ":ant: Your Colony Misses Their Caretaker!",
+            ":crown: The workers are lined up and ready. Step back in for a nice, relaxing break!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/32",
+          "raw": {
+            "key": "day_102_lapse",
+            "title": ":ant: Your Colony Misses Their Caretaker!",
+            "body": ":crown: The workers are lined up and ready. Step back in for a nice, relaxing break!",
+            "priority": 3,
+            "scheduleTimeHours": 2448
+          }
+        },
+        {
+          "values": [
+            "day_108_lapse",
+            3,
+            2592,
+            ":cookie: A Satisfying Comeback Awaits!",
+            ":cake: Rediscover the relaxing joy of watching your ants clear off colorful treats!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/33",
+          "raw": {
+            "key": "day_108_lapse",
+            "title": ":cookie: A Satisfying Comeback Awaits!",
+            "body": ":cake: Rediscover the relaxing joy of watching your ants clear off colorful treats!",
+            "priority": 3,
+            "scheduleTimeHours": 2592
+          }
+        },
+        {
+          "values": [
+            "day_114_lapse",
+            3,
+            2736,
+            ":crown: Ready to Take a Break?",
+            ":ant: Your little helpers would love to see you. Drop in and help them clear the next picture!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/34",
+          "raw": {
+            "key": "day_114_lapse",
+            "title": ":crown: Ready to Take a Break?",
+            "body": ":ant: Your little helpers would love to see you. Drop in and help them clear the next picture!",
+            "priority": 3,
+            "scheduleTimeHours": 2736
+          }
+        },
+        {
+          "values": [
+            "day_120_lapse",
+            3,
+            2880,
+            ":cake: Your Ants Saved You a Bite!",
+            ":cookie: There’s still a huge spread of treats waiting. Step back in and get them nibbling!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/35",
+          "raw": {
+            "key": "day_120_lapse",
+            "title": ":cake: Your Ants Saved You a Bite!",
+            "body": ":cookie: There’s still a huge spread of treats waiting. Step back in and get them nibbling!",
+            "priority": 3,
+            "scheduleTimeHours": 2880
+          }
+        },
+        {
+          "values": [
+            "day_126_lapse",
+            3,
+            3024,
+            ":ant: The Board isn't Cleared Yet!",
+            ":zap: Your colony is waiting for their next treat. Pop in and relax with a level or two!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/36",
+          "raw": {
+            "key": "day_126_lapse",
+            "title": ":ant: The Board isn't Cleared Yet!",
+            "body": ":zap: Your colony is waiting for their next treat. Pop in and relax with a level or two!",
+            "priority": 3,
+            "scheduleTimeHours": 3024
+          }
+        },
+        {
+          "values": [
+            "day_132_lapse",
+            3,
+            3168,
+            ":hamburger: Snack Team on Standby!",
+            ":ant: The pixel feast can start whenever you’re ready. Come direct your busy workers!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/37",
+          "raw": {
+            "key": "day_132_lapse",
+            "title": ":hamburger: Snack Team on Standby!",
+            "body": ":ant: The pixel feast can start whenever you’re ready. Come direct your busy workers!",
+            "priority": 3,
+            "scheduleTimeHours": 3168
+          }
+        },
+        {
+          "values": [
+            "day_138_lapse",
+            3,
+            3312,
+            ":cookie: We Found Something Delicious!",
+            ":eyes: Your ants need your guidance to clear this picture. Come check out the new art!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/38",
+          "raw": {
+            "key": "day_138_lapse",
+            "title": ":cookie: We Found Something Delicious!",
+            "body": ":eyes: Your ants need your guidance to clear this picture. Come check out the new art!",
+            "priority": 3,
+            "scheduleTimeHours": 3312
+          }
+        },
+        {
+          "values": [
+            "day_144_lapse",
+            3,
+            3456,
+            ":ant: Your Colony Misses You!",
+            ":red_heart: It’s been far too quiet without you. Return and set your busy ants back to work!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/39",
+          "raw": {
+            "key": "day_144_lapse",
+            "title": ":ant: Your Colony Misses You!",
+            "body": ":red_heart: It’s been far too quiet without you. Return and set your busy ants back to work!",
+            "priority": 3,
+            "scheduleTimeHours": 3456
+          }
+        },
+        {
+          "values": [
+            "day_150_lapse",
+            3,
+            3600,
+            ":gift: A Sweet Surprise is Waiting!",
+            ":sparkles: Drop back into the game and see how much your hard-working colony has saved for you!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/40",
+          "raw": {
+            "key": "day_150_lapse",
+            "title": ":gift: A Sweet Surprise is Waiting!",
+            "body": ":sparkles: Drop back into the game and see how much your hard-working colony has saved for you!",
+            "priority": 3,
+            "scheduleTimeHours": 3600
+          }
+        },
+        {
+          "values": [
+            "day_156_lapse",
+            3,
+            3744,
+            ":cake: The Snack Party is Still On!",
+            ":hamburger: Your ants are ready for another cozy project. Come by whenever you need a quick break!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/41",
+          "raw": {
+            "key": "day_156_lapse",
+            "title": ":cake: The Snack Party is Still On!",
+            "body": ":hamburger: Your ants are ready for another cozy project. Come by whenever you need a quick break!",
+            "priority": 3,
+            "scheduleTimeHours": 3744
+          }
+        },
+        {
+          "values": [
+            "day_162_lapse",
+            3,
+            3888,
+            ":crown: Your Spot in the Colony Awaits!",
+            ":ant: The Queen and her workers are ready. Come help them tidy up the feast!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/42",
+          "raw": {
+            "key": "day_162_lapse",
+            "title": ":crown: Your Spot in the Colony Awaits!",
+            "body": ":ant: The Queen and her workers are ready. Come help them tidy up the feast!",
+            "priority": 3,
+            "scheduleTimeHours": 3888
+          }
+        },
+        {
+          "values": [
+            "day_168_lapse",
+            3,
+            4032,
+            ":ant: Remember Your Little Helpers?",
+            ":red_heart: They certainly remember you! Come back for a quick, satisfying puzzle session."
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/43",
+          "raw": {
+            "key": "day_168_lapse",
+            "title": ":ant: Remember Your Little Helpers?",
+            "body": ":red_heart: They certainly remember you! Come back for a quick, satisfying puzzle session.",
+            "priority": 3,
+            "scheduleTimeHours": 4032
+          }
+        },
+        {
+          "values": [
+            "day_174_lapse",
+            3,
+            4176,
+            ":hamburger: Always Room for One More Snack!",
+            ":cake: Kick back, relax, and rediscover the simple joy of clearing pixel art!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/44",
+          "raw": {
+            "key": "day_174_lapse",
+            "title": ":hamburger: Always Room for One More Snack!",
+            "body": ":cake: Kick back, relax, and rediscover the simple joy of clearing pixel art!",
+            "priority": 3,
+            "scheduleTimeHours": 4176
+          }
+        },
+        {
+          "values": [
+            "day_180_lapse",
+            3,
+            4320,
+            ":tada: It’s Been a While!",
+            ":crown: Six months later, your little colony is still waiting. Come see what’s new!"
+          ],
+          "source": "Evidence/Assets/sharedassets0.assets_464.json",
+          "jsonPath": "/notifications/45",
+          "raw": {
+            "key": "day_180_lapse",
+            "title": ":tada: It’s Been a While!",
+            "body": ":crown: Six months later, your little colony is still waiting. Come see what’s new!",
+            "priority": 3,
+            "scheduleTimeHours": 4320
+          }
+        }
+      ],
+      "note": "scheduleTimeHours là trường cấu hình notification; không dùng nó làm duration event, thời điểm đã gửi, hoặc bằng chứng push đã được lên lịch."
+    }
+  ]
+}
